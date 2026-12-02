@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electrification and the outcome of COP31</title>
+<meta name="description" content="The first session of Energy Planning Week 2026 examined what the COP31 outcome means for national planning, and how long-term scenarios can inform the choices now being taken on ge">
+<meta property="og:title" content="Electrification and the outcome of COP31">
+<meta property="og:type" content="article">
+<meta property="og:image" content="images/session-0082.jpg">
+<meta name="theme-color" content="#0073ab">
+<link rel="canonical" href="./">
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 400 700;
+  font-display: swap; src: url('../fonts/montserrat-latin.woff2') format('woff2'); }
+
+:root {
+  /* identity, from the participant portal and IRENA Brand Guidelines */
+  --forum: #0073ab; --gcep: #00a3ca; --impl: #f1d64b;
+  --ink: #012a3d; --ink-2: #575757;
+  --body: #16323f; --meta: #4a5a66; --small: #55636d;
+  --rule: #d6e0ea; --rule-soft: #e9f0f8;
+  --paper: #eef3f8; --surface: #ffffff;
+  --accent: #0073ab; --accent-deep: #005f8f;
+  --font: 'Montserrat', 'Segoe UI', system-ui, sans-serif;
+  /* spacing: one 8px scale */
+  --s1: 8px; --s2: 12px; --s3: 16px; --s4: 24px; --s5: 40px; --s6: 64px;
+  /* type: five steps */
+  --t-display: clamp(1.75rem, 3.6vw, 2.35rem);
+  --t-lead: 19.5px; --t-body: 18px; --t-small: 14px; --t-label: 11px;
+  --shadow: 0 1px 2px rgb(10 29 40 / .06), 0 6px 14px -8px rgb(10 29 40 / .10),
+            0 28px 60px -26px rgb(10 29 40 / .38);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--body); font-family: var(--font);
+  font-size: var(--t-body); line-height: 1.72; font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(115% 80% at 50% -18%, #fbfdff 0%, rgba(251,253,255,0) 58%),
+    linear-gradient(180deg, var(--paper) 0%, #e8eff7 100%);
+  background-attachment: fixed; }
+::selection { background: #cfe3f2; color: var(--ink); }
+
+.page { max-width: 50rem; margin: var(--s6) auto; background: var(--surface);
+  border: 1px solid var(--rule-soft); border-radius: 12px;
+  box-shadow: var(--shadow), inset 0 1px 0 #fff;
+  padding: var(--s6) var(--s6) var(--s5); position: relative; overflow: hidden; }
+.tricolour { position: absolute; inset: 0 0 auto 0; height: 4px; display: grid;
+  grid-template-columns: 46fr 20fr 20fr; }
+.tricolour span:nth-child(1) { background: var(--forum); }
+.tricolour span:nth-child(2) { background: var(--gcep); }
+.tricolour span:nth-child(3) { background: var(--impl); }
+
+/* ---------- brand header ---------- */
+.brandbar { display: flex; align-items: center; gap: var(--s2);
+  margin: calc(-1 * var(--s6)) calc(-1 * var(--s6)) var(--s5);
+  padding: var(--s3) var(--s6) var(--s3); border-bottom: 1px solid var(--rule-soft);
+  background: linear-gradient(180deg, #fbfdff, #f6fafd);
+  text-decoration: none; }
+.brand__mark { width: 1.45rem; height: 2rem; flex: none; transform: translateY(1px);
+  background:
+    linear-gradient(var(--forum) 0 0) 0 0      / 100% 46% no-repeat,
+    linear-gradient(var(--gcep) 0 0) 0 54%     / 100% 20% no-repeat,
+    linear-gradient(var(--impl) 0 0) 0 100%    / 100% 20% no-repeat; }
+.brand__text { display: flex; flex-direction: column; line-height: 1.06; }
+.brand__name { color: var(--ink); font-weight: 700; font-size: 1.1875rem;
+  letter-spacing: -.014em; }
+.brand__year { color: var(--ink-2); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .01em; }
+.brand__link { margin-left: auto; font-size: 11.5px; font-weight: 600;
+  letter-spacing: .1em; text-transform: uppercase; color: #3d4b57;
+  padding-bottom: 3px; border-bottom: 1px solid rgba(0,115,171,.25); }
+.brandbar:hover .brand__link { color: var(--accent); border-bottom-color: var(--accent); }
+
+a { color: var(--accent); text-decoration: none;
+  border-bottom: 1px solid rgba(0,115,171,.32); padding-bottom: .5px;
+  transition: border-color .15s ease, color .15s ease, background-color .15s ease; }
+a:hover { color: var(--accent-deep); border-bottom-color: var(--accent-deep);
+  background: rgba(0,115,171,.05); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+h1 { font-size: var(--t-display); line-height: 1.16; font-weight: 600;
+  letter-spacing: -.019em; color: var(--ink); margin: 0 0 var(--s3); text-wrap: balance; }
+.when { margin: 0 0 var(--s1); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .02em; color: var(--meta); }
+.during { margin: 0 0 var(--s5); padding-top: var(--s3); font-size: var(--t-small);
+  line-height: 1.6; color: var(--meta); border-top: 1px solid var(--rule); }
+
+article p { margin: 0 0 var(--s4); }
+article > p:first-of-type { font-size: var(--t-lead); line-height: 1.62; color: #12303d; }
+
+figure { margin: var(--s5) 0 var(--s4); }
+figure img { display: block; width: 100%; height: auto; border-radius: 6px;
+  box-shadow: 0 1px 1px rgb(10 29 40 / .05), 0 10px 26px -16px rgb(10 29 40 / .38); }
+figcaption { margin-top: var(--s2); font-size: var(--t-small); line-height: 1.5;
+  color: var(--small); text-align: center; }
+figcaption strong, footer ul strong { font-weight: 600; color: var(--ink); }
+
+footer { margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--rule);
+  font-size: var(--t-small); line-height: 1.75; color: var(--body); }
+footer p { margin: 0 0 var(--s1); }
+footer .label { display: inline-block; min-width: 10.5rem; font-size: var(--t-label);
+  letter-spacing: .1em; text-transform: uppercase; color: var(--meta); font-weight: 500; }
+footer .credit { margin-top: var(--s3); padding-top: var(--s3);
+  border-top: 1px solid var(--rule-soft); color: var(--small); }
+footer h2 { font-size: var(--t-label); font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--meta); margin: var(--s4) 0 var(--s2); }
+footer ul { list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: 1fr 1fr; gap: var(--s1) var(--s4); color: var(--small); }
+
+@media (max-width: 720px) {
+  body { background: var(--surface); }
+  .page { margin: 0; border: 0; border-radius: 0; box-shadow: none; max-width: none;
+    padding: var(--s5) var(--s4) var(--s4); }
+  .brandbar { margin: calc(-1 * var(--s5)) calc(-1 * var(--s4)) var(--s5);
+    padding: var(--s3) var(--s4); border-radius: 0; }
+  .brand__link { display: none; }
+  article > p:first-of-type { font-size: var(--t-body); }
+  figure { margin: var(--s4) 0; }
+  footer .label { display: block; min-width: 0; margin-bottom: 2px; }
+  footer p { margin-bottom: var(--s2); }
+  footer ul { grid-template-columns: 1fr; }
+}
+@media print {
+  body { background: #fff; font-size: 10.5pt; }
+  .page { margin: 0; padding: 0; box-shadow: none; border: 0; border-radius: 0; max-width: none; }
+  .brandbar { margin: 0 0 18pt; padding: 0 0 8pt; background: none; border-radius: 0; }
+  figure img { box-shadow: none; }
+  figure { break-inside: avoid; }
+  a { color: inherit; border: 0; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header>
+  <a class="brandbar" href="https://energyplanningweek.info">
+    <span class="brand__mark" aria-hidden="true"></span>
+    <span class="brand__text">
+      <span class="brand__name">Energy Planning Week</span>
+      <span class="brand__year">2026 · Bonn</span>
+    </span>
+    <span class="brand__link">Session report</span>
+  </a>
+  <h1>Electrification and the outcome of COP31</h1>
+  <p class="when">1 December 2026 | Bonn, Germany</p>
+  <p class="during">This event took place during <a href="https://energyplanningweek.info">Energy Planning Week 2026</a></p>
+</header>
+
+<article>
+<p>The first session of Energy Planning Week 2026 examined what the COP31 outcome means for national planning, and how long-term scenarios can inform the choices now being taken on generation, grids and flexibility as electrification accelerates. IRENA convened it with the UNFCCC secretariat, and GIZ hosted the session at the Campus Forum in Bonn.</p>
+
+<figure>
+  <img src="../images/s1/001_plenary.jpg" alt="A view of the opening segment" width="1600" height="1043">
+  <figcaption>A view of the opening segment</figcaption>
+</figure>
+
+<p>Simon Benmarraze, Head of Strategic Infrastructure at IRENA, put the question to the planners in the room: what must power systems be able to supply, where, and when, as demand grows in transport, buildings and industry. He called it a forecasting question that is in practice a decision question, because the answers shape choices on generation, grids and flexibility and determine when infrastructure is built or modernised.</p>
+
+<p>Those choices are being made while countries prepare their nationally determined contributions, Benmarraze went on, and alongside the tripling of renewable capacity and the doubling of energy efficiency improvement agreed at the first global stocktake. A planned audience poll on whether electrification had accelerated returned no responses, which he attributed to a dispatch problem before carrying the question into the discussion instead of the screen.</p>
+
+<p>Stelios Pesmajoglou, Manager for NDCs and long-term strategies at the UNFCCC secretariat, contended that COP31 was not a failure in the terms expected of it, while acknowledging that no cover decision was adopted. A cover decision was an initiative of the Turkish and Australian presidency rather than an agenda item, he explained, and agreement proved impossible given the difficulty of cutting emissions at global scale.</p>
+
+<p>Electrification did not appear in any COP decision, Pesmajoglou noted, but the conference had moved beyond negotiation. He cited the 35 by 35 initiative supported by IRENA, national roadmaps for the transition away from fossil fuels, and an electrification delivery package that drew action from more than 150 countries.</p>
+
+<p>Pesmajoglou then listed what he maintained scenarios must now answer: when demand will emerge, how much additional generation is required, how fast grids and storage must expand, which infrastructure decisions must be taken early given long development cycles, and how countries hold affordability, reliability and energy security through the change. “<em>There are no easy answers,</em>” he conceded, and no single answer will satisfy countries that start from different development points.</p>
+
+<figure>
+  <img src="../images/s1/002_podium.jpg" alt="A view of the first presentations" width="1600" height="1107">
+  <figcaption>A view of the first presentations</figcaption>
+</figure>
+
+<p>Dadan Kusdiana, Secretary General of Indonesia&#x27;s National Energy Council, reported that long-term planning in his country rests on a statutory footing, since a law on energy requires a national energy policy revised the previous year and approved by the president. His office is now translating that policy into some 700 implementation activities, with coordinators across ministries, agencies and the state utility PLN, working down to local government and into sectors.</p>
+
+<p>Electricity planning covers about 30 years within a policy horizon to 2060, Kusdiana explained, when Indonesia has declared net zero emissions, and the utility&#x27;s ten-year investment plan carries the same logic into spending. Asked what matters most, he answered energy security, and described the task as transferring that security into the net zero ambition.</p>
+
+<p>Modelling supported by the International Energy Agency, IRENA and the Japanese government shows no sector reaching zero, Kusdiana reported, with about 129 million tonnes of emissions remaining. He pointed to consumption per capita of roughly 1,500 kilowatt hours a year against 3,900 globally, and argued that the transition will arrive through electrification that raises it.</p>
+
+<p>Girvan Pigott, Director of Energy in the Ministry of ICTs, Utilities and Energy of Antigua and Barbuda, stressed that the country&#x27;s challenge is not access, since a population of about 100,000 has full electricity coverage. The constraints are affordability and resilience on islands exposed to hurricanes, and the difficulty lies in sequencing projects so that they align with each other.</p>
+
+<p>Pigott singled out electromobility as an area where the utility grid has to absorb new load, alongside grid hardening, if the country is to move towards a more sustainable path. He described the three pressures as connected rather than separate problems, which is why the response belongs in planning rather than in individual projects.</p>
+
+<p>Sarah Riesenberg, of Germany&#x27;s Federal Ministry for Economic Affairs and Energy, said the 35 by 35 pledge poses a question many signatories recognised from their own experience: whether a country actually wants to electrify, and whether it is prepared to phase out fossil heating and internal combustion engines within the timeframe. Germany signed while lagging, she said, with an electrification rate of 22 per cent against champions such as Norway, Iceland and Sweden.</p>
+
+<p>Germany signed anyway, Riesenberg explained, as internal motivation and as a signal about where industry and consumers should position themselves. The pledge, she argued, is a statement about the direction of travel rather than a claim to leadership.</p>
+
+<figure>
+  <img src="../images/s1/003_panel.jpg" alt="A view of the panel discussion" width="1600" height="1024">
+  <figcaption>A view of the panel discussion</figcaption>
+</figure>
+
+<p>Sven Teske, Research Director at the University of Technology Sydney, advocated electrifying as much as possible rather than everything, since some end uses such as long-distance aviation are not electrifiable in the near term. The work should start from demand, sector by sector, asking whether a process can be electrified and what load it would add, and from there move to transmission, because energy increasingly travels by cable rather than pipeline and the routes have to be planned.</p>
+
+<p>Teske also called for supply-side diversity, noting that a varied generation mix changes the amount of storage required. Planning then runs through several iterations, he said, in which energy policy, climate policy, permitting, land use and social licence are made consistent, and long-term scenarios fit together rather than being picked piecemeal.</p>
+
+<p>Luciano Caratori, Global Energy Cluster Lead at the Climate Champions Team, held that the central issue is speed, and that planning may be less bold than the pace of change demands. Planners are moving from an era of asking how states can catalyse the transition to one of asking how states keep up with it, he argued.</p>
+
+<p>The signals from the real economy are fast, Caratori observed: more than 150 countries are working on electrification, over 250 businesses are signalling investment, and more than 50 cities are engaged through the action agenda. Scenarios should therefore offer robust capacity expansion options, particularly for transmission and distribution, and inform regulation as well as policy, since lead times for transformers and cables reach four years in some segments. “<em>We need to think speed,</em>” he said.</p>
+
+<p>Returning to Indonesia, Kusdiana set out the numbers behind the target: electricity accounts for about 13 per cent of final energy consumption against a global average of 22 per cent, and national policy sets 27 per cent for 2035. That target predates the COP initiative, he stressed, and requires capacity of about 110 gigawatts to double, with investment and a modernised transmission system at the centre of the plan.</p>
+
+<p>Reliability is the harder part, Kusdiana continued, since a long dry season cut hydro generation on Sulawesi. Planning now has to weigh climate alongside demand and supply, he cautioned, rather than treating weather as a background assumption.</p>
+
+<p>Pigott returned to the three pressures on island systems, warning that adding electric vehicles without planning how that energy is supplied would leave the same fossil generation running harder and place the cost on the utility. Resilience depends on hardening an ageing grid, he continued, and energy security is exposed by a dependence on imported fuel that geopolitics can disrupt, so plans must be dynamic and adjusted as conditions change and political cycles turn.</p>
+
+<p>Riesenberg countered that the 35 per cent target is difficult because electrification rates start from very different places, unlike emissions, and a country with energy-intensive data activities or heavy industry is not comparable with one that has yet to move into heat pumps. Transport is where the comparison holds, she argued, since every country is locked into oil and this year&#x27;s price shocks showed how little alternative most populations have.</p>
+
+<p>Translating the target into transport means dealing with millions of individual users rather than a single utility, she continued, and the work now runs from households to haulage companies. Regulation will do more than persuasion, she added, and put a lock-in question to scenario planners: if regulation is not in place by a given date, how long do vehicles and heating systems stay in service, and what delay does that impose on a 2045 target? A combustion car bought today can still be on the road at the target date, she noted.</p>
+
+<p>Teske drew on 31 years of scenario work to describe what the record shows: global photovoltaic capacity has grown from a 60 megawatt market in 1995 to 655 gigawatts last year, with a first decline this year as China fell by 150 gigawatts, and costs have fallen from about USD 20,000 a kilowatt to around 500. Across more than 60 countries modelled by his team, he reported, renewables have consistently grown faster than projected, energy demand has grown faster than efficiency plans assumed, and the technologies counted on to rescue fossil fuel use have not arrived. “<em>The unicorns never come,</em>” he remarked.</p>
+
+<p>Teske urged bold scenarios, noting that 1,000 gigawatts of solar once seemed absurd. “<em>Do not be scared of big numbers,</em>” he insisted, and pointed to Germany, where 12,000 communities each adding a few turbines and a solar array would deliver several hundred gigawatts quickly, with acceptance depending on residents sharing the return.</p>
+
+<p>Caratori identified data as the constraint that electrification will expose, since few countries know the average age of their car fleet while transport is roughly a third of energy demand. Distributed charging, rooftop solar and batteries will leave planners without the metering they have relied on, and better techniques and agreements will be needed to capture granular information.</p>
+
+<p>The larger uncertainty is institutional, Caratori warned: future policy and remuneration for expansion, supply chain capacity, and the financing of millions of daily decisions where capital is costly. Collaboration across utilities, governments and the supply chain will decide how fast expansion proceeds, he concluded.</p>
+
+<p>Asked for one priority for strengthening scenarios, Teske maintained that the plan and the policies must exist to carry it into the real economy, and that the statistical categories need repair, since the standard balance of transport, industry, buildings and power separates demand from supply in a way that rising electrification will make untenable. He pointed to manufacturing and skills, citing a shortage of more than 70,000 electricians in New South Wales.</p>
+
+<p>Pigott answered that national energy policy must be aligned with the target and act as the guiding document, with Antigua and Barbuda holding an NDC target of 86 per cent renewable energy by 2030. Interconnection and stability studies need continuous updating, he added, work in which IRENA has assisted.</p>
+
+<p>Kusdiana cautioned that a long-term scenario is guidance rather than an answer, and that carrying it into implementation over 25 to 30 years is hard: ten years is more pragmatic, political intervention is real, and Indonesia&#x27;s five-year cycle has brought a request from the president for 100 gigawatts of peak capacity, now being formulated alongside a revision of the ten-year electricity programme.</p>
+
+<p>Caratori closed the panel with multi-level collaboration, pointing to the Coalition for High Ambition Multi-level Partnerships co-chaired by Brazil and Germany and launched at COP28. Cities, states and countries should inform each other about where the next constraint will fall, he argued, rather than becoming it.</p>
+
+<p>Juan Coman of DLR put a question to the panel on how long-term planning can succeed in a world still dominated by fossil fuels, where decision makers in many countries retain close ties to incumbent institutions. Teske described two separate debates in Australia: domestic supply accepts solar and some wind while coal plants are ageing out, whereas export defends coal and gas because they earn foreign revenue.</p>
+
+<p>Energy policy is often disconnected from industry policy, Teske asserted, and scenarios should say plainly who loses rather than presenting phase-out as painless. Carbon capture and storage, he added, has for years been projected three decades into the future.</p>
+
+<p>Manoj Mahata of GIZ India wanted to know whether planning covers the smaller, people-driven sectors, from cooking and inland transport to agriculture, and the decentralised resources that could serve them. Teske pointed to agricultural solar and to biomass used on site by Scandinavian industry, and to a policy failure closer to home, where a neighbour cannot supply 16 kilowatts of rooftop solar to the house next door.</p>
+
+<p>Germany&#x27;s wind industry was built by farmers until tendering displaced them, Teske recalled, leaving a handful of developers from hundreds. Public acceptance fell with them, he observed, which is the lesson for any country planning a rapid build-out.</p>
+
+<p>Malik Seck of GIZ Senegal pressed Kusdiana what it takes to institutionalise long-term planning. Kusdiana traced the sequence: a 2007 energy law mandates a national energy policy that functions as a long-term scenario over 25 to 30 years, first issued in 2014 and revised last year, discussed in government, agreed by the president, then submitted to the legislature for a hearing and approval before becoming government regulation.</p>
+
+<p>Below that policy sits national energy planning, Kusdiana explained, with listed activities and targets executed by ministries, the private sector and state companies and monitored by his council. Ten-year plans signed by the president and regulations at lower levels complete the structure, he said.</p>
+
+<p>Closing the session, Benmarraze drew three points from the discussion: the inputs and assumptions determine what scenarios can say, transport dominated the debate, and a distance remains between what scenarios produce and the decisions institutions must take, so acceptance depends on ministries integrating the work into their own activity. “<em>A pledge is a pledge,</em>” he told the room, and implementation on the ground is what counts, with the second global stocktake the next milestone for countries deciding on transition scenarios.</p>
+
+<p>Pesmajoglou closed with the observed climate record, noting that global mean temperature exceeded 2 degrees Celsius for six consecutive days during the COP31 session in Antalya, that the past 365 days averaged above 1.5 degrees, and that November is likely to be recorded as the hottest month measured. None of the scenarios anticipated where the world now stands, he warned, and the task is to act with urgency and to reduce the burden on communities without the means to adapt.</p>
+</article>
+
+<footer>
+<p><span class="label">Organizer:</span> IRENA and the UNFCCC secretariat, hosted by GIZ</p>
+
+<p><span class="label">For more information:</span> <a href="https://energyplanningweek.info">Energy Planning Week 2026 programme</a></p>
+
+<h2>Selected images</h2>
+<ul>
+  <li>A view of the opening segment</li>
+  <li>A view of the first presentations</li>
+  <li>A view of the panel discussion</li>
+</ul>
+</footer>
+</main>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Event", "name": "Electrification and the outcome of COP31", "startDate": "2026-12-01T10:25:00+01:00", "endDate": "2026-12-01T12:00:00+01:00", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode", "location": {"@type": "Place", "name": "GIZ Campus Forum", "address": {"@type": "PostalAddress", "addressLocality": "Bonn", "addressCountry": "DE"}}, "organizer": [{"@type": "Organization", "name": "IRENA"}, {"@type": "Organization", "name": "UNFCCC secretariat"}, {"@type": "Organization", "name": "GIZ"}]}
+</script>
+</body>
+</html>
