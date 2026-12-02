@@ -8,70 +8,92 @@
 <meta property="og:title" content="Building planning ecosystems that survive political cycles">
 <meta property="og:type" content="article">
 <meta property="og:image" content="images/session-0082.jpg">
+<meta name="theme-color" content="#0073ab">
 <link rel="canonical" href="./">
 <link rel="icon" href="data:,">
 <style>
-@font-face { font-family: 'Roboto'; font-style: normal; font-weight: 300; font-display: swap;
-  src: url('fonts/roboto-latin-300-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Roboto'; font-style: normal; font-weight: 400; font-display: swap;
-  src: url('fonts/roboto-latin-400-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Roboto'; font-style: normal; font-weight: 500; font-display: swap;
-  src: url('fonts/roboto-latin-500-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Roboto'; font-style: normal; font-weight: 700; font-display: swap;
-  src: url('fonts/roboto-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 400 700;
+  font-display: swap; src: url('fonts/montserrat-latin.woff2') format('woff2'); }
 
 :root {
-  /* colour: ground, sheet, ink, one accent */
-  --ground: #eeeae3; --ground-2: #f6f3ee; --surface: #fffdfa;
-  --ink: #1c1e22; --body: #2a2d33; --meta: #3f464e; --small: #555b63;
-  --rule: #e7e2d9; --accent: #14655a; --accent-deep: #0e4c43;
-  --sans: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  /* identity, from the participant portal and IRENA Brand Guidelines */
+  --forum: #0073ab; --gcep: #00a3ca; --impl: #f1d64b;
+  --ink: #012a3d; --ink-2: #575757;
+  --body: #16323f; --meta: #4a5a66; --small: #55636d;
+  --rule: #d6e0ea; --rule-soft: #e9f0f8;
+  --paper: #eef3f8; --surface: #ffffff;
+  --accent: #0073ab; --accent-deep: #005f8f;
+  --font: 'Montserrat', 'Segoe UI', system-ui, sans-serif;
   /* spacing: one 8px scale */
   --s1: 8px; --s2: 12px; --s3: 16px; --s4: 24px; --s5: 40px; --s6: 64px;
   /* type: five steps */
-  --t-display: clamp(1.85rem, 4.2vw, 2.6rem);
-  --t-lead: 20px; --t-body: 18.5px; --t-small: 14px; --t-label: 11px;
-  --shadow: 0 1px 2px rgba(30,26,20,.06), 0 6px 12px -6px rgba(30,26,20,.10),
-            0 26px 56px -22px rgba(30,26,20,.34);
+  --t-display: clamp(1.75rem, 3.6vw, 2.35rem);
+  --t-lead: 19.5px; --t-body: 18px; --t-small: 14px; --t-label: 11px;
+  --shadow: 0 1px 2px rgb(10 29 40 / .06), 0 6px 14px -8px rgb(10 29 40 / .10),
+            0 28px 60px -26px rgb(10 29 40 / .38);
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; color: var(--body); font-family: var(--sans);
-  font-size: var(--t-body); line-height: 1.7; font-weight: 400;
+body { margin: 0; color: var(--body); font-family: var(--font);
+  font-size: var(--t-body); line-height: 1.72; font-weight: 400;
   -webkit-font-smoothing: antialiased;
   background:
-    radial-gradient(120% 90% at 50% -20%, #fbf9f5 0%, rgba(251,249,245,0) 60%),
-    linear-gradient(180deg, var(--ground-2) 0%, var(--ground) 55%, #e9e4db 100%);
+    radial-gradient(115% 80% at 50% -18%, #fbfdff 0%, rgba(251,253,255,0) 58%),
+    linear-gradient(180deg, var(--paper) 0%, #e8eff7 100%);
   background-attachment: fixed; }
-::selection { background: #cfe4de; color: #0e4c43; }
+::selection { background: #cfe3f2; color: var(--ink); }
 
-.page { max-width: 46rem; margin: var(--s6) auto; background: var(--surface);
-  border: 1px solid rgba(30,26,20,.05); border-radius: 12px;
+.page { max-width: 50rem; margin: var(--s6) auto; background: var(--surface);
+  border: 1px solid var(--rule-soft); border-radius: 12px;
   box-shadow: var(--shadow), inset 0 1px 0 #fff;
-  padding: var(--s6) var(--s6) var(--s5); }
+  padding: var(--s6) var(--s6) var(--s5); position: relative; overflow: hidden; }
+.tricolour { position: absolute; inset: 0 0 auto 0; height: 4px; display: grid;
+  grid-template-columns: 46fr 20fr 20fr; }
+.tricolour span:nth-child(1) { background: var(--forum); }
+.tricolour span:nth-child(2) { background: var(--gcep); }
+.tricolour span:nth-child(3) { background: var(--impl); }
+
+/* ---------- brand header ---------- */
+.brandbar { display: flex; align-items: center; gap: var(--s2);
+  margin: calc(-1 * var(--s6)) calc(-1 * var(--s6)) var(--s5);
+  padding: var(--s3) var(--s6) var(--s3); border-bottom: 1px solid var(--rule-soft);
+  background: linear-gradient(180deg, #fbfdff, #f6fafd);
+  text-decoration: none; }
+.brand__mark { width: 1.45rem; height: 2rem; flex: none; transform: translateY(1px);
+  background:
+    linear-gradient(var(--forum) 0 0) 0 0      / 100% 46% no-repeat,
+    linear-gradient(var(--gcep) 0 0) 0 54%     / 100% 20% no-repeat,
+    linear-gradient(var(--impl) 0 0) 0 100%    / 100% 20% no-repeat; }
+.brand__text { display: flex; flex-direction: column; line-height: 1.06; }
+.brand__name { color: var(--ink); font-weight: 700; font-size: 1.1875rem;
+  letter-spacing: -.014em; }
+.brand__year { color: var(--ink-2); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .01em; }
+.brand__link { margin-left: auto; font-size: 11.5px; font-weight: 600;
+  letter-spacing: .1em; text-transform: uppercase; color: #3d4b57;
+  padding-bottom: 3px; border-bottom: 1px solid rgba(0,115,171,.25); }
+.brandbar:hover .brand__link { color: var(--accent); border-bottom-color: var(--accent); }
 
 a { color: var(--accent); text-decoration: none;
-  border-bottom: 1px solid rgba(20,101,90,.32); padding-bottom: .5px;
+  border-bottom: 1px solid rgba(0,115,171,.32); padding-bottom: .5px;
   transition: border-color .15s ease, color .15s ease, background-color .15s ease; }
 a:hover { color: var(--accent-deep); border-bottom-color: var(--accent-deep);
-  background: rgba(20,101,90,.06); }
+  background: rgba(0,115,171,.05); }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 
-.rule { width: 34px; height: 3px; border-radius: 2px; background: var(--accent);
-  margin: 0 0 var(--s4); }
-h1 { font-size: var(--t-display); line-height: 1.14; font-weight: 500;
-  letter-spacing: -.021em; color: var(--ink); margin: 0 0 var(--s3); text-wrap: balance; }
+h1 { font-size: var(--t-display); line-height: 1.16; font-weight: 600;
+  letter-spacing: -.019em; color: var(--ink); margin: 0 0 var(--s3); text-wrap: balance; }
 .when { margin: 0 0 var(--s1); font-size: var(--t-small); font-weight: 500;
   letter-spacing: .02em; color: var(--meta); }
 .during { margin: 0 0 var(--s5); padding-top: var(--s3); font-size: var(--t-small);
   line-height: 1.6; color: var(--meta); border-top: 1px solid var(--rule); }
 
 article p { margin: 0 0 var(--s4); }
-article > p:first-of-type { font-size: var(--t-lead); line-height: 1.6; color: #22252a; }
+article > p:first-of-type { font-size: var(--t-lead); line-height: 1.62; color: #12303d; }
 
 figure { margin: var(--s5) 0 var(--s4); }
 figure img { display: block; width: 100%; height: auto; border-radius: 6px;
-  box-shadow: 0 1px 1px rgba(30,26,20,.05), 0 10px 24px -14px rgba(30,26,20,.35); }
+  box-shadow: 0 1px 1px rgb(10 29 40 / .05), 0 10px 26px -16px rgb(10 29 40 / .38); }
 figcaption { margin-top: var(--s2); font-size: var(--t-small); line-height: 1.5;
   color: var(--small); text-align: center; }
 
@@ -81,7 +103,7 @@ footer p { margin: 0 0 var(--s1); }
 footer .label { display: inline-block; min-width: 10.5rem; font-size: var(--t-label);
   letter-spacing: .1em; text-transform: uppercase; color: var(--meta); font-weight: 500; }
 footer .credit { margin-top: var(--s3); padding-top: var(--s3);
-  border-top: 1px solid var(--rule); color: var(--small); }
+  border-top: 1px solid var(--rule-soft); color: var(--small); }
 footer h2 { font-size: var(--t-label); font-weight: 700; letter-spacing: .1em;
   text-transform: uppercase; color: var(--meta); margin: var(--s4) 0 var(--s2); }
 footer ul { list-style: none; margin: 0; padding: 0; display: grid;
@@ -91,6 +113,9 @@ footer ul { list-style: none; margin: 0; padding: 0; display: grid;
   body { background: var(--surface); }
   .page { margin: 0; border: 0; border-radius: 0; box-shadow: none; max-width: none;
     padding: var(--s5) var(--s4) var(--s4); }
+  .brandbar { margin: calc(-1 * var(--s5)) calc(-1 * var(--s4)) var(--s5);
+    padding: var(--s3) var(--s4); border-radius: 0; }
+  .brand__link { display: none; }
   article > p:first-of-type { font-size: var(--t-body); }
   figure { margin: var(--s4) 0; }
   footer .label { display: block; min-width: 0; margin-bottom: 2px; }
@@ -100,6 +125,7 @@ footer ul { list-style: none; margin: 0; padding: 0; display: grid;
 @media print {
   body { background: #fff; font-size: 10.5pt; }
   .page { margin: 0; padding: 0; box-shadow: none; border: 0; border-radius: 0; max-width: none; }
+  .brandbar { margin: 0 0 18pt; padding: 0 0 8pt; background: none; border-radius: 0; }
   figure img { box-shadow: none; }
   figure { break-inside: avoid; }
   a { color: inherit; border: 0; }
@@ -108,8 +134,16 @@ footer ul { list-style: none; margin: 0; padding: 0; display: grid;
 </head>
 <body>
 <main class="page">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
 <header>
-  <div class="rule"></div>
+  <a class="brandbar" href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">
+    <span class="brand__mark" aria-hidden="true"></span>
+    <span class="brand__text">
+      <span class="brand__name">Energy Planning Week</span>
+      <span class="brand__year">2026 · Bonn</span>
+    </span>
+    <span class="brand__link">Session report</span>
+  </a>
   <h1>Building planning ecosystems that survive political cycles</h1>
   <p class="when">1 December 2026 | Bonn, Germany</p>
   <p class="during">This event took place during <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026</a></p>
