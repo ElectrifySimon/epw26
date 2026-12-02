@@ -18,167 +18,68 @@
   src: url('fonts/roboto-latin-700-normal.woff2') format('woff2'); }
 
 :root {
-  --ink: #16181d; --muted: #565d66; --faint: #838a93;
-  --page: #f1f0ed; --surface: #ffffff; --line: #e0ded9; --line-soft: #eeece8;
-  --accent: #0f5f52;
+  --ink: #1b1d21; --muted: #5f666e; --line: #e4e2dd; --link: #0b5f8a;
   --sans: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--page); color: var(--ink); font-family: var(--sans);
-  font-size: 18px; line-height: 1.66; font-weight: 400; -webkit-font-smoothing: antialiased; }
-.shell { max-width: 46rem; margin: 0 auto; background: var(--surface);
-  box-shadow: 0 0 0 1px var(--line); }
-.pad { padding: 0 2rem; }
+body { margin: 0; background: #fff; color: var(--ink); font-family: var(--sans);
+  font-size: 18px; line-height: 1.66; -webkit-font-smoothing: antialiased; }
+.page { max-width: 42rem; margin: 0 auto; padding: 44px 1.5rem 64px; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
 
-.topbar { background: var(--surface); border-bottom: 1px solid var(--line); }
-.topbar .inner { max-width: 46rem; margin: 0 auto; padding: 12px 2rem;
-  display: flex; justify-content: space-between; align-items: center; gap: 16px; }
-.topbar a { color: #3f464e; text-decoration: none; font-size: 11.5px; font-weight: 500;
-  letter-spacing: .09em; text-transform: uppercase; }
-.topbar a:hover { color: var(--accent); }
-.topbar .mark { color: var(--ink); }
+h1 { font-size: 1.75rem; line-height: 1.24; font-weight: 500; letter-spacing: -.006em;
+  margin: 0 0 14px; text-wrap: balance; }
+.when { margin: 0 0 6px; font-size: 13px; color: var(--muted); }
+.during { margin: 0 0 34px; font-size: 13px; color: var(--muted); }
+.during a { color: var(--link); }
 
-header.masthead { padding-top: 40px; }
-.kicker { margin: 0 0 10px; font-size: 11px; font-weight: 700; letter-spacing: .16em;
-  text-transform: uppercase; color: var(--accent); }
-h1 { font-size: clamp(1.6rem, 3.4vw, 2.05rem); line-height: 1.18; font-weight: 500;
-  letter-spacing: -.011em; margin: 0 0 10px; text-wrap: balance; max-width: 34rem; }
-.subtitle { margin: 0 0 14px; font-size: 14.5px; line-height: 1.45; color: var(--muted);
-  max-width: 36rem; }
-.meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: baseline;
-  font-size: 12px; color: var(--muted); padding-bottom: 22px; }
-.meta .dot { color: var(--faint); }
-.meta .tag { border: 1px solid var(--line); border-radius: 2px; padding: 2px 7px;
-  font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+article p { margin: 0 0 1.1rem; }
+figure { margin: 26px 0; }
+figure img { width: 100%; height: auto; display: block; }
+figcaption { margin-top: 8px; font-size: 12.5px; line-height: 1.45; color: var(--muted);
+  text-align: center; }
 
-.strip { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
-  background: #fbfaf8; }
-.strip ul { list-style: none; margin: 0; padding: 0 2rem;
-  display: grid; grid-template-columns: repeat(4, 1fr); }
-.strip li { padding: 18px 16px 18px 0; border-right: 1px solid var(--line-soft); }
-.strip li:last-child { border-right: 0; }
-.strip li + li { padding-left: 16px; }
-.kpi-label { display: block; font-size: 10.5px; font-weight: 700; letter-spacing: .1em;
-  text-transform: uppercase; color: var(--faint); margin-bottom: 8px; min-height: 38px; }
-.kpi-figure { display: block; font-size: 29px; line-height: 1.1; font-weight: 500;
-  letter-spacing: -.02em; font-variant-numeric: tabular-nums; color: var(--ink); }
-.kpi-unit { font-size: 13.5px; font-weight: 400; color: var(--muted); margin-left: 5px;
-  letter-spacing: 0; }
-.kpi-claim { display: block; margin-top: 8px; font-size: 12px; line-height: 1.45;
-  color: var(--muted); }
+footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line);
+  font-size: 13.5px; line-height: 1.7; color: var(--ink); }
+footer p { margin: 0 0 4px; }
+footer strong { font-weight: 700; }
+footer .credit { margin-top: 14px; font-size: 12.5px; color: var(--muted); }
+footer h2 { font-size: 13px; font-weight: 700; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--muted); margin: 24px 0 8px; }
+footer ul { margin: 0; padding-left: 1.1rem; font-size: 12.5px; color: var(--muted); }
+footer li { margin-bottom: 4px; }
 
-article { padding-top: 46px; padding-bottom: 6px; }
-p { margin: 0 0 1.15rem; }
-p.lead { font-size: 19px; line-height: 1.62; }
-p.lead:first-of-type::first-letter { float: left; font-size: 3.1rem; line-height: .86;
-  padding: .16rem .5rem 0 0; color: var(--accent); font-weight: 500; }
-figure { margin: 30px 0; }
-figure img { width: 100%; height: auto; display: block; background: #ecebe7; }
-figcaption { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
-  font-size: 12px; line-height: 1.45; color: var(--muted); margin-top: 8px;
-  padding-top: 8px; border-top: 1px solid var(--line-soft); }
-figcaption .credit { color: var(--faint); }
-
-footer { padding-bottom: 40px; }
-.provenance { font-size: 12px; color: var(--faint); padding: 18px 0 0;
-  border-top: 1px solid var(--line); margin: 10px 0 0; }
-dl.facts { margin: 0; padding: 22px 0 0; display: grid; grid-template-columns: 8.5rem 1fr;
-  gap: 8px 18px; font-size: 13px; line-height: 1.55; }
-dl.facts dt { color: var(--faint); font-size: 10.5px; font-weight: 700; letter-spacing: .1em;
-  text-transform: uppercase; padding-top: 4px; }
-dl.facts dd { margin: 0; color: var(--ink); }
-dl.facts a { color: var(--accent); text-decoration: none;
-  border-bottom: 1px solid rgba(15,95,82,.3); }
-details.notes { margin: 24px 0 0; font-size: 12.5px; color: var(--muted); }
-details.notes summary { cursor: pointer; color: var(--muted); padding: 11px 0 0;
-  border-top: 1px solid var(--line); list-style: none; }
-details.notes summary::-webkit-details-marker { display: none; }
-details.notes summary::before { content: "+"; display: inline-block; width: 16px;
-  color: var(--faint); font-weight: 700; }
-details.notes[open] summary::before { content: "−"; }
-details.notes li { margin-bottom: 7px; }
-
-@media (max-width: 860px) {
-  .strip ul { grid-template-columns: repeat(2, 1fr); }
-  .strip li { border-bottom: 1px solid var(--line-soft); }
-  .strip li:nth-child(2n) { border-right: 0; padding-left: 16px; }
-  .strip li:nth-child(2n+1) { padding-left: 0; }
-  .strip li:nth-last-child(-n+2) { border-bottom: 0; }
-}
-@media (max-width: 640px) {
-  .pad { padding: 0 1.15rem; }
-  .topbar .inner { padding: 12px 1.15rem; }
-  .strip ul { padding: 0 1.15rem; }
-}
 @media (max-width: 560px) {
   body { font-size: 17px; }
-  header.masthead { padding-top: 28px; }
-  .strip ul { grid-template-columns: 1fr; }
-  .strip li { border-right: 0; padding: 14px 0 !important; }
-  .kpi-label { min-height: 0; }
-  .kpi-claim { display: none; }
-  .kpi-figure { font-size: 25px; }
-  dl.facts { grid-template-columns: 1fr; gap: 2px; }
-  dl.facts dd { margin-bottom: 10px; }
-  .shell { border-left: 0; border-right: 0; }
+  .page { padding: 30px 1.15rem 48px; }
+  h1 { font-size: 1.5rem; }
 }
 @media print {
-  body { background: #fff; font-size: 10.5pt; }
-  .topbar, details.notes { display: none; }
-  .shell { border: 0; max-width: none; }
+  body { font-size: 10.5pt; }
+  .page { max-width: none; padding: 0; }
   figure { break-inside: avoid; }
   a { color: inherit; }
 }
 </style>
 </head>
 <body>
-<div class="topbar"><div class="inner">
-  <a class="mark" href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, Bonn</a>
-  <a href="./">Event report</a>
-</div></div>
-<div class="shell">
-<header class="masthead pad">
-  <p class="kicker">Energy Planning Week 2026</p>
+<div class="page">
+<header>
   <h1>Building planning ecosystems that survive political cycles</h1>
-  <p class="subtitle">Day 1, Session 2: how countries hold planning capacity across changes of government</p>
-  <div class="meta"><span>1 December 2026</span><span class="dot">·</span>
-    <span>Bonn, Germany</span><span class="tag">Session report</span></div>
+  <p class="when">1 December 2026 | Bonn, Germany</p>
+  <p class="during">This event took place during <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, Bonn, 1 to 4 December 2026</a></p>
 </header>
 
-<section class="strip" aria-label="Key figures">
-<ul>
-<li class="kpi">
-  <span class="kpi-label">German cycle</span>
-  <span class="kpi-figure">4<span class="kpi-unit">years</span></span>
-  <span class="kpi-claim">The System Development Strategy goes to the Bundestag on that cycle from 2027.</span>
-</li>
-<li class="kpi">
-  <span class="kpi-label">Steering committee</span>
-  <span class="kpi-figure">22<span class="kpi-unit">members</span></span>
-  <span class="kpi-claim">Pakistan&#x27;s IEP committee seats federal secretaries, three regulators and six provinces and regions.</span>
-</li>
-<li class="kpi">
-  <span class="kpi-label">Chile ministry</span>
-  <span class="kpi-figure">20+<span class="kpi-unit">units</span></span>
-  <span class="kpi-claim">Each is consulted separately when the plan is built.</span>
-</li>
-<li class="kpi">
-  <span class="kpi-label">Model turnaround</span>
-  <span class="kpi-figure">1<span class="kpi-unit">year</span></span>
-  <span class="kpi-claim">Germany&#x27;s time from formulating the scenarios to running the models.</span>
-</li>
-</ul>
-</section>
+<article>
+<p>Durable scenario work depends on institutions rather than on one-off studies. In the second session of Energy Planning Week 2026, convened by the International Renewable Energy Agency (IRENA) and GET.transform with the Energy Modelling Hub (EMH) and Natural Resources Canada, government planners and modellers examined how countries build planning ecosystems across ministries, universities and research bodies that hold their capacity through changes of government, and how they move from external support to self-sustaining national planning.</p>
 
-<article class="pad">
-<p class="lead">Durable scenario work depends on institutions rather than on one-off studies. In the second session of Energy Planning Week 2026, convened by the International Renewable Energy Agency (IRENA) and GET.transform with the Energy Modelling Hub (EMH) and Natural Resources Canada, government planners and modellers examined how countries build planning ecosystems across ministries, universities and research bodies that hold their capacity through changes of government, and how they move from external support to self-sustaining national planning.</p>
-
-<p class="lead">The session was organised around four themes: institutional mandates and ownership, skills and staff retention, institutionalising modelling tools, and aligning planning with policy and budget cycles. Brad Little, Deputy Director, Natural Resources Canada, moderated.</p>
+<p>The session was organised around four themes: institutional mandates and ownership, skills and staff retention, institutionalising modelling tools, and aligning planning with policy and budget cycles. Brad Little, Deputy Director, Natural Resources Canada, moderated.</p>
 
 <figure>
   <img src="images/session-0082.jpg" alt="A view of the session" width="1600" height="961">
-  <figcaption><span>A view of the session</span><span class="credit">Photo: Benjamin Westhoff</span></figcaption>
+  <figcaption>A view of the session</figcaption>
 </figure>
 
 <p>Florian Knobloch, Federal Ministry for Economic Affairs and Energy (BMWE), Germany, presented the clearest example: a System Development Strategy (SES) anchored in law. Grid planning must take the SES into account, and from 2027 the government submits it to the Bundestag every four years under Section 12a of the Energy Industry Act (EnWG).</p>
@@ -193,7 +94,7 @@ details.notes li { margin-bottom: 7px; }
 
 <figure>
   <img src="images/session-0188.jpg" alt="Participants during the session" width="1600" height="901">
-  <figcaption><span>Participants during the session</span><span class="credit">Photo: Benjamin Westhoff</span></figcaption>
+  <figcaption>Participants during the session</figcaption>
 </figure>
 
 <p>Maqsood traced Pakistan&#x27;s attempt to replace fragmented, sector-by-sector planning with a single Integrated Energy Plan (IEP), steered by a whole-of-government committee and run by a secretariat at the Power Planning and Monitoring Company (PPMC). Decades of silo planning left each sector working in isolation, he explained, and the costs now surface in liquefied natural gas (LNG) contracts, in unregulated tube-well pumping that is pushing water tables down, and in mining energy demand that never enters demand projections.</p>
@@ -210,7 +111,7 @@ details.notes li { margin-bottom: 7px; }
 
 <figure>
   <img src="images/session-9522.jpg" alt="A view of the session" width="1600" height="1137">
-  <figcaption><span>A view of the session</span><span class="credit">Photo: Benjamin Westhoff</span></figcaption>
+  <figcaption>A view of the session</figcaption>
 </figure>
 
 <p>Paredes outlined a participatory process in Chile that is required by law and that brings non-experts in deliberately, because they help turn plans into real action. More than 20 units inside the ministry contribute through separate conversations with each, and the next challenge is the move from scenarios to implementation, with capacity expansion brought inside the scenarios and work continuing on the policy levers available to each plan.</p>
@@ -225,7 +126,7 @@ details.notes li { margin-bottom: 7px; }
 
 <figure>
   <img src="images/session-9719.jpg" alt="A view of the session" width="1600" height="1195">
-  <figcaption><span>A view of the session</span><span class="credit">Photo: Benjamin Westhoff</span></figcaption>
+  <figcaption>A view of the session</figcaption>
 </figure>
 
 <p>A question-and-answer session addressed simpler versus more complex models; the cost of open tools and the departure of skilled staff; the risk of countries talking to machines rather than to each other; responsible use of AI; and data quality.</p>
@@ -242,30 +143,23 @@ details.notes li { margin-bottom: 7px; }
 
 <figure>
   <img src="images/session-9863.jpg" alt="Participants during the session" width="1600" height="1028">
-  <figcaption><span>Participants during the session</span><span class="credit">Photo: Benjamin Westhoff</span></figcaption>
+  <figcaption>Participants during the session</figcaption>
 </figure>
 </article>
 
-<footer class="pad">
-<dl class="facts">
-  <dt>Organiser</dt><dd>Energy Modelling Hub, Natural Resources Canada, with IRENA and GET.transform</dd>
-  <dt>Contact</dt><dd><a href="mailto:LTES@irena.org">LTES@irena.org</a></dd>
-  <dt>More</dt><dd><a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, IRENA</a></dd>
-  <dt>Photos</dt><dd>Benjamin Westhoff</dd>
-</dl>
-<p class="provenance">Session: Energy Planning Week 2026, 1 December 2026. Event metadata read from the organiser's event page. Report written from session notes.</p>
-
-<details class="notes">
-  <summary>Sourcing notes (not part of the report)</summary>
-  <ul>
-    <li>The session was opened by the moderator, Brad Little, and by Edouard Clement, Executive Director of the Energy Modelling Hub. Neither set of remarks is covered here: the source notes do not record them.</li>
-    <li>The keeper of the “unicorns” remark is not identified in the source notes. It is reported without a name because it concerns Germany.</li>
-    <li>The source notes read Germany's climate-neutrality year as 2035. Germany's legal target is 2045. The year is therefore omitted above.</li>
-    <li>IRENA was listed among Pakistan's partners with a question mark in the source notes and is left out of the partner list pending confirmation.</li>
-    <li>Lesotho's tool names were unclear in the source notes and are described generically as open-source spatial electrification tools.</li>
-    <li>Captions are descriptive. No nameplate was legible in the photographs, so no photograph is captioned with a name.</li>
-  </ul>
-</details>
+<footer>
+<p><strong>Organizer:</strong> Energy Modelling Hub, Natural Resources Canada, with IRENA and GET.transform</p>
+<p><strong>Contact:</strong> <a href="mailto:LTES@irena.org">LTES@irena.org</a></p>
+<p><strong>For more information:</strong> <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, IRENA</a></p>
+<p class="credit">All photos are free to use with attribution. Please use: Photo by Benjamin Westhoff.</p>
+<h2>Selected images</h2>
+<ul>
+  <li>A view of the session</li>
+  <li>Participants during the session</li>
+  <li>A view of the session</li>
+  <li>A view of the session</li>
+  <li>Participants during the session</li>
+</ul>
 </footer>
 </div>
 <script type="application/ld+json">
