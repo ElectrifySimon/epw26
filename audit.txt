@@ -1,0 +1,12 @@
+paragraphs 25  sentences 47  figures 5  words 1293
+words/sentence  mean 27.5  median 27.0  max 64   (spec 28.5 / 28 / 51)
+words/paragraph mean 51.7  median 52.0   (spec 58.8 / 54)
+sentences/paragraph 1.88   (spec 2.06)
+reporting verbs 13 distinct, 22 hits   (spec 25 / 63)
+   noted 3, said 3, argued 3, explained 2, added 2, identified 2, stressed 1, outlined 1, spoke about 1, observed 1, admitted 1, presented 1, countered 1
+direct quotes 2   (spec 6 per 2 pages)
+percent spelled 0  percent sign 0   (spec spelled only)
+em dash 0  en dash 0   (spec 0)
+mid-sentence 'he/she said' 2   (spec 2 per 2 pages)
+banned phrases: none
+openers: name-led 16  participle/scene 9   (spec 19 / 12)
