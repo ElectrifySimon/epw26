@@ -8,17 +8,19 @@ Nadeem Goussous opened the lunch session by asking the room to look past the exc
 
 Offering context, he noted that the agency's long-term energy scenarios network had tackled governance a year earlier, when practical use cases in scenario work were still thin and the debate concerned rules rather than tools. He identified one analyst who built a graphical interface for the PyPSA modelling framework while working with a single AI assistant, and said most of what the panel would show had appeared in the past year.
 
+[FIGURE: ph1.png | A view of the session as it opened]
+
 Yunshu Li, an energy system analyst in the Planning and Economic Studies Section of the International Atomic Energy Agency, highlighted three uses of AI across the modelling chain, from data collection to the analysis and communication of results. Her agency joined the network this year and has supported member states on planning strategy, on training in its tools and on building national capacity for decades.
 
 Turning to the first example, she reported a nuclear construction cost database built in the past two months, holding 1,360 cost figures for 500 reactors and tracing each figure to one of 137 public sources. AI extracted tables from PDFs and scanned reports, located usable sources for manual checking, and wrote the code for the database, its import routines and the viewer.
-
-[FIGURE: ph1.png | A view of the session]
 
 She stressed that the database has two limits: cost data for some regions is simply not published, and currency conversion was left to the user rather than fixed by the tool. A second example automated a China model covering 31 provinces and cities, replacing an Excel workflow that demanded copy-pasting and manual charts with an interface that builds, solves and processes the model.
 
 A dashboard built alongside it shows energy mix, dispatch and emissions into the future, and the workbench let colleagues in China run 40 sensitivities in two days. She added that a simple dispatch model of the Spanish electricity market, uncalibrated and unfit for policy, was useful for probing time resolution, nuclear operating constraints, ramp rates and whether batteries were included.
 
 A question from James of Esim in Ireland asked whether the interface had accelerated collaboration across continents. Li explained that removing manual steps had made users more independent, and that training time on the older MESSAGE interface had largely fallen away. She admitted the previous version was old school, with training spent on which buttons to click and which files to open.
+
+[FIGURE: ph2.png | A view of the session during the IAEA presentation]
 
 Alessandro Chiodi, operations manager and co-founder of E4SMA, used his slot to trace 50 years of the TIMES modelling community rather than to demonstrate a product. He outlined a community of 23 contracting parties and around 200 working groups, formed after the oil shock of the 1970s and facing what he called a comparable moment now.
 
@@ -36,17 +38,19 @@ An embedded MCP server, the protocol that connects language models to software, 
 
 Mark Howells, director of Climate Compatible Growth, outlined a programme funded mainly by the UK government to 2030 that supports some 20 modelling tools along what he calls the chain from data to deal. He argued that no government he has worked with uses a single tool, which is why the programme is building Mosaic, a set of interchangeable components rather than one ecosystem.
 
+[FIGURE: ph3.png | A view of the room during the tool demonstrations]
+
 He explained that at the centre sits an AI layer that writes APIs for whichever tool a workflow needs, so solar data can pass into a generation expansion model, then a dispatch model, then a finance model. He reported that the team had rewritten the GNU MathProg language in Rust, producing an open source alternative to GAMS that runs faster than the commercial solver, linopy and JuMP.
 
 Turkey's COP presidency used a national integrated assessment model from the programme, Clues Plus Plus, to prepare nationally determined contributions more ambitious than earlier ones and to move faster on financing. He urged the community to close a governance gap, since confident projections from general models leave no audit trail for public decisions. He called for shared assurance, so an analyst under pressure can tell where a tool is reliable and where it is not.
-
-[FIGURE: ph2.png | A view of the session]
 
 Matt Gray, co-founder and chief executive of Transition Zero, outlined Scenario Builder, a free cloud platform that accepts models from PyPSA and OSeMOSYS and carries model-ready data for more than 160 countries. He reported that an agentic loop, benchmarked on thousands of internal models and the Open Energy Benchmark, produced a fork of the HiGHS solver 16 times faster than the standard version in five weeks.
 
 The exercise consumed about USD 1,000 of tokens across five weeks of agent runs, against an estimated three and a half years for one senior optimisation expert. He emphasized that responsible use depends on the user, since a harnessed assistant inside Scenario Builder suits policymakers and time-pressed analysts, while the local Conductor application, out on 11 December, ships without a harness.
 
 Nabin Raj Gaihre, co-founder and chief revenue officer of VIDA, showed a geospatial platform used by the government of Nigeria inside a World Bank financed electrification programme worth a billion dollars. He pointed out that the system maps 150,000 communities, extracting buildings, power lines, roads, health facilities and night lights, and generates a profile for each one covering building counts, distances to services and solar resource.
+
+[FIGURE: ph4.png | A view of the session during the discussion of high-resolution demand data]
 
 Asked about newer applications, he explained a Laos to Cambodia interconnection screening that assembled biodiversity, road, power and climate risk layers in half an hour and returned three routes, one cheap but crossing a sensitive zone and one all but impossible for lack of roads. Work that would have taken months of pre-feasibility study became an afternoon's task.
 

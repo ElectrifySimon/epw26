@@ -8,6 +8,8 @@ Energy Planning Week 2026 devoted its second morning to a question now at the ce
 
 Constantinescu, opening the session, noted that the last five years brought two crises to Europe and left a visible mark on energy costs. Fuel markets, trade relationships and the supply chains that carry renewables and electrification equipment had driven that effect, and she set the trilemma of competitiveness, security and sustainability as the place where the pressure would be traded off.
 
+[FIGURE: ph1.png | A view of the session as it opened]
+
 She identified three tasks for the modelling community: exploring alternative futures and testing exposure to disruption, analysing how policy choices are made and which dependencies need early attention, and reviewing assumptions as new information arrives. IRENA's World Energy Transition Outlook, prepared for the COP 31 presidency, was the example she gave for the first of them, alongside the work on critical dependencies.
 
 Reshma Francy, associate director for policy pathfinding and the World Energy Trilemma at the council, outlined the September report Rebalancing World Energy and a network of committees reaching more than 3,000 organisations. The index behind it dates from 2009, and the council now reads the trilemma less as a ranking than as a shared frame for conversation with decision makers.
@@ -22,9 +24,9 @@ Francy, returning to the trade-offs, identified the consumer as the one voice ab
 
 Five issues she emphasized as candidates for the next round of uncertainty were water and energy, cybersecurity, critical minerals, workforce capability and demand-side transformation. Her closing argument was that the framework should surface trade-offs, work the interfaces between energy and the rest of the economy, and build legitimacy inside planning rather than after the models are finished.
 
-[FIGURE: ph1.png | A view of the session]
-
 Constantinescu, turning to the Strait of Hormuz crisis of this year, said the measures IRENA proposed in May were meant to serve the transition, not only to dampen prices. Distributed renewables, efficiency and battery-enabled flexibility covered the first six months, and project acceleration, investment links and grid bottlenecks took the horizon to a year, with electrification, stable frameworks and supply chains beyond it.
+
+[FIGURE: ph2.png | A view of the panel during the World Energy Council's scenario presentation]
 
 Fossil fuel dependence bites at once because the fuel is consumed, while technology and critical material dependence grows with electrification and competes with defence and data centres for the same supply. Sensitivity analysis on fuel prices and disruption duration, stress testing of system adequacy and alternative long-term pathways were the tools she underscored as standard practice.
 
@@ -39,6 +41,8 @@ He said the security layer rests on seven liquefied natural gas plants, undergro
 The method rested on sensitivity runs built on the European Commission's central fuel price case, he explained, and tested at 25 percent above and below that central case in both directions. His plan also carries a baseline and a target scenario, separated by about USD 263 billion of additional investment and a growth gain of roughly 3 percent over the baseline.
 
 Juan Lucero, coordinator at Panama's national energy secretariat, explained that his country is updating a plan a decade old and is already absorbing the shocks it was meant to anticipate. Renewables supply 75 percent of electricity, but drought cut the share to 50 percent in 2019, so imported fuel fills the gap at prices set abroad. The Panama Canal adds a second channel, since trade volumes and conflict reach the income that funds the system.
+
+[FIGURE: ph3.png | A view of the session during the discussion of security of supply in Spain]
 
 Lucero, on subsidies, argued that earlier reliance on fuel support was a short-term answer a fiscally responsible government has set aside, and that the electricity law is being revised to move support toward newer technology. That shift is itself a trade-off between innovation and the fiscal cost of keeping existing subsidies in place for mature technologies.
 
@@ -58,12 +62,12 @@ Speaking from the floor as a Mexican based in Mexico, Luis of the International 
 
 Pérez Nombela answered from the Spanish case where almost all fossil fuel is imported, and identified diversification of supplier countries and energy sources as the route that reduces the political risk carried by that import bill. A mix built on domestic resources turns that diversification into energy independence rather than simply spreading the same exposure across a longer list of suppliers.
 
+[FIGURE: ph4.png | A view of the room during questions from the floor]
+
 Francy, distinguishing foresight from scenarios, argued that normative outlooks describe preferred futures while foresight is where black swan events force assumptions to be challenged. The council drew on that practice in 2019 when it published a deliberately disruptive scenario, and corporate strategy development uses the same approach for the same reason, which is that assumptions must break before they can be rebuilt.
 
 Asked whether a plan that is constantly revised serves better than one large announcement, Jose Campos of the European Bank for Reconstruction and Development reported an assignment begun with a ministry in 2022 that is still cycling through assumption reviews. He put two questions, whether a continuously updated plan beats one big one, and whether grid assessment belongs inside the plan rather than after it.
 
 Lucero, on the last question, argued for one long-term plan that sets the big picture and shorter plans beneath it, built through consultation with the private sector and the population so the result outlives its administration. What a country needs is “the planning more than the plan”, and grids need their own granular instruments because a long-term plan cannot hold that detail.
-
-[FIGURE: ph2.png | A view of the session]
 
 In closing remarks, Constantinescu set out the dimensions the session had exposed: a time dimension between the immediate shock and the long pathway, a security dimension beside decarbonisation, and an industrial dimension the energy plan cannot ignore. The national examples showed how hard it is to move inside geopolitical uncertainty, and she called for them to be carried into the modelling work.
