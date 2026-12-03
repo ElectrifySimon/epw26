@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Climate risks and adaptation in national energy scenarios</title>
+<meta name="description" content="The fifth session of Energy Planning Week 2026 took up the risk side of planning, asking how a changing climate alters what a power system must supply and what it can physically de">
+<meta property="og:title" content="Climate risks and adaptation in national energy scenarios">
+<meta property="og:type" content="article">
+<meta property="og:image" content="images/session-0082.jpg">
+<meta name="theme-color" content="#0073ab">
+<link rel="canonical" href="./">
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 400 700;
+  font-display: swap; src: url('../fonts/montserrat-latin.woff2') format('woff2'); }
+
+:root {
+  /* identity, from the participant portal and IRENA Brand Guidelines */
+  --forum: #0073ab; --gcep: #00a3ca; --impl: #f1d64b;
+  --ink: #012a3d; --ink-2: #575757;
+  --body: #16323f; --meta: #4a5a66; --small: #55636d;
+  --rule: #d6e0ea; --rule-soft: #e9f0f8;
+  --paper: #eef3f8; --surface: #ffffff;
+  --accent: #0073ab; --accent-deep: #005f8f;
+  --font: 'Montserrat', 'Segoe UI', system-ui, sans-serif;
+  /* spacing: one 8px scale */
+  --s1: 8px; --s2: 12px; --s3: 16px; --s4: 24px; --s5: 40px; --s6: 64px;
+  /* type: five steps */
+  --t-display: clamp(1.75rem, 3.6vw, 2.35rem);
+  --t-lead: 19.5px; --t-body: 18px; --t-small: 14px; --t-label: 11px;
+  --shadow: 0 1px 2px rgb(10 29 40 / .06), 0 6px 14px -8px rgb(10 29 40 / .10),
+            0 28px 60px -26px rgb(10 29 40 / .38);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--body); font-family: var(--font);
+  font-size: var(--t-body); line-height: 1.72; font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(115% 80% at 50% -18%, #fbfdff 0%, rgba(251,253,255,0) 58%),
+    linear-gradient(180deg, var(--paper) 0%, #e8eff7 100%);
+  background-attachment: fixed; }
+::selection { background: #cfe3f2; color: var(--ink); }
+
+.page { max-width: 50rem; margin: var(--s6) auto; background: var(--surface);
+  border: 1px solid var(--rule-soft); border-radius: 12px;
+  box-shadow: var(--shadow), inset 0 1px 0 #fff;
+  padding: var(--s6) var(--s6) var(--s5); position: relative; overflow: hidden; }
+.tricolour { position: absolute; inset: 0 0 auto 0; height: 4px; display: grid;
+  grid-template-columns: 46fr 20fr 20fr; }
+.tricolour span:nth-child(1) { background: var(--forum); }
+.tricolour span:nth-child(2) { background: var(--gcep); }
+.tricolour span:nth-child(3) { background: var(--impl); }
+
+/* ---------- brand header ---------- */
+.brandbar { display: flex; align-items: center; gap: var(--s2);
+  margin: calc(-1 * var(--s6)) calc(-1 * var(--s6)) var(--s5);
+  padding: var(--s3) var(--s6) var(--s3); border-bottom: 1px solid var(--rule-soft);
+  background: linear-gradient(180deg, #fbfdff, #f6fafd);
+  text-decoration: none; }
+.brand__mark { width: 1.45rem; height: 2rem; flex: none; transform: translateY(1px);
+  background:
+    linear-gradient(var(--forum) 0 0) 0 0      / 100% 46% no-repeat,
+    linear-gradient(var(--gcep) 0 0) 0 54%     / 100% 20% no-repeat,
+    linear-gradient(var(--impl) 0 0) 0 100%    / 100% 20% no-repeat; }
+.brand__text { display: flex; flex-direction: column; line-height: 1.06; }
+.brand__name { color: var(--ink); font-weight: 700; font-size: 1.1875rem;
+  letter-spacing: -.014em; }
+.brand__year { color: var(--ink-2); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .01em; }
+.brand__link { margin-left: auto; font-size: 11.5px; font-weight: 600;
+  letter-spacing: .1em; text-transform: uppercase; color: #3d4b57;
+  padding-bottom: 3px; border-bottom: 1px solid rgba(0,115,171,.25); }
+.brandbar:hover .brand__link { color: var(--accent); border-bottom-color: var(--accent); }
+
+a { color: var(--accent); text-decoration: none;
+  border-bottom: 1px solid rgba(0,115,171,.32); padding-bottom: .5px;
+  transition: border-color .15s ease, color .15s ease, background-color .15s ease; }
+a:hover { color: var(--accent-deep); border-bottom-color: var(--accent-deep);
+  background: rgba(0,115,171,.05); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+h1 { font-size: var(--t-display); line-height: 1.16; font-weight: 600;
+  letter-spacing: -.019em; color: var(--ink); margin: 0 0 var(--s3); text-wrap: balance; }
+.when { margin: 0 0 var(--s1); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .02em; color: var(--meta); }
+.during { margin: 0 0 var(--s5); padding-top: var(--s3); font-size: var(--t-small);
+  line-height: 1.6; color: var(--meta); border-top: 1px solid var(--rule); }
+
+article p { margin: 0 0 var(--s4); }
+article > p:first-of-type { font-size: var(--t-lead); line-height: 1.62; color: #12303d; }
+
+figure { margin: var(--s5) 0 var(--s4); }
+figure img { display: block; width: 100%; height: auto; border-radius: 6px;
+  box-shadow: 0 1px 1px rgb(10 29 40 / .05), 0 10px 26px -16px rgb(10 29 40 / .38); }
+figcaption { margin-top: var(--s2); font-size: var(--t-small); line-height: 1.5;
+  color: var(--small); text-align: center; }
+figcaption strong, footer ul strong { font-weight: 600; color: var(--ink); }
+
+footer { margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--rule);
+  font-size: var(--t-small); line-height: 1.75; color: var(--body); }
+footer p { margin: 0 0 var(--s1); }
+footer .label { display: inline-block; min-width: 10.5rem; font-size: var(--t-label);
+  letter-spacing: .1em; text-transform: uppercase; color: var(--meta); font-weight: 500; }
+footer .credit { margin-top: var(--s3); padding-top: var(--s3);
+  border-top: 1px solid var(--rule-soft); color: var(--small); }
+footer h2 { font-size: var(--t-label); font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--meta); margin: var(--s4) 0 var(--s2); }
+footer ul { list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: 1fr 1fr; gap: var(--s1) var(--s4); color: var(--small); }
+
+@media (max-width: 720px) {
+  body { background: var(--surface); }
+  .page { margin: 0; border: 0; border-radius: 0; box-shadow: none; max-width: none;
+    padding: var(--s5) var(--s4) var(--s4); }
+  .brandbar { margin: calc(-1 * var(--s5)) calc(-1 * var(--s4)) var(--s5);
+    padding: var(--s3) var(--s4); border-radius: 0; }
+  .brand__link { display: none; }
+  article > p:first-of-type { font-size: var(--t-body); }
+  figure { margin: var(--s4) 0; }
+  footer .label { display: block; min-width: 0; margin-bottom: 2px; }
+  footer p { margin-bottom: var(--s2); }
+  footer ul { grid-template-columns: 1fr; }
+}
+@media print {
+  body { background: #fff; font-size: 10.5pt; }
+  .page { margin: 0; padding: 0; box-shadow: none; border: 0; border-radius: 0; max-width: none; }
+  .brandbar { margin: 0 0 18pt; padding: 0 0 8pt; background: none; border-radius: 0; }
+  figure img { box-shadow: none; }
+  figure { break-inside: avoid; }
+  a { color: inherit; border: 0; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header>
+  <a class="brandbar" href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">
+    <span class="brand__mark" aria-hidden="true"></span>
+    <span class="brand__text">
+      <span class="brand__name">Energy Planning Week</span>
+      <span class="brand__year">2026 · Bonn</span>
+    </span>
+    <span class="brand__link">Session report</span>
+  </a>
+  <h1>Climate risks and adaptation in national energy scenarios</h1>
+  <p class="when">2 December 2026 | Bonn, Germany</p>
+  <p class="during">This event took place during <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026</a></p>
+</header>
+
+<article>
+<p>The fifth session of Energy Planning Week 2026 took up the risk side of planning, asking how a changing climate alters what a power system must supply and what it can physically deliver. IRENA convened it with GET.transform, GIZ hosted it at the Campus Forum in Bonn, and Alessia De Vita moderated a session that ran research first and country cases second.</p>
+
+<p>Alessia De Vita, the moderator, opened with the temperature record, noting that Copernicus data from the European Space Agency had put the world at 2 degrees Celsius rather than 1.5 over ten recent days. Nuclear plants in Europe had stopped running for drought and heat during the summer, she added, and hydropower plants in Central America were short of water.</p>
+
+<p>Charlie Heaps, senior scientist and LEAP developer at the Stockholm Environment Institute, stressed that long term energy scenarios have generally treated weather systems and hydrology as static when both are changing quickly. The demand side, where most climate impacts land on people rather than on grids, is in his view the weakest part of the modelling. Noting that adaptation work has concentrated almost entirely on the supply side, he pointed out that hydropower might in future serve peak load rather than base load as hydrology shifts, and that artificial intelligence could widen who takes part in the modelling rather than supply the answers.</p>
+
+<p>Seoungho Lee, associate research fellow at the Korea Energy Economics Institute, explained that extreme weather was long a marginal concern in a country with four distinct seasons. Rising average temperatures have since moved peak electricity demand back to summer, after electric heating had shifted it to winter in the 2000s, and cooling now shapes building consumption.</p>
+
+<p>Pointing to the scenarios his institute runs, Lee reported that heating degree days fall and cooling degree days rise across all three shared socioeconomic pathways used in the outlook. A twelfth basic plan for electricity supply and demand, due next year, expects solar capacity to rise from 30 gigawatts in 2024 to 86 gigawatts in 2030 and 155 gigawatts in 2040.</p>
+
+<p>Maxime Gersch-Souvignet, head of climate risk analytics at United Nations University, presented Climada, an open source platform built on insurance industry models developed with Swiss Re and ETH and extended since by a wider community. Decision makers, he explained, ask in sequence about exposure, about adaptation options and about finance, and the platform holds all three in one model.</p>
+
+<p>Climada, he added, models hazards, the assets exposed to them and the measures that reduce their impact, including early warning and ecosystem based adaptation alongside hard infrastructure. A study with GIZ in Pakistan mapped flood and drought exposure across regions at about ten kilometre resolution with government stakeholders, and a collaboration with IRENA is beginning.</p>
+
+<figure>
+  <img src="../images/ph1.png" alt="A view of the session" width="1600" height="1600">
+  <figcaption>A view of the session</figcaption>
+</figure>
+
+<p>Sydney Zimba, of the Southern African Power Pool, brought the Zambian case to the floor, reporting that drought cut hydropower dispatch to perhaps under 10 percent in 2024 and for part of 2025. Cyclone Idai had also damaged equipment and disrupted supply across the pool, and he asked whether the new tools could say when such an event would next occur.</p>
+
+<p>Noting that energy and water models can already be joined, Heaps countered that scale is the real barrier, since water planners think in basins such as the Zambezi while energy planners think nationally. Getting two models to talk, he argued, is a smaller problem than getting two professions to share one map. Asked how a society should act on a one percent chance of catastrophe next year, he replied that the harder task comes after the numbers.</p>
+
+<p>Noting that Morocco uses LEAP for demand projection, for supply and demand balancing and for its reference and mitigation scenarios, a participant from the floor asked about other uses of the same platform. Could the tool, the participant wanted to know, also extend to energy, water and food nexus analysis and to the calculation of external costs?</p>
+
+<p>Pointing to the criticism that modellers count only what they can measure, Heaps admitted the community had been guilty of “<em>confusing what you can count with what counts</em>”, so that issues which resist modelling drop out of policy advice. The institute has done substantial work joining energy with water and with air pollution, he noted, and he urged the community to keep building those links.</p>
+
+<p>Offering the insurance industry as a comparison for adaptation spending, Georges Papai of Elia Grid International observed that clients ask more readily about the cost of resilience than about the probability of a hazard. He suggested reversing the question, starting from how much extra cost a system can absorb and what protection that money buys.</p>
+
+<p>Noting that probabilistic and stochastic language reaches very few decision makers, Gersch-Souvignet said the community converts risk into money where it can, including intangible losses such as lives or religious sites. That lets a government compare a marketplace against a grid transformer when it has money for only one, which is the comparison a budget decision requires.</p>
+
+<p>Offering a way to structure that choice between layers of protection, Gersch-Souvignet introduced risk layering, which separates the frequency of an extreme event from its intensity. The hundred year flood is both a frequency and a strength, he explained, and dams are already designed for a chosen return period. Protection is then built in layers, with insurance or reinsurance covering the residual above the layer a country chooses to carry.</p>
+
+<figure>
+  <img src="../images/ph2.png" alt="A view of the session" width="1600" height="1600">
+  <figcaption>A view of the session</figcaption>
+</figure>
+
+<p>Ines Jacob, of IRENA, showed how climate evidence reaches a plan, using a capacity building programme with planners from Central Africa built on the institute&#x27;s long term scenario framework. One hydropower plant in Cameroon is sized at 500 megawatts by 2040 under reference hydrology, she reported, and the same model on the same demand changed that result under dry year conditions.</p>
+
+<p>Jacob, setting out the options, identified least regret assets that hold up across a wide range of climate futures, climate sensitive assets that have to be retested and possibly redesigned, and assets that diversify supply precisely because they fail under different conditions. Diversity matters, she emphasized, since dry years that cut hydropower are often sunny years that suit solar.</p>
+
+<p>Pointing to the limits of the capacity expansion models used in planning, Jacob noted that they say what to build but not whether a substation beside a river survives a flood. In El Salvador, IRENA mapped generation assets, substations and towers against flood, drought and heat indicators, and found that every substation faced very high heat wave risk by mid-century.</p>
+
+<p>Jacob, on the policy step, emphasized that El Salvador used some of the recommendations in the adaptation section of its updated nationally determined contribution. Writing resilience into a national plan, she argued, eases financing and approval, because investors and regulators move more readily on a stated national priority than on a single project proposal that must justify itself.</p>
+
+<p>Pointing to a system of about 22,000 megawatts that runs roughly 60 percent on hydro, Laura Cristina Marín Ortiz of UPME described a fleet with 30 percent thermal capacity on gas, coal and liquids, with solar making up the rest and no wind in service. Seasonal storage normally carries the system across the dry months, she said, but this year the rains failed early, leaving hydro inflows 47 percent below normal.</p>
+
+<p>Marín Ortiz, on demand, reported growth of 6 percent against a usual 2 or 3 percent, with the Caribbean zone up more than 30 percent on air conditioning, because national projections use an average temperature rather than the temperature of each zone. The institute puts a 75 percent probability on the strongest El Niño in 80 years, she noted, which leaves high temperatures, high demand and low inflows at once.</p>
+
+<p>Malaika Charles, of the Saint Lucia utility, pointed out that the island has seven substations and a largely diesel fleet, with 97 percent of generation from diesel and a 3 megawatt solar farm in the south. The hazards are tropical cyclones, in wind and in flooding, and landslide risk complicates the usual answer of putting lines underground.</p>
+
+<p>Charles, on the network, added that the solar farm and the geothermal resource both sit in the south, away from the main load centres in the north, so losing the southern transmission loop also loses the renewables. A category 5 hurricane would take the line by wind or by landslide, she said, and these are the decisions the utility is weighing.</p>
+
+<p>Noting that Ottawa had its first November without snow, Brad Little of Natural Resources Canada reported that the country now records floods, droughts, wildfires, derechos and ice storms in regions that rarely saw them. Eastern Ontario has displaced Saskatchewan as the country&#x27;s tornado alley, he observed, and Canada Day was cancelled after 120 millimetres of rain fell in one hour.</p>
+
+<p>Little, on planning, explained that Canadian provinces have leaned on interconnections with the United States, so hydro provinces in drought now import where they once exported. The North American Electric Reliability Corporation has begun writing planning standards for extreme events on the basis of 15 years of data, he noted, and he sees a disconnect between national climate projections and what the sector plans for.</p>
+
+<p>Marín Ortiz, on trade, added that Colombia is interconnected with Ecuador, which complements its seasons, and is planning links to Panama and later Peru. Transmission decides whether generation arrives on time, she observed, which is why one delayed substation in the north has held back several thousand megawatts of wind that investors were ready to build.</p>
+
+<p>Asked what the utility would want from the research community, Charles said the Climada presentation matched what Saint Lucia needs, since quantified and mapped effects would help close its first integrated resource plan. The data now available to the utility is thin, she explained, and a mapped risk would give the plan a basis it does not have.</p>
+
+<p>Charles, on financing, reported that the utility dropped commercial insurance as not cost effective and set up a self insurance fund alongside a parametric policy taken through a Caribbean facility. A first estimate of probable maximum loss shows a deficit against current provision, she said, adding that three forthcoming projects, including a 10 megawatt solar farm specified for a category 5 storm, are being planned for resilience.</p>
+
+<p>Little, on process, argued that no wholesale change to planning cycles is needed, but that public institutions discount extreme events and should make room in their daily work for black swan analysis. Planning retreats rarely examine such events in depth, he added, so institutions ignore them until they arrive and then treat the damage as a rupture.</p>
+
+<p>Charles, on the record, observed that Saint Lucia has no category 5 hurricane going back to the 1850s, that much of its infrastructure is built to category 3, and that some in her circles doubt the risk justifies heavier investment. There is even a theory, she said, that the shape of the archipelago turns storms away from the island before they arrive.</p>
+
+<p>Pointing to the weak link between extreme climate events and social unrest, Jose of the International Bank for Reconstruction and Development asked whether utilities were preparing public communication. Marín Ortiz, conceding the point, admitted that each El Niño brings the same emergency regulation and the same outcome, and that the lesson is to fold climate risk into the method itself.</p>
+
+<p>Noting that linking water and energy models is costly and hard to keep updated, Heaps asked whether the room runs them together, and suggested that reduced form hydrology inside an energy model might serve better. A full coupling, he added, is more than most planning institutions can maintain between updates.</p>
+
+<p>Noting that hydrology models are large, detailed and hard to aggregate, De Vita reported that the two professions struggle to read each other&#x27;s variables even when the same files are shared. The variables often mean different things to the two groups, she added, which is where joint modelling work usually stalls.</p>
+
+<p>Asked whether the planning process itself creates the blind spots, Reshma Francy of the World Energy Council put the question to the panel. Little, in reply, countered that the barrier is human rather than structural, since planning cycles do not routinely make space for events nobody expects.</p>
+
+<p>Little, conceding the point, admitted that a standard built on the past 15 years of data begs the question of whether the future climate will resemble that record. He pointed to a policy horizons group in the Canadian federal government, and argued that institutions need to be more receptive to events they cannot yet price.</p>
+
+<p>Offering a summary that began with the demand side data gaps, De Vita set out the Korean use of shared socioeconomic pathway scenarios and Climada as a window onto disaster risk practice. She framed the choice ahead as whether to plan for the hundred year flood or to assume such floods arrive every three years, and who would pay for either of them.</p>
+</article>
+
+<footer>
+<p><span class="label">Organizer:</span> IRENA and GET.transform</p>
+<p><span class="label">Contact:</span> <a href="mailto:LTES@irena.org">LTES@irena.org</a></p>
+<p><span class="label">For more information:</span> <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, IRENA</a></p>
+
+</footer>
+</main>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Event", "name": "Climate risks and adaptation in national energy scenarios", "startDate": "2026-12-02T13:30:00+01:00", "endDate": "2026-12-02T15:45:00+01:00", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode", "location": {"@type": "Place", "name": "GIZ Campus Forum, Bonn", "address": {"@type": "PostalAddress", "addressLocality": "Bonn", "addressCountry": "DE"}}, "organizer": [{"@type": "Organization", "name": "IRENA"}, {"@type": "Organization", "name": "GET.transform"}]}
+</script>
+</body>
+</html>
