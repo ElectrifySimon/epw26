@@ -8,6 +8,8 @@ Brazil's national energy plan, and the ten-year expansion plan alongside it, wer
 
 Stefanie Bradtner of GIZ, who hosted the session, noted that Brazil had gained from the peer exchange the network offers and would present two planning instruments in illustration. She set the country case at the head of a day that would pass through geopolitical uncertainty, artificial intelligence in power systems, and climate risk and adaptation in national energy scenarios.
 
+[FIGURE: ph1.png | A view of the session as it opened on the second morning]
+
 Daniel Russo, who was at IRENA when the network started, explained that the Long Term Energy Scenarios Network, the LTES Network, began in 2018 and that Brazil's Energy Research Office already carried a near mythical reputation among its members. A team of dozens had been devoted to energy planning there for more than a decade, which was why the office had been invited to open the programme.
 
 Filipe de Pádua, opening for the office, pointed out that this was his second Energy Planning Week, after 2024, and that the event had grown in the countries and regions represented. The value of bringing planners together, he went on, lay in that widening of the room and in the exchange it allowed between countries.
@@ -18,9 +20,9 @@ Pádua, whose office runs both, identified two instruments that carry the system
 
 Lidiane de Almeida Modesto, taking the floor, traced the National Energy Plan from its first edition in 2007, with a horizon of 2030, through a further edition in 2020 to PNE 2055, released recently by EPE and the ministry. All of the studies behind the plan are published on the office's website.
 
-Pointing to the exercise she explained that PNE 2055 was built in three stages, scenario development, scenario quantification and strategy development, with an integrated energy planning model used for quantification for the first time. The strategy stage drew on the results of the first two, and challenges for the future system were drawn from the quantified scenarios, with recommendations following from the challenges the team ranked as most pressing.
+[FIGURE: ph2.png | A view of the session during the presentation of the ten-year expansion plan]
 
-[FIGURE: ph1.png | A view of the session]
+Pointing to the exercise she explained that PNE 2055 was built in three stages, scenario development, scenario quantification and strategy development, with an integrated energy planning model used for quantification for the first time. The strategy stage drew on the results of the first two, and challenges for the future system were drawn from the quantified scenarios, with recommendations following from the challenges the team ranked as most pressing.
 
 Noting Brazil's place on the Forum timeline she reported that the country had taken part since the process began, and that two EPE initiatives on scenario building had grown into courses teaching the methodologies the office now uses. The 2026 edition adds another point to a line that runs without a break from 2018.
 
@@ -38,9 +40,9 @@ Pointing to the differences between the three she placed net zero first, with th
 
 Filipe de Pádua, returning with the seven challenges that EPE had identified across the ten-year plan and PNE 2055, put the growth of demand first. Total energy demand rises by 20 percent between 2026 and 2036 and electricity demand by 39 percent, while the long term scenarios put electricity demand in 2055 at between 2.6 and 4.2 times its 2025 level. The conclusion he drew was blunt: “We need to prepare for a larger economy that will use much more electricity.”
 
-Pádua, on the second challenge, stressed that supply has to expand while the renewable position holds, with total supply up 24 percent to 2036 and the renewable share edging from 50.2 to 51.2 percent. PNE 2055 lifts that share to between 61 and 81 percent of total supply depending on the scenario, an advantage that still demands planning for security of supply.
+[FIGURE: ph3.png | A view of the session during the walk through the PNE 2055 work areas]
 
-[FIGURE: ph2.png | A view of the session]
+Pádua, on the second challenge, stressed that supply has to expand while the renewable position holds, with total supply up 24 percent to 2036 and the renewable share edging from 50.2 to 51.2 percent. PNE 2055 lifts that share to between 61 and 81 percent of total supply depending on the scenario, an advantage that still demands planning for security of supply.
 
 Pointing to the capacity figures he emphasized that a rising share of wind and solar makes flexibility matter as much as energy itself. Installed capacity grows by about 110 gigawatts over ten years, reaching 382 gigawatts in 2036. Batteries, demand response, pumped storage and hydropower enter as flexibility resources, and Brazil was holding its first battery storage auction that very day, while the long term view keeps hydropower, flexible thermal generation, storage and distributed resources in the mix.
 
@@ -51,6 +53,8 @@ Pointing to the mineral intensity of the transition he put the increase at 53 pe
 Pointing to the investment figures he put the need at around USD 600 billion for 2027 to 2036 across oil and gas, power generation, transmission, biofuels and distributed energy resources. Those figures are estimates rather than contracted projects, and planning that is clear about them reduces uncertainty and improves predictability for public and private investors alike.
 
 Noting that planning itself has to change he called for more scenarios, more sensitivity analysis, better data, more frequent monitoring and closer coordination between the different areas of the energy sector as the system grows more variable. Planning is not a fixed process and has to evolve with the system it describes.
+
+[FIGURE: ph4.png | A view of the room during the discussion of new electricity loads]
 
 In closing remarks, Filipe de Pádua described planning as an instrument of state and set out what the network had changed. PNE 2055 became the main technical reference for the National Energy Transition Plan, an action plan that organises measures, responsibilities and timelines and carries the National Energy Transition Policy into practice.
 

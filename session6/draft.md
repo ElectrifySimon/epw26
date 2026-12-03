@@ -8,6 +8,8 @@ Energy Planning Week 2026 closed its second day with a session on where classica
 
 Opening the session with a warning about the constraints governments face, Foster set out four areas where classical planning falls short: uncertainty, behaviour, equity and participation. Planning teams are small and stretched, mandates often prescribe tried instruments, and results must stay credible to a wide range of stakeholders, she noted, which leaves little room for scientific novelty.
 
+[FIGURE: ph1.png | A view of the session as it opened]
+
 Bishal Parajuli, opening for IRENA, asked from whose perspective the transition is modelled, setting an industry ministry, a labour ministry and a household watching its electricity bill against each other. He reported that the 2026 World Energy Transition Outlook compares current plans and policies with a faster decarbonisation path, and finds the faster path delivers stronger growth in the global economy.
 
 Household income, Parajuli added, falls until 2035 before recovering, a profile he set against planning horizons that run to mid-century. Governments work in electoral cycles, households in monthly budgets and modellers in decades. On his account, the decade of fastest decarbonisation lands in the period of weakest public support, when the politics of the transition is hardest for any government.
@@ -24,11 +26,11 @@ Noting that the cluster gathers four institutes and between fifty and one hundre
 
 Offering a rule of thumb from the German experience, Bard observed that “methods travel, assumptions do not”, before listing data availability, resource potential, institutional capacity, demand growth, financing conditions and political priorities as the elements that must be rebuilt in each country. His South African study for GIZ included an export option for green hydrogen, ammonia and methanol that competes for the best sites with domestic supply.
 
+[FIGURE: ph2.png | A view of the panel during the discussion of modelling to generate alternatives]
+
 Noting that only 12 percent of the frameworks used in published research on a country are taken up by its government, Ema Gusheva of Utrecht University reported that up to 81 percent of the frameworks governments use have no scientific paper behind them. Her reading is of two parallel tracks, with ministries relying on consultants and in-house tools that never reach the literature at all.
 
 Pointing to the adoption record across the union, Gusheva highlighted that ideology mattered less than expected and that centre governments adopt more frameworks. Neither national wealth, government effectiveness nor renewable targets mattered for adoption, and one framework dominated, with Times appearing in 13 of 27 European Union countries and in studies for 17 of them, a concentration the IRENA planning dashboard echoes around Leap.
-
-[FIGURE: ph1.png | A view of the session]
 
 Asked to judge whether the approaches were usable in a real policy environment, Foster put the question to the panel before taking it to the room. She noted that even basic tools struggle to cross from research into government, let alone the elaborate ones on show, and invited the policymakers present to act as a reality check.
 
@@ -50,6 +52,8 @@ Asked to say who gains and who loses from a national scenario, Foster turned the
 
 Bard identified, as an example, regionalisation, with southern Germany paying more for power than the north because transport capacity lags and the wind sits elsewhere. A second split appeared in South Africa, between green molecules for export and cheap electricity at home, both drawing on the same best sites and the same build-out of production and infrastructure.
 
+[FIGURE: ph3.png | A view of the room during the exchange on who gains and who loses]
+
 Paredes said, of his own country, that Chile behaves like four countries in one, where the north barely heats its homes and the south cooks and heats with wood. A single national heating ratio therefore misreads both ends of the country, and the difference is cultural as much as climatic. Participatory processes surfaced it, and biomass now sits in the scenario set for cultural as much as physical reasons.
 
 Noting that a market which does not match the transmission grid sends the wrong signal, a German contributor warned that uniform national pricing hides a cross-subsidy from north to south and distorts where storage, flexibility and load are built. Another contributor added a federal-state study in which survey measures of trust in technologies changed the optimised technology mix.
@@ -66,9 +70,9 @@ Paredes, in closing, called for an open mind to sit alongside the open source to
 
 Foster observed that the field has done much on uncertainty and little on distribution, which she judged both the political crux and, in some ways, the easier of the two problems to solve. She thanked the room for staying to the end of a long day and handed over to the master of ceremonies for the closing reflections.
 
-[FIGURE: ph2.png | A view of the session]
-
 Simon Benmarraze, in closing remarks, returned to the question he had posed the previous day about who owns a plan, who maintains it and who answers for it. National ownership, he noted, rests on mandated institutions, the people behind the models and the data they run on, rather than on the model or the donor that supplied it.
+
+[FIGURE: ph4.png | A view of the session during the closing round of messages]
 
 Benmarraze identified three cases, starting with Germany writing its system strategy into law and revising it every four years, Pakistan assembling one plan through a committee with every province seated, and Chile making participation a legal requirement. He also carried the room's caution that open tools can create an illusion of easy participation for a country with one or two analysts in the ministry.
 
