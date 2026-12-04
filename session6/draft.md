@@ -6,13 +6,13 @@ Energy Planning Week 2026, Session 6
 
 Energy Planning Week 2026 closed its second day with a session on where classical planning falls short and which methods might close the gap. Vivien Foster of Climate Compatible Growth and Imperial College London moderated a programme that ran from opening remarks by Bishal Parajuli of IRENA through four research presentations to a panel and audience exchange on uncertainty, behaviour, equity and participation.
 
-[FIGURE: S6P1.png | A view of the session as it opened]
+[FIGURE: S6P1.jpg | A view of the session as it opened]
 
 Opening the session with a warning about the constraints governments face, Foster set out four areas where classical planning falls short: uncertainty, behaviour, equity and participation. Planning teams are small and stretched, mandates often prescribe tried instruments, and results must stay credible to a wide range of stakeholders, she noted, which leaves little room for scientific novelty.
 
 Bishal Parajuli, opening for IRENA, asked from whose perspective the transition is modelled, setting an industry ministry, a labour ministry and a household watching its electricity bill against each other. He reported that the 2026 World Energy Transition Outlook compares current plans and policies with a faster decarbonisation path, and finds the faster path delivers stronger growth in the global economy.
 
-[FIGURE: S6P2.png | Bishal Parajuli, IRENA]
+[FIGURE: S6P2.jpg | Bishal Parajuli, IRENA]
 
 Household income, Parajuli added, falls until 2035 before recovering, a profile he set against planning horizons that run to mid-century. Governments work in electoral cycles, households in monthly budgets and modellers in decades. On his account, the decade of fastest decarbonisation lands in the period of weakest public support, when the politics of the transition is hardest for any government.
 
@@ -20,13 +20,13 @@ Mohammad Amin Tahavori, a researcher at VITO, argued that a single model cannot 
 
 Modelling to generate alternatives, he explained, accepts a cost penalty of one to three percent in exchange for a cloud of near-optimal solutions around the least-cost answer. Where residents object to onshore wind, the model can be steered towards a costlier mix of electric vehicles and hydrogen rather than a least-cost plan that puts turbines where the model likes.
 
-[FIGURE: S6P3.png | Mohammad Amin Tahavori, VITO]
+[FIGURE: S6P3.jpg | Mohammad Amin Tahavori, VITO]
 
 Matías Paredes, of Chile's Ministry of Energy, noted that national rules allow at most five scenarios, against the thousand he ran during his doctorate. His answer splits three exploratory cases, one of them business as usual, from two normative cases that raise policy levers on the worst performers, and then compares each pair directly under the same uncertainty.
 
 Noting that a single least-cost path hides most of what matters, Paredes outlined two-stage stochastic programming, which treats operational uncertainty as a risk to the investment itself rather than to its dispatch. He also set out scenario discovery, which searches hundreds of thousands of runs for the parameter ranges that produce failure or opportunity, and which now runs in the planning tool his ministry uses.
 
-[FIGURE: S6P4.png | Matías Paredes, Ministry of Energy, Chile]
+[FIGURE: S6P4.jpg | Matías Paredes, Ministry of Energy, Chile]
 
 Noting that the cluster gathers four institutes and between fifty and one hundred modellers, Jochen Bard explained that Fraunhofer CINES was assembled around the system integration of variable renewables. Its open grid tools have travelled further than its reports, with the Panda suite past 500,000 downloads and a sector-coupled model for South Africa in use across utilities and ministries.
 
@@ -42,7 +42,7 @@ Bard countered, recalling work commissioned before the war in Ukraine, that poli
 
 Gusheva, agreeing, identified a tension that academic modellers rarely name out loud: how much influence a model should have over a final decision, and where responsibility should sit when that decision rests on modelled evidence. A model may point one way, and the decision may go another for political reasons that have nothing to do with the analysis at all.
 
-[FIGURE: S6P5.png | Ema Gusheva, Utrecht University]
+[FIGURE: S6P5.jpg | Ema Gusheva, Utrecht University]
 
 Pointing to the gap between an analysis and a decision, Paredes countered that decision makers shy away from uncertainty analysis because it may tell them their policy will fail. His remedy is iteration: use the uncertainty space to choose policy levers, then publish the chosen path rather than thousands of futures that no ministry can defend in public.
 
@@ -52,7 +52,7 @@ Gusheva argued, turning the question around, that the community hides too often 
 
 Offering two cases from the German experience, Bard pointed out that advice on feed-in tariffs is taken up every two years, while advice to subsidise electric cars rather than cap fuel prices was ignored by the ministry that commissioned it. Foster read that as selective listening, where a technical solution is adopted when it happens to align with political expediency.
 
-[FIGURE: S6P6.png | Jochen Bard, Fraunhofer CINES]
+[FIGURE: S6P6.jpg | Jochen Bard, Fraunhofer CINES]
 
 Pointing to the incentive on the academic side, Paredes added that universities also have reasons to keep tools closed, since a project that stays open attracts less continued funding. Ministries are left with open source tools that are not truly open to their own analysts, and he put more weight on whether an alternative can be implemented next month than on what it costs.
 
@@ -66,7 +66,7 @@ Noting that a market which does not match the transmission grid sends the wrong 
 
 Bard argued that locational pricing would send the right signal to industry, but saw no political momentum for more than one bidding zone in Germany after years of discussion. He judged the obstacle political rather than analytical, whatever the modelling shows about the cost of ignoring geography inside a border and whatever the gain from prices that match the network.
 
-[FIGURE: S6P7.png | A view of the room during the exchange on locational pricing]
+[FIGURE: S6P7.jpg | A view of the room during the exchange on locational pricing]
 
 Asked to leave the room with a single message, Bard urged those present to keep every option on the table rather than the single best performing one. German buyers had already moved faster than any model assumed, with one car in three now electric and heat pumps dominant in new installations, because households are hedging against future fossil fuel prices.
 
@@ -80,7 +80,7 @@ Foster observed that the field has done much on uncertainty and little on distri
 
 Simon Benmarraze, in closing remarks, returned to the question he had posed the previous day about who owns a plan, who maintains it and who answers for it. National ownership, he noted, rests on mandated institutions, the people behind the models and the data they run on, rather than on the model or the donor that supplied it.
 
-[FIGURE: S6P8.png | Simon Benmarraze, IRENA]
+[FIGURE: S6P8.jpg | Simon Benmarraze, IRENA]
 
 Benmarraze identified three cases, starting with Germany writing its system strategy into law and revising it every four years, Pakistan assembling one plan through a committee with every province seated, and Chile making participation a legal requirement. He also carried the room's caution that open tools can create an illusion of easy participation for a country with one or two analysts in the ministry.
 
@@ -88,4 +88,4 @@ Benmarraze reported, against that machinery, the session's own finding: a gain o
 
 Benmarraze closed, in his last minute, on the question the next day would take up, between a credible scenario and a signed investment decision. That gap, he stressed, is the one the week should not postpone to the next session. Delegates reconvene at eight for coffee and at nine under the Global Coalition for Energy Planning, with implementation at the centre.
 
-[FIGURE: S6P9.png | A view of the closing segment]
+[FIGURE: S6P9.jpg | A view of the closing segment]

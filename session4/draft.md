@@ -6,11 +6,11 @@ Energy Planning Week 2026, Session 4
 
 Energy Planning Week 2026 devoted its second morning to a question now at the centre of the discipline, which is how long-term energy scenarios absorb shocks arriving faster than the planning cycle itself can be revised. Norela Constantinescu, deputy director of the IRENA Innovation and Technology Centre, moderated a panel that placed three national planners from Kenya, Spain and Panama beside the council's own scenario practitioners.
 
-[FIGURE: S4P1.png | A view of the session as it opened]
+[FIGURE: S4P1.jpg | A view of the session as it opened]
 
 Constantinescu, opening the session, noted that the last five years brought two crises to Europe and left a visible mark on energy costs. Fuel markets, trade relationships and the supply chains that carry renewables and electrification equipment had driven that effect, and she set the trilemma of competitiveness, security and sustainability as the place where the pressure would be traded off.
 
-[FIGURE: S4P2.png | Norela Constantinescu, Deputy Director, IRENA Innovation and Technology Centre]
+[FIGURE: S4P2.jpg | Norela Constantinescu, Deputy Director, IRENA Innovation and Technology Centre]
 
 She identified three tasks for the modelling community: exploring alternative futures and testing exposure to disruption, analysing how policy choices are made and which dependencies need early attention, and reviewing assumptions as new information arrives. IRENA's World Energy Transition Outlook, prepared for the COP 31 presidency, was the example she gave for the first of them, alongside the work on critical dependencies.
 
@@ -20,7 +20,7 @@ Francy, describing the leadership exchanges behind the report, observed that con
 
 Francy, on the quadrant analysis, highlighted a group strong on both affordability and infrastructure resilience that holds only 32 percent clean energy in its mix. Some 3.1 billion people sit in the affordable but less resilient block at about 39 percent, while many European systems are resilient, expensive and furthest advanced on clean electricity as a share of the mix.
 
-[FIGURE: S4P3.png | Reshma Francy, World Energy Council]
+[FIGURE: S4P3.jpg | Reshma Francy, World Energy Council]
 
 She pointed out that the competitiveness trade-off has no clean yes or no answer once trade routes and electricity supply chains are weighed. What the council could not yet do was put a number on the quality of a trade relationship in a form a minister could use to decide where to draw a supply line.
 
@@ -36,7 +36,7 @@ Mungai Kihara, deputy director for renewable energy at Kenya's Energy and Petrol
 
 In Kenya, geothermal comes from the Rift Valley, and the state carries the exploration risk through a special purpose vehicle because drilling can cost heavily and find no steam. A feed-in tariff brings private solar and wind into a mix that cannot rest on one resource, Kihara added, and interconnection with Ethiopia, Uganda and Tanzania sets trading against building at home.
 
-[FIGURE: S4P4.png | Mungai Kihara, Energy and Petroleum Regulatory Authority, Kenya]
+[FIGURE: S4P4.jpg | Mungai Kihara, Energy and Petroleum Regulatory Authority, Kenya]
 
 Daniel Pérez Nombela, technical adviser at Spain's ministry for ecological transition, reported energy dependence of 69 percent in 2025 against a peak of 80 percent in 2007, with a target of 50 percent by 2050. Diversification of sources and suppliers, stronger infrastructure and domestic renewables were his three priorities. No crude supplier holds more than 15 percent of imports, and gas arrived from 16 countries last year.
 
@@ -44,19 +44,19 @@ He said the security layer rests on seven liquefied natural gas plants, undergro
 
 The method rested on sensitivity runs built on the European Commission's central fuel price case, he explained, and tested at 25 percent above and below that central case in both directions. His plan also carries a baseline and a target scenario, separated by about USD 263 billion of additional investment and a growth gain of roughly 3 percent over the baseline.
 
-[FIGURE: S4P5.png | Daniel Pérez Nombela, Ministry for Ecological Transition and Demographic Challenge, Spain]
+[FIGURE: S4P5.jpg | Daniel Pérez Nombela, Ministry for Ecological Transition and Demographic Challenge, Spain]
 
 Juan Lucero, coordinator at Panama's national energy secretariat, explained that his country is updating a plan a decade old and is already absorbing the shocks it was meant to anticipate. Renewables supply 75 percent of electricity, but drought cut the share to 50 percent in 2019, so imported fuel fills the gap at prices set abroad. The Panama Canal adds a second channel, since trade volumes and conflict reach the income that funds the system.
 
 Lucero, on subsidies, argued that earlier reliance on fuel support was a short-term answer a fiscally responsible government has set aside, and that the electricity law is being revised to move support toward newer technology. That shift is itself a trade-off between innovation and the fiscal cost of keeping existing subsidies in place for mature technologies.
 
-[FIGURE: S4P6.png | Juan Lucero, National Energy Secretariat, Panama]
+[FIGURE: S4P6.jpg | Juan Lucero, National Energy Secretariat, Panama]
 
 Kihara, on governance, outlined an integrated national energy plan that brings the ministry, the regulator, the distributor, the transmission company and the generating companies into one room. The hardest part, in his account, is the assumptions, because generators hold back true cost data ahead of power purchase agreements and a steering committee must challenge the numbers before the plan reaches the minister, who owns it.
 
 Mark Howells of Climate Compatible Growth at Imperial College, taking the floor, urged Kihara to describe the county dimension of Kenyan planning, where the needs of counties enter a document usually written in the capital. Geopolitics is usually read between states, while empowerment within one can matter as much as the alignment between national capitals.
 
-[FIGURE: S4P7.png | A view of the room during questions from the floor]
+[FIGURE: S4P7.jpg | A view of the room during questions from the floor]
 
 Kihara, responding to Howells, explained that Kenyan law now requires the integrated national energy plan to incorporate county energy plans, with each county setting out its own needs before they fold into national investment decisions. The county work had been developed with Howells and his team, and it turned the plan into an assembly of local documents rather than a single national one.
 
@@ -76,6 +76,6 @@ Asked whether a plan that is constantly revised serves better than one large ann
 
 Lucero, on the last question, argued for one long-term plan that sets the big picture and shorter plans beneath it, built through consultation with the private sector and the population so the result outlives its administration. What a country needs is “the planning more than the plan”, and grids need their own granular instruments because a long-term plan cannot hold that detail.
 
-[FIGURE: S4P8.png | A view of the closing segment]
+[FIGURE: S4P8.jpg | A view of the closing segment]
 
 In closing remarks, Constantinescu set out the dimensions the session had exposed: a time dimension between the immediate shock and the long pathway, a security dimension beside decarbonisation, and an industrial dimension the energy plan cannot ignore. The national examples showed how hard it is to move inside geopolitical uncertainty, and she called for them to be carried into the modelling work.

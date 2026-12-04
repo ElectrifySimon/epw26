@@ -6,17 +6,17 @@ Energy Planning Week 2026, Session 8
 
 The eighth session of Energy Planning Week 2026 turned to the distance between a pledge and the money and machinery that make it real. It sat under the Global Coalition for Energy Planning, convened by the International Renewable Energy Agency (IRENA), and was co-hosted by Spain's Ministry for the Ecological Transition and the Demographic Challenge. Karen Grajeda, chief of planning and program support at the agency, moderated four speakers from Brazil, Spain, Mexico and Uruguay.
 
-[FIGURE: S8P1.png | A view of the session as it opened]
+[FIGURE: S8P1.jpg | A view of the session as it opened]
 
 Grajeda began from the call at COP28, the 28th Conference of the Parties, to transition away from fossil fuels in energy systems in a just and equitable manner, and outlined what that call requires of a national plan. Three questions followed: how long a country needs its existing fossil fuel infrastructure, where the electricity comes from when demand is highest, and which investment has to happen first to keep the lights on at an affordable price.
 
-[FIGURE: S8P2.png | Karen Grajeda, IRENA, moderating]
+[FIGURE: S8P2.jpg | Karen Grajeda, IRENA, moderating]
 
 Marta Muñoz, head of service in the sub directorate of energy forecasting and statistics at Spain's ministry, outlined a planning system built on a time-based, bottom-up model that reads demand and decarbonisation pathways across every sector of the economy. Its results are compiled in the National Energy and Climate Plan to 2030 and the long-term decarbonisation strategy to 2050, and delivered through regulation in the state gazette and through support programmes.
 
 Muñoz, who had costed the plan rather than only naming its objectives, put the total at 300 billion, of which 20 percent is public and 80 percent private. Reaching the objective scenario instead of the baseline takes a further 267 billion, she added, and delivery rests on six pillars, from electrifying end use and cutting demand to grids, storage, renewable fuels and a just transition.
 
-[FIGURE: S8P3.png | Marta Muñoz, Ministry for the Ecological Transition and the Demographic Challenge, Spain]
+[FIGURE: S8P3.jpg | Marta Muñoz, Ministry for the Ecological Transition and the Demographic Challenge, Spain]
 
 Turning to the power sector, she reported auctions, permitting reform and designated acceleration areas, alongside grants for storage, pumped hydro and demand response, and rules for a capacity mechanism. Spain has just approved a transmission plan to 2030 that will mobilise EUR 17 billion, she noted, to prepare the grids for electrification.
 
@@ -26,7 +26,7 @@ Luis Martínez-Montoya, a senior oil and gas transition adviser at the Internati
 
 Import dependence is where the two countries converge most painfully, he explained: Mexico buys 74 percent of its natural gas and around 59 percent of its fuel from a single country, while domestic crude meets only 40 percent of Indonesian demand. An oil price shock then hits twice, through the import bill and through the subsidies governments reach for in response. A fuel shock becomes a fiscal shock.
 
-[FIGURE: S8P4.png | Luis Martínez-Montoya, International Institute for Sustainable Development]
+[FIGURE: S8P4.jpg | Luis Martínez-Montoya, International Institute for Sustainable Development]
 
 Money spent holding prices down competes with hospitals, schools and everything else a government might fund, he observed. Both also carry state-owned energy companies, Pemex and the Federal Electricity Commission in Mexico, Pertamina and the national utility PLN in Indonesia, whose capital spending has stayed weighted towards fossil fuels.
 
@@ -42,7 +42,7 @@ Alfonso Blanco, director of operations at Fundación Ivy, went back to 2005, whe
 
 He argued that the answer was to build on what the country had, solar, wind and biomass, adopted to cut fossil fuel imports rather than to cut emissions. The first wind tender failed on price and technology risk, he explained, but by 2015 renewables supplied more than 90 percent of generation, up from 50 percent hydropower in 2005, and electricity cost half what fossil generation would have charged.
 
-[FIGURE: S8P5.png | Alfonso Blanco, Fundación Ivy]
+[FIGURE: S8P5.jpg | Alfonso Blanco, Fundación Ivy]
 
 Operating at that penetration required new tools and a new dispatch model, so Uruguay built one that carried the stochasticity of wind and solar and the complementarity between sources. Hydropower was reclassified from baseload to the battery of the system, and the country now runs at more than 98 percent renewable supply with more than 30 percent wind.
 
@@ -51,8 +51,6 @@ A single buyer in the state utility offered contracts that international investo
 Mexico has reversed its energy policy three times in two decades, Martínez-Montoya counted, from a sector closed to private investment to an opening legislated in 2013 and 2014 to a return to state-led planning now beginning. Because energy is written into the constitution, he noted, any reversal needs an absolute majority in Congress, and his prescription was a lighthouse of energy security that every party would use for its planning forecasts.
 
 Brad Little of Natural Resources Canada took the floor with a question for Spain and some Canadian history. Canada had abandoned a plan much like Spain's after a change of government, driven by trade disruption and public fear of cost, and he doubted that the benefit to households had ever been quantified properly.
-
-[FIGURE: S8P6.png | A view of the room during the discussion of affordability]
 
 His question came with the arithmetic of that fear. A consumer carbon price of about three cents a litre, taking petrol from 1.30 to 1.33 dollars, was removed with the new government, he explained, and then a Gulf oil shock took the same litre to 1.80 dollars without the same political consequence.
 
@@ -66,7 +64,7 @@ Nicolo Magnani, of the European Commission's Joint Research Centre, noted that t
 
 Brazil, Alves de Melo reported, has a new policy for critical and strategic minerals, aimed at domestic aggregation, refining and processing of rare earths, with a working group sorting which minerals need funding and a framework for international agreements under development. The country, she said, resists the securitisation of those materials, because they serve the development of populations and should not become a resource only some countries can reach.
 
-[FIGURE: S8P7.png | A view of the session during the Brazilian contribution]
+[FIGURE: S8P7.jpg | A view of the session during the Brazilian contribution]
 
 Pointing to the 80 percent of critical mineral refining concentrated in China, an unidentified participant called the concentration a value chain conflict already under way. Ores sit in South America, Africa and North America, he observed, but the refining that turns them into components does not.
 
@@ -78,4 +76,4 @@ Alves de Melo, in her last minute, invited cooperation, citing coalition seminar
 
 Grajeda closed with Alice in Wonderland, where the cat tells Alice that “it depends where you want to get to”, and left the room with the same question for its planners. The session had started half an hour late and was still taking contributions at the end, having traced four national starting points and one shared argument about sequencing, cost and political durability.
 
-[FIGURE: S8P8.png | A view of the closing segment]
+[FIGURE: S8P8.jpg | A view of the closing segment]
