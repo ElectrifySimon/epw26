@@ -6,11 +6,11 @@ Energy Planning Week 2026, Session 2
 
 The second session of Energy Planning Week 2026 took up a question that outlives any single plan: how a country keeps the capacity to produce evidence when governments change. IRENA convened it with the Energy Modelling Hub and Natural Resources Canada, and GIZ hosted it at the Campus Forum in Bonn.
 
-[FIGURE: S2P1.png | A view of the session as it opened]
+[FIGURE: S2P1.jpg | A view of the session as it opened]
 
 Brad Little, Deputy Director for Electricity Policy at Natural Resources Canada, opened with a decade and a half of Canadian experience. The federal government has passed through five or six governments in that time, from a Conservative administration focused on industrial development to Liberal governments that joined the Paris Agreement, and now another Liberal government under a new prime minister.
 
-[FIGURE: S2P2.png | Brad Little, Deputy Director for Electricity Policy, Natural Resources Canada]
+[FIGURE: S2P2.jpg | Brad Little, Deputy Director for Electricity Policy, Natural Resources Canada]
 
 The language of the current government is disruption, Little observed, and it applies in two domains. Domestically the focus is on removing barriers to trade between ten provinces and three territories, and the prime minister's phrase for it is that Canada will be “our own best customer”. A recent federal budget paired with a National Electricity Strategy aims to double the grid by 2050 while holding the net zero commitment.
 
@@ -26,7 +26,7 @@ The Energy Modelling Hub was the response, established in 2019 as a new convenin
 
 Edouard Clement, executive director of the Energy Modelling Hub, introduced a pan-Canadian, non-partisan consortium of universities and stakeholders, with more than 25 modelling teams across about ten universities. Its job is to make teams talk to each other, maintain shared infrastructure, and put modellers and policymakers in the same conversation.
 
-[FIGURE: S2P3.png | Edouard Clement, executive director, Energy Modelling Hub]
+[FIGURE: S2P3.jpg | Edouard Clement, executive director, Energy Modelling Hub]
 
 Bringing diverse experts into one conversation needs a differentiated approach, Clement argued. The hub runs a multi-model comparison forum around shared questions and assumptions, a network spanning universities, governments, utilities and NGOs, and regular events and training so that technical committees and users stay connected.
 
@@ -40,7 +40,7 @@ The hardest part, he added, is the bridge between models and decision makers. Po
 
 Dr. Matías Paredes, an energy planning and climate change analyst at Chile's Ministry of Energy, examined the relationship between ecosystems and tools. Properties in an ecosystem require attributes in its tools, he argued, and those attributes depend on which side of the road an organisation sits on: a company maximising revenue, an NGO testing transparency, or a public institution.
 
-[FIGURE: S2P4.png | Dr. Matías Paredes, Ministry of Energy, Chile]
+[FIGURE: S2P4.jpg | Dr. Matías Paredes, Ministry of Energy, Chile]
 
 For a public institution, Paredes named four attributes: transparency, flexibility, independence and minimum cost. Transparency lets anyone replicate the model and flag problems, which matters in a system moving as fast as Chile's, where batteries are heading towards ten gigawatts by 2028 when almost none were expected five years ago.
 
@@ -50,7 +50,7 @@ The new version adds a graphical interface, scenario discovery, two-stage stocha
 
 Dr. Florian Knobloch, a senior policy advisor at Germany's Federal Ministry for Economic Affairs and Energy, described a cycle that has run for more than a decade. Long-term scenarios commissioned for over ten years feed a system development strategy, first published two years ago, which translates results across sectors into a consistent framework for reaching climate neutrality in 2045.
 
-[FIGURE: S2P5.png | Dr. Florian Knobloch, Federal Ministry for Economic Affairs and Energy, Germany]
+[FIGURE: S2P5.jpg | Dr. Florian Knobloch, Federal Ministry for Economic Affairs and Energy, Germany]
 
 The scenarios are not a prediction, Knobloch stressed, but an exploration, and the strategy keeps only the findings that hold across almost all of them, such as electrification of road transport and heat pumps in buildings. Grid operators then plan on that basis, parliament votes on specific transmission projects rather than on scenarios, and a new modelling cycle begins from the grid as built.
 
@@ -62,7 +62,7 @@ Formalisation has a cost, Knobloch acknowledged. Once a scenario is published it
 
 Kamil Maqsood, team lead for policy at the Power Planning and Monitoring Company in Pakistan, described a plan being built where none existed. Sectoral plans existed, he said, but optimising one sector parked losses in another, moving them from power to petroleum, or pushing solar onto farmers and drawing down the water table.
 
-[FIGURE: S2P6.png | Kamil Maqsood, Power Planning and Monitoring Company, Pakistan]
+[FIGURE: S2P6.jpg | Kamil Maqsood, Power Planning and Monitoring Company, Pakistan]
 
 The Integrated Energy Plan is being built with governance as well as financing, Maqsood explained, to secure continuity, human resources and growth rather than another time-bound project. Its high-level design has been approved by the Cabinet Committee on Energy and ratified by the Federal Cabinet, and delivery is mandated for June 2027.
 
@@ -72,7 +72,7 @@ Four working groups are being notified, with provincial participation, academia 
 
 Prof. Leboli Zak Thamae, coordinator of the Energy Research Centre at the National University of Lesotho, described the failure mode the session was built around. Lesotho's small ministry team relied on international consultants, he explained, and the scenarios they produced ran on licensed tools that the Department of Energy could not access once the consultants left, which made review and updating almost impossible.
 
-[FIGURE: S2P7.png | Prof. Leboli Zak Thamae, National University of Lesotho]
+[FIGURE: S2P7.jpg | Prof. Leboli Zak Thamae, National University of Lesotho]
 
 The replacement is an ecosystem rather than a contract, Thamae said. The department now works with the regulator, the utilities, academia and development partners, and the university brings analytical capacity while training ministry staff to read results and advise policy.
 
@@ -80,7 +80,7 @@ The output is substantial for a country of just over two million people, with a 
 
 Alessia De Vita, an advisor at GET.transform, answered as a development partner. Countries differ in what they already have, she said, so support is built around assessment first, then capacity building through open tools for continuity, then governance structures, because without them progress stalls.
 
-[FIGURE: S2P8.png | Alessia De Vita, GET.transform]
+[FIGURE: S2P8.jpg | Alessia De Vita, GET.transform]
 
 De Vita has worked in modelling for almost twenty years and recounted what has changed. Sharing data was nearly impossible when models ran on disconnected desktops and servers, dashboards have made it routine, and AI assistants have lowered a barrier for teams who do not code, which opens the toolbox to a much larger audience.
 
@@ -98,7 +98,7 @@ Paredes wanted to move from what-if scenarios to implementation pathways, naming
 
 Andreas from the floor asked where the panel stood between trusting an integrated supermodel and staying with simplified models whose cause and effect can be traced. Knobloch answered with insulation: a simple building-sector model suggested electrifying with heat pumps and being relaxed about insulation, which shifts a winter peak onto the grid and rewrites the electricity system.
 
-[FIGURE: S2P9.png | A view of the room during questions from the floor]
+[FIGURE: S2P9.jpg | A view of the room during questions from the floor]
 
 Paredes framed the choice as operations research. A model answers the question it is given, so the decision chain and the institution's risk aversion have to be understood first, and in power systems investments and operations are different problems that must be modelled as such, which is why inverter-based resources and short-circuit limits now sit inside his model.
 
@@ -114,4 +114,4 @@ Maqsood closed with what the session had been circling. A technically perfect mo
 
 Little closed on the common thread. Institutional connection and governance are what carry an institution across political cycles, he said, and broad-based engagement is what protects it when the government changes.
 
-[FIGURE: S2P10.png | A view of the closing segment]
+[FIGURE: S2P10.jpg | A view of the closing segment]

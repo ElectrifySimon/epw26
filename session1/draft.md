@@ -6,17 +6,17 @@ Energy Planning Week 2026, Session 1
 
 The first session of Energy Planning Week 2026 examined what the COP31 outcome means for national planning, and how long-term scenarios can inform the choices now being taken on generation, grids and flexibility as electrification accelerates. IRENA convened it with the UNFCCC secretariat, and GIZ hosted the session at the Campus Forum in Bonn. Scene-setting came from Dr. Larissa Nogueira, team lead for energy planning at IRENA, and from the UNFCCC secretariat.
 
-[FIGURE: S1P1.png | A view of the session as it opened]
+[FIGURE: S1P1.jpg | A view of the session as it opened]
 
 Simon Benmarraze, Head of the Strategic Infrastructure Unit at IRENA, put the question to the planners in the room: what must power systems be able to supply, where, and when, as demand grows in transport, buildings and industry. He called it a forecasting question that is in practice a decision question, because the answers shape choices on generation, grids and flexibility and determine when infrastructure is built or modernised.
 
-[FIGURE: S1P2.png | Simon Benmarraze, Head of the Strategic Infrastructure Unit, IRENA]
+[FIGURE: S1P2.jpg | Simon Benmarraze, Head of the Strategic Infrastructure Unit, IRENA]
 
 Those choices are being made while countries prepare their nationally determined contributions, Benmarraze went on, and alongside the tripling of renewable capacity and the doubling of energy efficiency improvement agreed at the first global stocktake. A planned audience poll on whether electrification had accelerated returned no responses, which he attributed to a dispatch problem before carrying the question into the discussion instead of the screen.
 
 Dr. Stelios Pesmajoglou, manager in the mitigation sub-division at the UNFCCC secretariat, contended that COP31 was not a failure in the terms expected of it, while acknowledging that no cover decision was adopted. A cover decision was an initiative of the Turkish and Australian presidency rather than an agenda item, he explained, and agreement proved impossible given the difficulty of cutting emissions at global scale.
 
-[FIGURE: S1P3.png | Dr. Stelios Pesmajoglou, UNFCCC secretariat]
+[FIGURE: S1P3.jpg | Dr. Stelios Pesmajoglou, UNFCCC secretariat]
 
 Electrification did not appear in any COP decision, Pesmajoglou noted, but the conference had moved beyond negotiation. He cited the 35 by 35 initiative supported by IRENA, national roadmaps for the transition away from fossil fuels, and an electrification delivery package that drew action from more than 150 countries.
 
@@ -24,7 +24,7 @@ Pesmajoglou then listed what he maintained scenarios must now answer: when deman
 
 Dr. Ir. Dadan Kusdiana, Secretary General of Indonesia's National Energy Council (DEN), reported that long-term planning in his country rests on a statutory footing, since a law on energy requires a national energy policy revised the previous year and approved by the president. His office is now translating that policy into some 700 implementation activities, with coordinators across ministries, agencies and the state utility PLN, working down to local government and into sectors.
 
-[FIGURE: S1P4.png | Dr. Ir. Dadan Kusdiana, Secretary General, National Energy Council of Indonesia]
+[FIGURE: S1P4.jpg | Dr. Ir. Dadan Kusdiana, Secretary General, National Energy Council of Indonesia]
 
 Electricity planning covers about 30 years within a policy horizon to 2060, Kusdiana explained, when Indonesia has declared net zero emissions, and the utility's ten-year investment plan carries the same logic into spending. Asked what matters most, he answered energy security, and described the task as transferring that security into the net zero ambition.
 
@@ -32,25 +32,25 @@ Modelling supported by the International Energy Agency, IRENA and the Japanese g
 
 Girvan Pigott, Director of Energy in the Ministry of ICTs, Utilities and Energy of Antigua and Barbuda, stressed that the country's challenge is not access, since a population of about 100,000 has full electricity coverage. The constraints are affordability and resilience on islands exposed to hurricanes, and the difficulty lies in sequencing projects so that they align with each other.
 
-[FIGURE: S1P5.png | Girvan Pigott, Director of Energy, Antigua and Barbuda]
+[FIGURE: S1P5.jpg | Girvan Pigott, Director of Energy, Antigua and Barbuda]
 
 Pigott singled out electromobility as an area where the utility grid has to absorb new load, alongside grid hardening, if the country is to move towards a more sustainable path. He described the three pressures as connected rather than separate problems, which is why the response belongs in planning rather than in individual projects.
 
 Sarah Riesenberg, a policy officer at Germany's Federal Ministry for Economic Affairs and Energy (BMWE), said the 35 by 35 pledge poses a question many signatories recognised from their own experience: whether a country actually wants to electrify, and whether it is prepared to phase out fossil heating and internal combustion engines within the timeframe. Germany signed while lagging, she said, with an electrification rate of 22 per cent against champions such as Norway, Iceland and Sweden.
 
-[FIGURE: S1P6.png | Sarah Riesenberg, Federal Ministry for Economic Affairs and Energy, Germany]
+[FIGURE: S1P6.jpg | Sarah Riesenberg, Federal Ministry for Economic Affairs and Energy, Germany]
 
 Germany signed anyway, Riesenberg explained, as internal motivation and as a signal about where industry and consumers should position themselves. The pledge, she argued, is a statement about the direction of travel rather than a claim to leadership.
 
 Prof. Dr. Sven Teske, professor and research director at the Institute for Sustainable Futures at the University of Technology Sydney, advocated electrifying as much as possible rather than everything, since some end uses such as long-distance aviation are not electrifiable in the near term. The work should start from demand, sector by sector, asking whether a process can be electrified and what load it would add, and from there move to transmission, because energy increasingly travels by cable rather than pipeline and the routes have to be planned.
 
-[FIGURE: S1P7.png | Prof. Dr. Sven Teske, University of Technology Sydney]
+[FIGURE: S1P7.jpg | Prof. Dr. Sven Teske, University of Technology Sydney]
 
 Teske also called for supply-side diversity, noting that a varied generation mix changes the amount of storage required. Planning then runs through several iterations, he said, in which energy policy, climate policy, permitting, land use and social licence are made consistent, and long-term scenarios fit together rather than being picked piecemeal.
 
 Luciano Caratori, head of energy, industry and transport at the Climate Champions Team, held that the central issue is speed, and that planning may be less bold than the pace of change demands. Planners are moving from an era of asking how states can catalyse the transition to one of asking how states keep up with it, he argued.
 
-[FIGURE: S1P8.png | Luciano Caratori, Climate Champions Team]
+[FIGURE: S1P8.jpg | Luciano Caratori, Climate Champions Team]
 
 The signals from the real economy are fast, Caratori observed: more than 150 countries are working on electrification, over 250 businesses are signalling investment, and more than 50 cities are engaged through the action agenda. Scenarios should therefore offer robust capacity expansion options, particularly for transmission and distribution, and inform regulation as well as policy, since lead times for transformers and cables reach four years in some segments. “We need to think speed,” he said.
 
@@ -82,7 +82,7 @@ Caratori closed the panel with multi-level collaboration, pointing to the Coalit
 
 Juan Coman of DLR put a question to the panel on how long-term planning can succeed in a world still dominated by fossil fuels, where decision makers in many countries retain close ties to incumbent institutions. Teske described two separate debates in Australia: domestic supply accepts solar and some wind while coal plants are ageing out, whereas export defends coal and gas because they earn foreign revenue.
 
-[FIGURE: S1P9.png | A view of the room during questions from the floor]
+[FIGURE: S1P9.jpg | A view of the room during questions from the floor]
 
 Energy policy is often disconnected from industry policy, Teske asserted, and scenarios should say plainly who loses rather than presenting phase-out as painless. Carbon capture and storage, he added, has for years been projected three decades into the future.
 
@@ -96,6 +96,6 @@ Below that policy sits national energy planning, Kusdiana explained, with listed
 
 Closing the session, Benmarraze drew three points from the discussion: the inputs and assumptions determine what scenarios can say, transport dominated the debate, and a distance remains between what scenarios produce and the decisions institutions must take, so acceptance depends on ministries integrating the work into their own activity. “A pledge is a pledge,” he told the room, and implementation on the ground is what counts, with the second global stocktake the next milestone for countries deciding on transition scenarios.
 
-[FIGURE: S1P10.png | A view of the closing segment]
+[FIGURE: S1P10.jpg | A view of the closing segment]
 
 Pesmajoglou closed with the observed climate record, noting that global mean temperature exceeded 2 degrees Celsius for six consecutive days during the COP31 session in Antalya, that the past 365 days averaged above 1.5 degrees, and that November is likely to be recorded as the hottest month measured. None of the scenarios anticipated where the world now stands, he warned, and the task is to act with urgency and to reduce the burden on communities without the means to adapt.

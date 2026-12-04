@@ -6,7 +6,7 @@ Energy Planning Week 2026, Session 7
 
 The seventh session of Energy Planning Week 2026 examined the methods, institutions and policy instruments that turn long-term energy scenarios into investment decisions in the power sector. Asami Miketa, a senior energy economist at the World Bank who spent 13 years leading planning work at the International Renewable Energy Agency, moderated the session that the two institutions convened at the GIZ Campus Forum in Bonn on 3 December.
 
-[FIGURE: S7P1.png | A view of the session as it opened]
+[FIGURE: S7P1.jpg | A view of the session as it opened]
 
 Asked what stood between a plan and a project, respondents to a survey of 32 placed bankability first, the presenter reported. Fragmented decision makers came second, because planning, grid operation and regulation often sit with different authorities, and coordination and ownership followed close behind, with regulatory and policy clarity fourth.
 
@@ -14,7 +14,7 @@ The practices that had helped came in a clear order across the responses, with i
 
 Asami Miketa, framing the question, outlined a chain running from long-term energy scenarios, which explore uncertainty, through investable plans and on to a decision. She entered one boundary condition, that planning cannot change the macroeconomic fundamentals around the power sector, so the question became what a plan can do inside that constraint rather than how it might repair the economy.
 
-[FIGURE: S7P2.png | Asami Miketa, World Bank, moderating]
+[FIGURE: S7P2.jpg | Asami Miketa, World Bank, moderating]
 
 Two axes organised the discussion, prescriptive against indicative use of plans and public against private led investment. The World Bank starts in the prescriptive and public corner, she explained, because master plans usually accompany the public investment it finances, while competitive procurement carries the private corner. Where plans are indicative and investment is private led, the instruments shift towards market signals, since no authority can direct a crowd of investors but any government can set policies, regulations and incentives.
 
@@ -24,7 +24,7 @@ Vivien Foster, of Imperial College London, began from the distance between two p
 
 Foster, introducing the Model for Informed Financing, outlined how the tool takes an optimised investment plan and tests whether the sector can afford the repayment year by year. She compared it to a mortgage, where a bank asks whether income covers the instalments, and put the cost of a USD 10 billion plan at USD 16 billion in a high income country, USD 25 billion in a middle income one and USD 33 billion in a low income one.
 
-[FIGURE: S7P3.png | Vivien Foster, Imperial College London]
+[FIGURE: S7P3.jpg | Vivien Foster, Imperial College London]
 
 Noting the size of that gap, Foster pointed out a case in which the sector could afford its plan to 2030 and then fell short, with geothermal driving the shortfall. The model allocates concessional and local currency finance across technologies and treats international markets as the residual, and where no allocation makes a project bankable it calculates the tariff increase required, which may be politically impossible and send the constraint back into planning.
 
@@ -34,7 +34,7 @@ José Campos, of the European Bank for Reconstruction and Development, noted tha
 
 Campos, outlining the first instrument, highlighted energy country platforms, a mechanism that aligns developers, financiers, governments and donors behind one transition programme. Government leadership anchors national ownership, with partner support, strategic coordination of pipeline and policy reform and a delivery timetable completing the preconditions, and ownership sits with the country rather than the bank.
 
-[FIGURE: S7P4.png | José Campos, European Bank for Reconstruction and Development]
+[FIGURE: S7P4.jpg | José Campos, European Bank for Reconstruction and Development]
 
 The Egyptian platform the bank led at COP27 targeted 10 gigawatts of renewables by 2028, five gigawatts of gas plant retired, USD 10 billion of private finance and USD 500 million of concessional money. The partners at the table included the Egyptian government, the European Investment Bank, the United Kingdom and Denmark, alongside concessional money for grid reinforcement and a just transition plan. Campos, counting four platforms to date, added North Macedonia, Kazakhstan and Turkey.
 
@@ -44,7 +44,7 @@ The Brazilian Development Bank has financed the power sector for two decades, Ma
 
 Maciel reported three moments when the bank made projects bankable, beginning with its advice on power purchase agreements for Proinfa, the programme that contracted Brazil's first gigawatt of wind. It then built a local content method for turbines that seeded a domestic supply chain, and in 2019 it introduced a conservative reference price for spot market energy.
 
-[FIGURE: S7P5.png | Mauricio Bernhardt Maciel, Brazilian Development Bank]
+[FIGURE: S7P5.jpg | Mauricio Bernhardt Maciel, Brazilian Development Bank]
 
 Maciel, on the present stress, reported that Brazil curtailed about 25 percent of the solar and wind generation it could have produced in the last 12 months. The daily gap between the lowest and highest spot price widened from under 15 percent to more than 250 percent, and planning had already flagged the risk that an energy only market would not price capacity.
 
@@ -52,7 +52,7 @@ The Ministry of Mines and Energy answered with reserve capacity auctions, and th
 
 Provinces and territories in Canada carry most planning responsibility while the federal government supplies fiscal instruments, Brad Little of Natural Resources Canada outlined. A 15 percent refundable investment tax credit sits in the tax code, and discretionary funds address bespoke risks on large projects, including USD 40 billion of hydropower in Quebec and Newfoundland with associated transmission.
 
-[FIGURE: S7P6.png | A view of the room during the country interventions]
+[FIGURE: S7P6.jpg | A view of the room during the country interventions]
 
 Chile's delegate, describing a non-binding process, said the plan itself does not bind but the transmission planning that follows does, because the National Energy Commission uses the scenarios for cost benefit analysis of lines. Storage is projected to reach about 10 gigawatts by 2028 in a system with peak demand near 11 gigawatts, which the delegate attributed to long-term signals, a mandated participatory process and a capacity payment introduced for storage.
 
@@ -78,4 +78,4 @@ Peru's grid study works from demand growth of three and four percent, and 33 con
 
 In closing remarks, Miketa argued that the cases had shown planning used to enable markets rather than to replace them, and that she is gathering comparable evidence in a research project at the World Bank. Peru's delegate had put the same test more concretely, as instruments with legal weight, institutions with clear roles and data reliable enough to trust.
 
-[FIGURE: S7P7.png | A view of the closing segment]
+[FIGURE: S7P7.jpg | A view of the closing segment]

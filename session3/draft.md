@@ -6,17 +6,17 @@ Energy Planning Week 2026, Session 3
 
 The third session of Energy Planning Week 2026 took up the part of planning that decides whether a scenario can be believed: where the numbers come from, who owns them, and whether they survive the next update. IRENA convened it with the European Commission's Directorate-General for Energy, and GIZ hosted it at the Campus Forum in Bonn.
 
-[FIGURE: S3P1.png | A view of the session as it opened]
+[FIGURE: S3P1.jpg | A view of the session as it opened]
 
 Juan José García Méndez, programme officer at IRENA and the GCEP secretariat, opened with a scene most planners recognised. A minister asks how much electricity the country needs over the next ten years, and the answer requires the statistics office, the system operator, the regulator, other ministries and private institutions.
 
-[FIGURE: S3P2.png | Juan José García Méndez, programme officer, IRENA and the GCEP secretariat]
+[FIGURE: S3P2.jpg | Juan José García Méndez, programme officer, IRENA and the GCEP secretariat]
 
 The information then arrives at different vintages and with different definitions, García Méndez said, from institutions that do not agree on what a term means. A plan gets published, and two years later the whole exercise has to be repeated, which is why he put three questions to the room: whether an institution can get the data it needs, trust it, and keep it updated.
 
 Dr. Derck Koolen, an energy policy economist at DG Energy, gave the scene setter on how the European Commission builds its scenarios, and began with a distinction he returns to constantly. Everything published is a projection and not a forecast, he stressed: it shows adopted policies carried forward, typically to 2040 and 2050, and it does not predict the future.
 
-[FIGURE: S3P3.png | Dr. Derck Koolen, energy policy economist, DG Energy]
+[FIGURE: S3P3.jpg | Dr. Derck Koolen, energy policy economist, DG Energy]
 
 Publishing several scenarios and explaining them well serves the public better than issuing a wholly different one every other year in response to events, Koolen argued. The communication matters as much as the modelling, because a scenario that nobody understands cannot inform a decision.
 
@@ -30,7 +30,7 @@ Koolen named the remaining gap as granularity, since load shapes, locations and 
 
 Yudiandra Yuwono, lead modeller at the ASEAN Centre for Energy, said collection and validation consume more than half of an institution's resources. The work never settles either, because each year brings a different set of data and a different shock, and projects are smaller and people busier than a decade ago.
 
-[FIGURE: S3P4.png | Yudiandra Yuwono, lead modeller, ASEAN Centre for Energy]
+[FIGURE: S3P4.jpg | Yudiandra Yuwono, lead modeller, ASEAN Centre for Energy]
 
 The people being asked for data are the same ones who must later act on the results, Yuwono noted, which shapes how a regional centre has to operate. It collects data from all eleven ASEAN member states under its mandate, couples it with public and procured sources, and takes assumptions and quantified policies back to governments for validation and endorsement.
 
@@ -38,7 +38,7 @@ Outputs are insights per member state, public documents and the ASEAN Energy Dat
 
 Marie Rousselot, head of market intelligence at Enerdata, described two sides of her firm's work that rarely appear in the same sentence. Getting data means collecting, assessing quality and treating it, while trusting data means challenging it and then questioning the confidence in the results, and the two are linked daily.
 
-[FIGURE: S3P5.png | Marie Rousselot, head of market intelligence, Enerdata]
+[FIGURE: S3P5.jpg | Marie Rousselot, head of market intelligence, Enerdata]
 
 The quality and granularity of the input sets the confidence that can be placed in the scenario, Rousselot argued. The recurring problem is a mismatch between the detail a model would like and the detail the data can support, which she compared to zooming into a photograph until every further step shows the same pixel.
 
@@ -48,7 +48,7 @@ Her recommendation was to match model ambition to data reality, beginning with t
 
 Hanaa Chabini, head of the observation and forecasting department at Morocco's Ministry of Energy Transition and Sustainable Development, set out why the sector is hard to survey. Energy is transversal, with many providers and sources feeding one information system, and each has its own reporting rhythm.
 
-[FIGURE: S3P6.png | Hanaa Chabini, Ministry of Energy Transition and Sustainable Development, Morocco]
+[FIGURE: S3P6.jpg | Hanaa Chabini, Ministry of Energy Transition and Sustainable Development, Morocco]
 
 Electricity comes from the national office for electricity and water, Chabini explained, hydrocarbons from the national office for hydrocarbons and mining, exchange data from the national office of exchanges, activity data from administrative sources, and population data from the statistics institute. Access to final energy consumption at the detail prospective studies need remains the main constraint.
 
@@ -60,7 +60,7 @@ A second transparency report is due in December 2026, and a statistics law under
 
 Dr. Joel Yongoua Nana, senior manager at Sustainable Energy Africa, described a regional problem rather than a national one. Four years ago most large modelling studies for the continent were produced by consultants from Europe or the United States, and a widely cited net zero pathway for Nigeria was admired for its graphs and understood by almost nobody.
 
-[FIGURE: S3P7.png | Dr. Joel Yongoua Nana, senior manager, Sustainable Energy Africa]
+[FIGURE: S3P7.jpg | Dr. Joel Yongoua Nana, senior manager, Sustainable Energy Africa]
 
 The capacity to interrogate such work did not exist on the continent, Yongoua Nana recalled, and that gap produced the African Energy Futures initiative. It was built on a finding that the modelling community was fragmented from its data through to the institutions that would use the results, and the aim is agency plus a pipeline of modellers.
 
@@ -110,7 +110,7 @@ Donors and think tanks should be held to the same standard, Yuwono added, since 
 
 In the discussion, Nikoloski of North Macedonia's Ministry of Energy asked whether the EU should reform its balance methodology, given that official Eurostat data runs two years behind a system that added 30 per cent more renewables in that time. He also asked who holds the key to data held by companies, and whether penalties should be scrapped.
 
-[FIGURE: S3P8.png | A view of the room during questions from the floor]
+[FIGURE: S3P8.jpg | A view of the room during questions from the floor]
 
 Yuwono answered that a ministry is rarely the right holder for every variable, since transport data sits elsewhere. Requests succeed when the data has a function for the institution providing it, he said, because the rationale has to be theirs and not the modeller's.
 
@@ -120,4 +120,4 @@ Rousselot said Enerdata collects energy and climate data rather than financing d
 
 García Méndez closed by noting that the audience polling tool worked this time, and that the responses echoed the discussion: availability, the link to policy, credibility and quality. He announced a new IRENA work stream on artificial intelligence and digitalisation, centred on the power sector, with a survey to follow.
 
-[FIGURE: S3P9.png | A view of the closing segment]
+[FIGURE: S3P9.jpg | A view of the closing segment]

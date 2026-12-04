@@ -6,7 +6,7 @@ Energy Planning Week 2026, impact session
 
 Brazil's national energy plan, and the ten-year expansion plan alongside it, were the subject of the second morning of Energy Planning Week 2026, in a session convened by IRENA and GET.transform at the GIZ Campus Forum in Bonn. Daniel Russo of IRENA introduced the two presenters, Filipe de Pádua and Lidiane de Almeida Modesto, both of Brazil's Energy Research Office, EPE.
 
-[FIGURE: IMP1.png | A view of the session as it opened]
+[FIGURE: IMP1.jpg | A view of the session as it opened]
 
 Stefanie Bradtner of GET.transform, who hosted the session, noted that Brazil had gained from the peer exchange the network offers and would present two planning instruments in illustration. She set the country case at the head of a day that would pass through geopolitical uncertainty, artificial intelligence in power systems, and climate risk and adaptation in national energy scenarios.
 
@@ -14,7 +14,7 @@ Daniel Russo, who was at IRENA when the network started, explained that the Long
 
 Filipe de Pádua, opening for the office, pointed out that this was his second Energy Planning Week, after 2024, and that the event had grown in the countries and regions represented. The value of bringing planners together, he went on, lay in that widening of the room and in the exchange it allowed between countries.
 
-[FIGURE: IMP2.png | Filipe de Pádua, Energy Research Office, Brazil]
+[FIGURE: IMP2.jpg | Filipe de Pádua, Energy Research Office, Brazil]
 
 Pádua, on the institutional side, outlined a division in which the Ministry of Mines and Energy sets policy and planning while EPE supplies the technical base through statistics, medium and long term plans and studies for policymaking. That relationship rested on clear roles and continuous coordination, both of which he treated as conditions of effective energy governance in a federal system.
 
@@ -24,7 +24,7 @@ Lidiane de Almeida Modesto, taking the floor, traced the National Energy Plan fr
 
 Pointing to the exercise she explained that PNE 2055 was built in three stages, scenario development, scenario quantification and strategy development, with an integrated energy planning model used for quantification for the first time. The strategy stage drew on the results of the first two, and challenges for the future system were drawn from the quantified scenarios, with recommendations following from the challenges the team ranked as most pressing.
 
-[FIGURE: IMP3.png | A view of the session during the walk through the PNE 2055 work areas]
+[FIGURE: IMP3.jpg | A view of the session during the walk through the PNE 2055 work areas]
 
 Noting Brazil's place on the Forum timeline she reported that the country had taken part since the process began, and that two EPE initiatives on scenario building had grown into courses teaching the methodologies the office now uses. The 2026 edition adds another point to a line that runs without a break from 2018.
 
@@ -32,7 +32,7 @@ Modesto, on the gain from membership, reported that three work areas had each le
 
 Lidiane de Almeida Modesto, turning to governance, highlighted the two working groups that PNE 2055 created, one for scenario development and one for their quantification, a structure the earlier editions had lacked. A participatory process ran alongside them, using liberating structures to facilitate meetings, consultations with EPE and ministry staff, interviews with institutional leaders, workshops with external experts and a public consultation.
 
-[FIGURE: IMP4.png | Lidiane de Almeida Modesto, Energy Research Office, Brazil]
+[FIGURE: IMP4.jpg | Lidiane de Almeida Modesto, Energy Research Office, Brazil]
 
 Noting that the work began with methodology and a work plan she set out five steps, from scope definition and the mapping of trends and uncertainties with EPE and ministry staff to the narrowing of a hundred uncertainties to twenty. Communication, engagement and integration were the three ingredients carried through all five, from the first conversations with ministry staff to the final scenario logic.
 
@@ -50,7 +50,7 @@ Pointing to the capacity figures he emphasized that a rising share of wind and s
 
 Offering a list of new loads he put data centres first, alongside electric vehicles and hydrogen produced by electrolysis, all of them drawing power from the same grid. Their consumption rises from 4 terawatt hours to 47 terawatt hours between 2026 and 2036, roughly twelve times the starting level. The transmission network may need to reach between 373,000 and 589,000 kilometres depending on the scenario, so the question is where the load sits as much as how much it draws.
 
-[FIGURE: IMP5.png | A view of the room during the discussion of new electricity loads]
+[FIGURE: IMP5.jpg | A view of the room during the discussion of new electricity loads]
 
 Pointing to the mineral intensity of the transition he put the increase at 53 percent for generation and almost five times for electric vehicle batteries, with further multiples over thirty years in the long term scenarios. Concentration of global supply creates risk, he observed, while Brazil's geological diversity offers a route into mineral processing and into the global value chains of the transition.
 
@@ -60,6 +60,6 @@ Noting that planning itself has to change he called for more scenarios, more sen
 
 In closing remarks, Filipe de Pádua described planning as an instrument of state and set out what the network had changed. PNE 2055 became the main technical reference for the National Energy Transition Plan, an action plan that organises measures, responsibilities and timelines and carries the National Energy Transition Policy into practice.
 
-[FIGURE: IMP6.png | A view of the closing segment]
+[FIGURE: IMP6.jpg | A view of the closing segment]
 
 The host, closing the session, thanked the two presenters and called their work a hands-on example of a network informing national plans. The room was then sent to coffee, and the peer exchange the morning had described was to continue there in smaller groups and in bilateral conversations.

@@ -6,7 +6,7 @@ Energy Planning Week 2026, Session 9
 
 Toby Couture, of E3 Analytics, moderated and presented first, framing the session around how badly demand forecasts have missed and what that does to investment. Isabel Abreu of the Lusophone Energy Association, Sebastian Sterl of the European Commission's energy directorate, Sehlule Ndlovu of SolarPower Europe and Benjamin Pflüger of Fraunhofer IEG followed him.
 
-[FIGURE: S9P1.png | A view of the session during the opening presentation]
+[FIGURE: S9P1.jpg | A view of the session during the opening presentation]
 
 Noting that utilities have forecast demand growth every year for two decades, Couture observed that demand had stayed flat, held down by appliance efficiency and by self-consumption of rooftop solar. Plans projecting two to five percent annual growth leave assets nobody needs, and the overspend has to be recovered from load that never arrived.
 
@@ -16,11 +16,11 @@ Couture, adding the transport figures, reported that Indonesia moved from under 
 
 Couture, turning to the investment case, argued that credible planning lowers risk by giving developers a predictable procurement pipeline, and that a structured pipeline with clear power purchase agreements brings cheaper capital. Some plans now read as less credible than they were, a gap between vision and reality he encountered on a recent visit to the South African Power Pool.
 
-[FIGURE: S9P2.png | Toby Couture, E3 Analytics]
+[FIGURE: S9P2.jpg | Toby Couture, E3 Analytics]
 
 Isabel Abreu, of the Lusophone Energy Association, said its members, from Brazil and Portugal to Mozambique, Angola, Cape Verde, Guinea Bissau, Sao Tome and Principe and East Timor, made energy planning the first pillar of a 2030 cooperation roadmap. She set out an energy transition staircase, with data at the bottom, planning and legislation above it, and bankable projects above those.
 
-[FIGURE: S9P3.png | Isabel Abreu, ALER]
+[FIGURE: S9P3.jpg | Isabel Abreu, ALER]
 
 Abreu, explaining the upper steps, placed governance above projects, meaning empowered institutions with clear mandates, and partnerships above that, because high risks, interest rates and public debt keep governments from raising finance at home. A survey shown during the week by Juan, ranking bankable projects ahead of decision makers and regulation, suggested to her that the argument has moved up the staircase.
 
@@ -30,13 +30,13 @@ Offering procurement as the place where the staircase is tested, she said proced
 
 Sebastian Sterl, of the European Commission's energy directorate, countered that the price spikes after the Russian invasion of Ukraine showed a market working as designed, because high wholesale prices told investors that cheap generation was scarce. Windfall profits were hard to defend emotionally, but the reading he drew from the data was a signal to build, and the argument about marginal cost pricing that followed was a distraction.
 
-[FIGURE: S9P4.png | Sebastian Sterl, European Commission DG ENER]
+[FIGURE: S9P4.jpg | Sebastian Sterl, European Commission DG ENER]
 
 Sterl, looking at the results, pointed out that Spain and Portugal have built solar and wind fast enough to rank among Europe's best protected countries against the second energy crisis that followed this year's war in the Middle East. That success carries a warning, since midday solar cannibalises itself and depresses the prices at which it earns, which is why he named Italy, where gas still sets the price, as the better prospect for new solar investment. In the Iberian case he read a shortage of flexibility rather than a surplus of solar, and noted that wholesale markets cannot pay a plant to sit idle for most of the year so that it can carry a windless, sunless week. Capacity mechanisms are appearing in several member states for that reason, and his lesson was to read what the market says rather than conclude the market is inadequate.
 
 Sehlule Ndlovu, of SolarPower Europe, emphasized that the distributed energy revolution has changed what industry needs, because generation targets no longer describe a market in which batteries, electric vehicles and rooftop systems set the terms. Solar and flexibility must be planned together, since the question is now how much value can be drawn from the solar already installed.
 
-[FIGURE: S9P5.png | Sehlule Ndlovu, SolarPower Europe]
+[FIGURE: S9P5.jpg | Sehlule Ndlovu, SolarPower Europe]
 
 Ndlovu, listing what plans must now contain, identified two consequences: virtual power plants and aggregation need market access and connection points written into them, and distributed resources must appear in demand scenarios now that households and businesses invest alongside governments. Revenue models matter as much as targets, because affordable, clean and reliable power does not by itself make a project viable, and someone must decide who pays.
 
@@ -44,7 +44,7 @@ Pointing past the capacity target to the detail behind it, she pressed for infor
 
 Benjamin Pflüger, of Fraunhofer IEG, noted that plans have improved steadily on technical grounds, with better models, more data and a finer picture of local grids. Better analysis is not automatically the information a market needs, and a good plan is a useful starting point but not strictly necessary, since a bad plan backed by funding and regulation can still be delivered.
 
-[FIGURE: S9P6.png | Benjamin Pflüger, Fraunhofer IEG]
+[FIGURE: S9P6.jpg | Benjamin Pflüger, Fraunhofer IEG]
 
 Pflüger, on credibility, traced it to the answerability of whoever owns the plan, since policymakers answer to voters and transmission operators to regulators. He argued that plans fall short through over-ambitious components everyone can see will not be delivered, and through a reluctance in Germany to revise goals, because changing a plan is treated as an admission of failure.
 
@@ -62,8 +62,6 @@ Couture, responding, agreed that electric cooking is a gap in the planning model
 
 Offering Mozambique as an example of the same dynamic in reverse, a speaker the recording does not identify described an energy transition strategy that mentions electric cooking without a specific plan, and a tender since run by a cooperation partner. The same speaker added that public institutions must own planning while allowing bilateral contracting alongside auctions, since some planning units have five to ten people against the 400 staff cited for EPE in Brazil.
 
-[FIGURE: S9P7.png | A view of the room during questions from the floor]
-
 Pflüger, returning to the market question, warned against treating markets and planning as separate things, since markets are themselves a set of rules that someone wrote. Rooftop solar and batteries shift balancing costs onto households without them, which makes burden sharing a political decision.
 
 Pointing to the demand side as the weak spot, a participant who described himself as one of the people who builds modelling tools reported that the models remain weak there. Because the tools cannot handle where demand meets supply, clean cooking or vehicle-to-grid charging can imply either a much larger grid or a much smaller one.
@@ -76,4 +74,4 @@ In the closing round, two further unidentified speakers called for harmonisation
 
 Pointing back to the framing he had opened the session with, Couture closed on the claim that investors do not need the plan to be right, only credible enough for them to believe the direction of travel. Credibility, on the panel's account, rested on coherence across documents, honesty about what will not be delivered, and a procurement calendar investors can read.
 
-[FIGURE: S9P8.png | A view of the closing segment]
+[FIGURE: S9P8.jpg | A view of the closing segment]
