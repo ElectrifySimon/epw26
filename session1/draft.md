@@ -4,7 +4,7 @@
 
 Energy Planning Week 2026, Session 1
 
-The first session of Energy Planning Week 2026 examined what the COP31 outcome means for national planning, and how long-term scenarios can inform the choices now being taken on generation, grids and flexibility as electrification accelerates. IRENA convened it with the UNFCCC secretariat, and GIZ hosted the session at the Campus Forum in Bonn. Scene-setting came from Dr. Larissa Nogueira, team lead for energy planning at IRENA, and from the UNFCCC secretariat.
+The first session of Energy Planning Week 2026 examined what the COP31 outcome means for national planning, and how long-term scenarios can inform the choices now being taken on generation, grids and flexibility as electrification accelerates. IRENA convened it with the UNFCCC secretariat, and GIZ hosted the session at the Campus Forum in Bonn.
 
 [FIGURE: S1P1.jpg | A view of the session as it opened]
 
