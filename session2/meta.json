@@ -1,0 +1,27 @@
+{
+ "kicker": "Energy Planning Week 2026",
+ "breadcrumb": {
+  "label": "Energy Planning Week 2026, Bonn",
+  "url": "https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026"
+ },
+ "date": "1 December 2026",
+ "place": "Bonn, Germany",
+ "subtitle": "Day 1, Session 2",
+ "organizer": "Energy Modelling Hub, Natural Resources Canada, with IRENA and GET.transform",
+ "contact": "LTES@irena.org",
+ "more": {
+  "label": "Energy Planning Week 2026, IRENA",
+  "url": "https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026"
+ },
+ "slug": "building-planning-ecosystems-that-survive-political-cycles",
+ "asset_prefix": "../",
+ "start": "2026-12-01T12:30:00+01:00",
+ "end": "2026-12-01T14:15:00+01:00",
+ "venue": "GIZ Auditorium",
+ "organizers": [
+  "Energy Modelling Hub",
+  "Natural Resources Canada",
+  "IRENA",
+  "GET.transform"
+ ]
+}
