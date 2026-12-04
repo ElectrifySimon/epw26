@@ -6,7 +6,7 @@ Energy Planning Week 2026, working lunch session
 
 Nolwazi Khumalo, of the International Renewable Energy Agency, opened the working lunch on the access dimension of the investment gap, with country cases from Kenya, Bhutan, Lesotho and Eswatini to come first. Targeted interventions from partner institutions including VITO, GIZ, VIDA and the European Bank for Reconstruction and Development were to follow, she said, then questions from the floor, in a session inside the lunch break at the GIZ Campus Forum.
 
-[FIGURE: WL1.jpg | A view of the session as it opened]
+[FIGURE: WL1.jpg | Nolwazi Khumalo, IRENA, opening the session]
 
 Thierry Odou, of IRENA, began with the number the room already knew and did not enjoy hearing, about 600 million people still without access after decades of effort. On the current trajectory, 2030 arrives with the same 600 million still waiting, most of them in remote rural areas that are hardest to reach.
 
