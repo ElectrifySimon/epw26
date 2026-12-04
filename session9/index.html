@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From plans to delivery: how can planning support enabling energy markets?</title>
+<meta name="description" content="Toby Couture, of E3 Analytics, moderated and presented first, framing the session around how badly demand forecasts have missed and what that does to investment. Isabel Abreu of th">
+<meta property="og:title" content="From plans to delivery: how can planning support enabling energy markets?">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://electrifysimon.github.io/epw26/images/S9P1.png">
+<meta name="theme-color" content="#0073ab">
+<link rel="canonical" href="./">
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 400 700;
+  font-display: swap; src: url('../fonts/montserrat-latin.woff2') format('woff2'); }
+
+:root {
+  /* identity, from the participant portal and IRENA Brand Guidelines */
+  --forum: #0073ab; --gcep: #00a3ca; --impl: #f1d64b;
+  --ink: #012a3d; --ink-2: #575757;
+  --body: #16323f; --meta: #4a5a66; --small: #55636d;
+  --rule: #d6e0ea; --rule-soft: #e9f0f8;
+  --paper: #eef3f8; --surface: #ffffff;
+  --accent: #0073ab; --accent-deep: #005f8f;
+  --font: 'Montserrat', 'Segoe UI', system-ui, sans-serif;
+  /* spacing: one 8px scale */
+  --s1: 8px; --s2: 12px; --s3: 16px; --s4: 24px; --s5: 40px; --s6: 64px;
+  /* type: five steps */
+  --t-display: clamp(1.75rem, 3.6vw, 2.35rem);
+  --t-lead: 19.5px; --t-body: 18px; --t-small: 14px; --t-label: 11px;
+  --shadow: 0 1px 2px rgb(10 29 40 / .06), 0 6px 14px -8px rgb(10 29 40 / .10),
+            0 28px 60px -26px rgb(10 29 40 / .38);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--body); font-family: var(--font);
+  font-size: var(--t-body); line-height: 1.72; font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(115% 80% at 50% -18%, #fbfdff 0%, rgba(251,253,255,0) 58%),
+    linear-gradient(180deg, var(--paper) 0%, #e8eff7 100%);
+  background-attachment: fixed; }
+::selection { background: #cfe3f2; color: var(--ink); }
+
+.page { max-width: 50rem; margin: var(--s6) auto; background: var(--surface);
+  border: 1px solid var(--rule-soft); border-radius: 12px;
+  box-shadow: var(--shadow), inset 0 1px 0 #fff;
+  padding: var(--s6) var(--s6) var(--s5); position: relative; overflow: hidden; }
+.tricolour { position: absolute; inset: 0 0 auto 0; height: 4px; display: grid;
+  grid-template-columns: 46fr 20fr 20fr; }
+.tricolour span:nth-child(1) { background: var(--forum); }
+.tricolour span:nth-child(2) { background: var(--gcep); }
+.tricolour span:nth-child(3) { background: var(--impl); }
+
+/* ---------- brand header ---------- */
+.brandbar { display: flex; align-items: center; gap: var(--s2);
+  margin: calc(-1 * var(--s6)) calc(-1 * var(--s6)) var(--s5);
+  padding: var(--s3) var(--s6) var(--s3); border-bottom: 1px solid var(--rule-soft);
+  background: linear-gradient(180deg, #fbfdff, #f6fafd);
+  text-decoration: none; }
+.brand__mark { width: 1.45rem; height: 2rem; flex: none; transform: translateY(1px);
+  background:
+    linear-gradient(var(--forum) 0 0) 0 0      / 100% 46% no-repeat,
+    linear-gradient(var(--gcep) 0 0) 0 54%     / 100% 20% no-repeat,
+    linear-gradient(var(--impl) 0 0) 0 100%    / 100% 20% no-repeat; }
+.brand__text { display: flex; flex-direction: column; line-height: 1.06; }
+.brand__name { color: var(--ink); font-weight: 700; font-size: 1.1875rem;
+  letter-spacing: -.014em; }
+.brand__year { color: var(--ink-2); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .01em; }
+.brand__link { position: absolute; top: var(--s4); right: var(--s4); font-size: 11.5px; font-weight: 600; text-decoration: none;
+  letter-spacing: .1em; text-transform: uppercase; color: #3d4b57;
+  padding-bottom: 3px; border-bottom: 1px solid rgba(0,115,171,.25); }
+.brandbar:hover .brand__link { color: var(--accent); border-bottom-color: var(--accent); }
+
+a { color: var(--accent); text-decoration: none;
+  border-bottom: 1px solid rgba(0,115,171,.32); padding-bottom: .5px;
+  transition: border-color .15s ease, color .15s ease, background-color .15s ease; }
+a:hover { color: var(--accent-deep); border-bottom-color: var(--accent-deep);
+  background: rgba(0,115,171,.05); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+h1 { font-size: var(--t-display); line-height: 1.16; font-weight: 600;
+  letter-spacing: -.019em; color: var(--ink); margin: 0 0 var(--s3); text-wrap: balance; }
+.when { margin: 0 0 var(--s1); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .02em; color: var(--meta); }
+.during { margin: 0 0 var(--s5); padding-top: var(--s3); font-size: var(--t-small);
+  line-height: 1.6; color: var(--meta); border-top: 1px solid var(--rule); }
+
+article p { margin: 0 0 var(--s4); }
+article > p:first-of-type { font-size: var(--t-lead); line-height: 1.62; color: #12303d; }
+
+figure { margin: var(--s5) 0 var(--s4); }
+figure img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px;
+  box-shadow: 0 1px 1px rgb(10 29 40 / .05), 0 10px 26px -16px rgb(10 29 40 / .38); }
+figcaption { margin-top: var(--s2); font-size: var(--t-small); line-height: 1.5;
+  color: var(--small); text-align: center; }
+figcaption strong, footer ul strong { font-weight: 600; color: var(--ink); }
+
+footer { margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--rule);
+  font-size: var(--t-small); line-height: 1.75; color: var(--body); }
+footer p { margin: 0 0 var(--s1); }
+footer .label { display: inline-block; min-width: 10.5rem; font-size: var(--t-label);
+  letter-spacing: .1em; text-transform: uppercase; color: var(--meta); font-weight: 500; }
+footer .credit { margin-top: var(--s3); padding-top: var(--s3);
+  border-top: 1px solid var(--rule-soft); color: var(--small); }
+footer h2 { font-size: var(--t-label); font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--meta); margin: var(--s4) 0 var(--s2); }
+footer ul { list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: 1fr 1fr; gap: var(--s1) var(--s4); color: var(--small); }
+
+@media (max-width: 720px) {
+  body { background: var(--surface); }
+  .page { margin: 0; border: 0; border-radius: 0; box-shadow: none; max-width: none;
+    padding: var(--s5) var(--s4) var(--s4); }
+  .brandbar { margin: calc(-1 * var(--s5)) calc(-1 * var(--s4)) var(--s5);
+    padding: var(--s3) var(--s4); border-radius: 0; }
+  .brand__link { font-size: 10px; letter-spacing: .06em; }
+  article > p:first-of-type { font-size: var(--t-body); }
+  figure { margin: var(--s4) 0; }
+  footer .label { display: block; min-width: 0; margin-bottom: 2px; }
+  footer p { margin-bottom: var(--s2); }
+  footer ul { grid-template-columns: 1fr; }
+}
+@media print {
+  body { background: #fff; font-size: 10.5pt; }
+  .page { margin: 0; padding: 0; box-shadow: none; border: 0; border-radius: 0; max-width: none; }
+  .brandbar { margin: 0 0 18pt; padding: 0 0 8pt; background: none; border-radius: 0; }
+  figure img { box-shadow: none; }
+  figure { break-inside: avoid; }
+  a { color: inherit; border: 0; }
+}
+@media (max-width: 460px) {
+  .brand__link { position: static; display: block; text-align: right; margin: 6px 0 0; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header>
+  <a class="brandbar" href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">
+    <span class="brand__mark" aria-hidden="true"></span>
+    <span class="brand__text">
+      <span class="brand__name">Energy Planning Week</span>
+      <span class="brand__year">2026 · Bonn</span>
+    </span>
+    <a class="brand__link" href="../">All sessions</a>
+  </a>
+  <h1>From plans to delivery: how can planning support enabling energy markets?</h1>
+  <p class="when">3 December 2026 | Bonn, Germany</p>
+  <p class="during">This event took place during <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026</a></p>
+</header>
+
+<article>
+<p>Toby Couture, of E3 Analytics, moderated and presented first, framing the session around how badly demand forecasts have missed and what that does to investment. Isabel Abreu of the Lusophone Energy Association, Sebastian Sterl of the European Commission&#x27;s energy directorate, Sehlule Ndlovu of SolarPower Europe and Benjamin Pflüger of Fraunhofer IEG followed him.</p>
+
+<figure>
+  <img src="../images/S9P1.png" alt="A view of the session during the opening presentation" width="1600" height="900">
+  <figcaption>A view of the session during the opening presentation</figcaption>
+</figure>
+
+<p>Noting that utilities have forecast demand growth every year for two decades, Couture observed that demand had stayed flat, held down by appliance efficiency and by self-consumption of rooftop solar. Plans projecting two to five percent annual growth leave assets nobody needs, and the overspend has to be recovered from load that never arrived.</p>
+
+<p>Pointing to a net nine percent decline in Australian grid demand against a plan for two and a half percent growth a year, he ran through further national misses. South Africa forecast 454 terawatt hours for 2026 and now uses 178. Vietnam went from almost no solar to more than 20 gigawatts, 16.5 of them in about eighteen months under a feed-in tariff.</p>
+
+<p>Couture, adding the transport figures, reported that Indonesia moved from under one percent of new vehicle sales to around 25 to 30 percent in two years, a shift that bears on PLN, its only utility. Nepal forecast 25 percent of sales by 2025 and reached 73 percent, and China went from 20 percent to 54 percent.</p>
+
+<p>Couture, turning to the investment case, argued that credible planning lowers risk by giving developers a predictable procurement pipeline, and that a structured pipeline with clear power purchase agreements brings cheaper capital. Some plans now read as less credible than they were, a gap between vision and reality he encountered on a recent visit to the South African Power Pool.</p>
+
+<figure>
+  <img src="../images/S9P2.png" alt="Toby Couture, E3 Analytics" width="1600" height="900">
+  <figcaption>Toby Couture, E3 Analytics</figcaption>
+</figure>
+
+<p>Isabel Abreu, of the Lusophone Energy Association, said its members, from Brazil and Portugal to Mozambique, Angola, Cape Verde, Guinea Bissau, Sao Tome and Principe and East Timor, made energy planning the first pillar of a 2030 cooperation roadmap. She set out an energy transition staircase, with data at the bottom, planning and legislation above it, and bankable projects above those.</p>
+
+<figure>
+  <img src="../images/S9P3.png" alt="Isabel Abreu, ALER" width="1600" height="900">
+  <figcaption>Isabel Abreu, ALER</figcaption>
+</figure>
+
+<p>Abreu, explaining the upper steps, placed governance above projects, meaning empowered institutions with clear mandates, and partnerships above that, because high risks, interest rates and public debt keep governments from raising finance at home. A survey shown during the week by Juan, ranking bankable projects ahead of decision makers and regulation, suggested to her that the argument has moved up the staircase.</p>
+
+<p>Noting that location, capacity and technology are not enough without a business model, she listed the choices: a public-private partnership, an independent power producer, a template power purchase agreement or a publicly funded plant built by contractors. She recalled a utility presenting its pipeline until an independent power producer asked what the business model was and what his role would be, and the utility had no answer.</p>
+
+<p>Offering procurement as the place where the staircase is tested, she said procedures must be clear, standardised and competitive, with investors able to see whether a tender or an auction is coming and on what timeline. Brazil&#x27;s continuous auctions gave that predictability, while in the countries ALER covers the approach remains case by case, which delays implementation and raises costs.</p>
+
+<p>Sebastian Sterl, of the European Commission&#x27;s energy directorate, countered that the price spikes after the Russian invasion of Ukraine showed a market working as designed, because high wholesale prices told investors that cheap generation was scarce. Windfall profits were hard to defend emotionally, but the reading he drew from the data was a signal to build, and the argument about marginal cost pricing that followed was a distraction.</p>
+
+<figure>
+  <img src="../images/S9P4.png" alt="Sebastian Sterl, European Commission DG ENER" width="1600" height="900">
+  <figcaption>Sebastian Sterl, European Commission DG ENER</figcaption>
+</figure>
+
+<p>Sterl, looking at the results, pointed out that Spain and Portugal have built solar and wind fast enough to rank among Europe&#x27;s best protected countries against the second energy crisis that followed this year&#x27;s war in the Middle East. That success carries a warning, since midday solar cannibalises itself and depresses the prices at which it earns, which is why he named Italy, where gas still sets the price, as the better prospect for new solar investment. In the Iberian case he read a shortage of flexibility rather than a surplus of solar, and noted that wholesale markets cannot pay a plant to sit idle for most of the year so that it can carry a windless, sunless week. Capacity mechanisms are appearing in several member states for that reason, and his lesson was to read what the market says rather than conclude the market is inadequate.</p>
+
+<p>Sehlule Ndlovu, of SolarPower Europe, emphasized that the distributed energy revolution has changed what industry needs, because generation targets no longer describe a market in which batteries, electric vehicles and rooftop systems set the terms. Solar and flexibility must be planned together, since the question is now how much value can be drawn from the solar already installed.</p>
+
+<figure>
+  <img src="../images/S9P5.png" alt="Sehlule Ndlovu, SolarPower Europe" width="1600" height="900">
+  <figcaption>Sehlule Ndlovu, SolarPower Europe</figcaption>
+</figure>
+
+<p>Ndlovu, listing what plans must now contain, identified two consequences: virtual power plants and aggregation need market access and connection points written into them, and distributed resources must appear in demand scenarios now that households and businesses invest alongside governments. Revenue models matter as much as targets, because affordable, clean and reliable power does not by itself make a project viable, and someone must decide who pays.</p>
+
+<p>Pointing past the capacity target to the detail behind it, she pressed for information about where the grid will be connected and when procurement will happen. She framed the shift as planning moving from the identification of capacity gaps to investable system design and integration.</p>
+
+<p>Benjamin Pflüger, of Fraunhofer IEG, noted that plans have improved steadily on technical grounds, with better models, more data and a finer picture of local grids. Better analysis is not automatically the information a market needs, and a good plan is a useful starting point but not strictly necessary, since a bad plan backed by funding and regulation can still be delivered.</p>
+
+<figure>
+  <img src="../images/S9P6.png" alt="Benjamin Pflüger, Fraunhofer IEG" width="1600" height="900">
+  <figcaption>Benjamin Pflüger, Fraunhofer IEG</figcaption>
+</figure>
+
+<p>Pflüger, on credibility, traced it to the answerability of whoever owns the plan, since policymakers answer to voters and transmission operators to regulators. He argued that plans fall short through over-ambitious components everyone can see will not be delivered, and through a reluctance in Germany to revise goals, because changing a plan is treated as an admission of failure.</p>
+
+<p>Noting that the 10 gigawatt electrolyser target for 2030 will probably be missed, he described a correction postponed until it became undeniable, which then damages confidence in the rest of the document. Plans also lose authority through omission, and a German decarbonisation plan silent on fossil heating invites investors to discount every other target.</p>
+
+<p>Offering the principle that risk should sit with whoever can carry it best, he argued that technical risks belong with investors who can price them, while risks no single investor can influence belong with public bodies. An investor in a hydrogen cavern has no say over whether the hydrogen ramp-up happens, so loading that volume risk onto that investor manufactures risk instead of reducing it.</p>
+
+<p>Asked what separates planning that stays on paper from planning that leads to investment, Ndlovu said that “<em>a plan stays on paper when it connects nothing to delivery</em>”. It becomes investable when it removes enough uncertainty for industry to commit capital along a clear implementation pathway.</p>
+
+<p>Sterl, answering the same question, called for institutional and cross-sectoral coherence, warning that separate plans for solar, wind, batteries, hydrogen and flexibility yield incompatible numbers where one pathway is needed. He also distinguished proposals that address a root cause from those that treat a symptom, offering contracts for difference as the second kind, which stabilise revenue without making batteries appear.</p>
+
+<p>Asked whether plans of this kind are inclusive enough to reach the people they are meant to serve, Maharaj Mata of GIZ India noted that India&#x27;s rooftop solar programme had reached about 6.6 million households in two to three years. He argued that electric cooking, growing at 13 to 14 percent a year, could be built into models and turned into a national programme, as the solar pumping programme did.</p>
+
+<p>Couture, responding, agreed that electric cooking is a gap in the planning models, observing that very few countries include it in a national energy strategy at all. Widening the range of voices inside the modelling process is part of the remedy.</p>
+
+<p>Offering Mozambique as an example of the same dynamic in reverse, a speaker the recording does not identify described an energy transition strategy that mentions electric cooking without a specific plan, and a tender since run by a cooperation partner. The same speaker added that public institutions must own planning while allowing bilateral contracting alongside auctions, since some planning units have five to ten people against the 400 staff cited for EPE in Brazil.</p>
+
+<figure>
+  <img src="../images/S9P7.png" alt="A view of the room during questions from the floor" width="1600" height="900">
+  <figcaption>A view of the room during questions from the floor</figcaption>
+</figure>
+
+<p>Pflüger, returning to the market question, warned against treating markets and planning as separate things, since markets are themselves a set of rules that someone wrote. Rooftop solar and batteries shift balancing costs onto households without them, which makes burden sharing a political decision.</p>
+
+<p>Pointing to the demand side as the weak spot, a participant who described himself as one of the people who builds modelling tools reported that the models remain weak there. Because the tools cannot handle where demand meets supply, clean cooking or vehicle-to-grid charging can imply either a much larger grid or a much smaller one.</p>
+
+<p>Sterl, closing his contribution, observed that all models are wrong and demand modelling especially so, and that the realistic response is to plan for uncertainty by testing how the system would look under different demand levels. He listed electrification, digitalisation and data centres as forces that make prediction harder, and admitted that the record on forecasting solar deployment does not inspire confidence.</p>
+
+<p>In closing remarks, a speaker the recording does not identify asked for flexibility, storage and distributed resources to be treated as core planning variables rather than assumptions. Abreu urged the room to plan the processes and skip no step of the staircase, working on governance, procurement rules and business models, since those are what turn a plan into deals.</p>
+
+<p>In the closing round, two further unidentified speakers called for harmonisation where it can be had. They also called for attention to the technologies the models missed, which are electric, high tech and cheap.</p>
+
+<p>Pointing back to the framing he had opened the session with, Couture closed on the claim that investors do not need the plan to be right, only credible enough for them to believe the direction of travel. Credibility, on the panel&#x27;s account, rested on coherence across documents, honesty about what will not be delivered, and a procurement calendar investors can read.</p>
+
+<figure>
+  <img src="../images/S9P8.png" alt="A view of the closing segment" width="1600" height="900">
+  <figcaption>A view of the closing segment</figcaption>
+</figure>
+</article>
+
+<footer>
+<p><span class="label">Organizer:</span> GET.transform, with IRENA</p>
+<p><span class="label">Contact:</span> <a href="mailto:LTES@irena.org">LTES@irena.org</a></p>
+<p><span class="label">For more information:</span> <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, IRENA</a></p>
+
+</footer>
+</main>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Event", "name": "From plans to delivery: how can planning support enabling energy markets?", "startDate": "2026-12-03T14:30:00+01:00", "endDate": "2026-12-03T15:45:00+01:00", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode", "location": {"@type": "Place", "name": "GIZ Campus Forum, Bonn", "address": {"@type": "PostalAddress", "addressLocality": "Bonn", "addressCountry": "DE"}}, "organizer": [{"@type": "Organization", "name": "GET.transform"}, {"@type": "Organization", "name": "IRENA"}]}
+</script>
+</body>
+</html>

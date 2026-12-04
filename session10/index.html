@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Country cases: when planning meets the market</title>
+<meta name="description" content="The tenth session asked what happens when a national plan meets a market that moves on its own schedule, sometimes faster than the plan beneath it. Daniel Russo of the Internationa">
+<meta property="og:title" content="Country cases: when planning meets the market">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://electrifysimon.github.io/epw26/images/S10P1.png">
+<meta name="theme-color" content="#0073ab">
+<link rel="canonical" href="./">
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 400 700;
+  font-display: swap; src: url('../fonts/montserrat-latin.woff2') format('woff2'); }
+
+:root {
+  /* identity, from the participant portal and IRENA Brand Guidelines */
+  --forum: #0073ab; --gcep: #00a3ca; --impl: #f1d64b;
+  --ink: #012a3d; --ink-2: #575757;
+  --body: #16323f; --meta: #4a5a66; --small: #55636d;
+  --rule: #d6e0ea; --rule-soft: #e9f0f8;
+  --paper: #eef3f8; --surface: #ffffff;
+  --accent: #0073ab; --accent-deep: #005f8f;
+  --font: 'Montserrat', 'Segoe UI', system-ui, sans-serif;
+  /* spacing: one 8px scale */
+  --s1: 8px; --s2: 12px; --s3: 16px; --s4: 24px; --s5: 40px; --s6: 64px;
+  /* type: five steps */
+  --t-display: clamp(1.75rem, 3.6vw, 2.35rem);
+  --t-lead: 19.5px; --t-body: 18px; --t-small: 14px; --t-label: 11px;
+  --shadow: 0 1px 2px rgb(10 29 40 / .06), 0 6px 14px -8px rgb(10 29 40 / .10),
+            0 28px 60px -26px rgb(10 29 40 / .38);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--body); font-family: var(--font);
+  font-size: var(--t-body); line-height: 1.72; font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(115% 80% at 50% -18%, #fbfdff 0%, rgba(251,253,255,0) 58%),
+    linear-gradient(180deg, var(--paper) 0%, #e8eff7 100%);
+  background-attachment: fixed; }
+::selection { background: #cfe3f2; color: var(--ink); }
+
+.page { max-width: 50rem; margin: var(--s6) auto; background: var(--surface);
+  border: 1px solid var(--rule-soft); border-radius: 12px;
+  box-shadow: var(--shadow), inset 0 1px 0 #fff;
+  padding: var(--s6) var(--s6) var(--s5); position: relative; overflow: hidden; }
+.tricolour { position: absolute; inset: 0 0 auto 0; height: 4px; display: grid;
+  grid-template-columns: 46fr 20fr 20fr; }
+.tricolour span:nth-child(1) { background: var(--forum); }
+.tricolour span:nth-child(2) { background: var(--gcep); }
+.tricolour span:nth-child(3) { background: var(--impl); }
+
+/* ---------- brand header ---------- */
+.brandbar { display: flex; align-items: center; gap: var(--s2);
+  margin: calc(-1 * var(--s6)) calc(-1 * var(--s6)) var(--s5);
+  padding: var(--s3) var(--s6) var(--s3); border-bottom: 1px solid var(--rule-soft);
+  background: linear-gradient(180deg, #fbfdff, #f6fafd);
+  text-decoration: none; }
+.brand__mark { width: 1.45rem; height: 2rem; flex: none; transform: translateY(1px);
+  background:
+    linear-gradient(var(--forum) 0 0) 0 0      / 100% 46% no-repeat,
+    linear-gradient(var(--gcep) 0 0) 0 54%     / 100% 20% no-repeat,
+    linear-gradient(var(--impl) 0 0) 0 100%    / 100% 20% no-repeat; }
+.brand__text { display: flex; flex-direction: column; line-height: 1.06; }
+.brand__name { color: var(--ink); font-weight: 700; font-size: 1.1875rem;
+  letter-spacing: -.014em; }
+.brand__year { color: var(--ink-2); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .01em; }
+.brand__link { position: absolute; top: var(--s4); right: var(--s4); font-size: 11.5px; font-weight: 600; text-decoration: none;
+  letter-spacing: .1em; text-transform: uppercase; color: #3d4b57;
+  padding-bottom: 3px; border-bottom: 1px solid rgba(0,115,171,.25); }
+.brandbar:hover .brand__link { color: var(--accent); border-bottom-color: var(--accent); }
+
+a { color: var(--accent); text-decoration: none;
+  border-bottom: 1px solid rgba(0,115,171,.32); padding-bottom: .5px;
+  transition: border-color .15s ease, color .15s ease, background-color .15s ease; }
+a:hover { color: var(--accent-deep); border-bottom-color: var(--accent-deep);
+  background: rgba(0,115,171,.05); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+h1 { font-size: var(--t-display); line-height: 1.16; font-weight: 600;
+  letter-spacing: -.019em; color: var(--ink); margin: 0 0 var(--s3); text-wrap: balance; }
+.when { margin: 0 0 var(--s1); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .02em; color: var(--meta); }
+.during { margin: 0 0 var(--s5); padding-top: var(--s3); font-size: var(--t-small);
+  line-height: 1.6; color: var(--meta); border-top: 1px solid var(--rule); }
+
+article p { margin: 0 0 var(--s4); }
+article > p:first-of-type { font-size: var(--t-lead); line-height: 1.62; color: #12303d; }
+
+figure { margin: var(--s5) 0 var(--s4); }
+figure img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px;
+  box-shadow: 0 1px 1px rgb(10 29 40 / .05), 0 10px 26px -16px rgb(10 29 40 / .38); }
+figcaption { margin-top: var(--s2); font-size: var(--t-small); line-height: 1.5;
+  color: var(--small); text-align: center; }
+figcaption strong, footer ul strong { font-weight: 600; color: var(--ink); }
+
+footer { margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--rule);
+  font-size: var(--t-small); line-height: 1.75; color: var(--body); }
+footer p { margin: 0 0 var(--s1); }
+footer .label { display: inline-block; min-width: 10.5rem; font-size: var(--t-label);
+  letter-spacing: .1em; text-transform: uppercase; color: var(--meta); font-weight: 500; }
+footer .credit { margin-top: var(--s3); padding-top: var(--s3);
+  border-top: 1px solid var(--rule-soft); color: var(--small); }
+footer h2 { font-size: var(--t-label); font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--meta); margin: var(--s4) 0 var(--s2); }
+footer ul { list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: 1fr 1fr; gap: var(--s1) var(--s4); color: var(--small); }
+
+@media (max-width: 720px) {
+  body { background: var(--surface); }
+  .page { margin: 0; border: 0; border-radius: 0; box-shadow: none; max-width: none;
+    padding: var(--s5) var(--s4) var(--s4); }
+  .brandbar { margin: calc(-1 * var(--s5)) calc(-1 * var(--s4)) var(--s5);
+    padding: var(--s3) var(--s4); border-radius: 0; }
+  .brand__link { font-size: 10px; letter-spacing: .06em; }
+  article > p:first-of-type { font-size: var(--t-body); }
+  figure { margin: var(--s4) 0; }
+  footer .label { display: block; min-width: 0; margin-bottom: 2px; }
+  footer p { margin-bottom: var(--s2); }
+  footer ul { grid-template-columns: 1fr; }
+}
+@media print {
+  body { background: #fff; font-size: 10.5pt; }
+  .page { margin: 0; padding: 0; box-shadow: none; border: 0; border-radius: 0; max-width: none; }
+  .brandbar { margin: 0 0 18pt; padding: 0 0 8pt; background: none; border-radius: 0; }
+  figure img { box-shadow: none; }
+  figure { break-inside: avoid; }
+  a { color: inherit; border: 0; }
+}
+@media (max-width: 460px) {
+  .brand__link { position: static; display: block; text-align: right; margin: 6px 0 0; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header>
+  <a class="brandbar" href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">
+    <span class="brand__mark" aria-hidden="true"></span>
+    <span class="brand__text">
+      <span class="brand__name">Energy Planning Week</span>
+      <span class="brand__year">2026 · Bonn</span>
+    </span>
+    <a class="brand__link" href="../">All sessions</a>
+  </a>
+  <h1>Country cases: when planning meets the market</h1>
+  <p class="when">3 December 2026 | Bonn, Germany</p>
+  <p class="during">This event took place during <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026</a></p>
+</header>
+
+<article>
+<p>The tenth session asked what happens when a national plan meets a market that moves on its own schedule, sometimes faster than the plan beneath it. Daniel Russo of the International Renewable Energy Agency (IRENA) moderated, and the five planners who followed him came from Africa, Asia, Europe and Latin America, each responsible for a plan and for the market response it produced.</p>
+
+<figure>
+  <img src="../images/S10P1.png" alt="A view of the session as it opened" width="1600" height="900">
+  <figcaption>A view of the session as it opened</figcaption>
+</figure>
+
+<p>Daniel Russo, of IRENA&#x27;s energy planning support team, framed the session as a test of the advice offered earlier in the afternoon on how planning provides credible signals for market development and investment. The difference was the vantage point, since the speakers were the planners who write the plans and then live with the results.</p>
+
+<p>Bothwell Batidzirai, of the African Union Commission, presented two complementary programmes, the Continental Power Systems Master Plan (CMP) and the Africa Single Electricity Market (AFSEM). He noted that they were two sides of the same coin, one setting out the infrastructure required and the other creating the market in which investment would happen.</p>
+
+<figure>
+  <img src="../images/S10P2.png" alt="Bothwell Batidzirai, African Union Commission" width="1600" height="900">
+  <figcaption>Bothwell Batidzirai, African Union Commission</figcaption>
+</figure>
+
+<p>Noting that the master plan was built from the continent&#x27;s five power pools, he explained that national and power pool data went in through a bottom-up process with modelling tools harmonised across countries. Capacity building ran alongside it with support from IRENA and the International Atomic Energy Agency, which he identified as central to that harmonisation.</p>
+
+<p>Dr Batidzirai, who was part of the team that built the plan, reported that modelling put continental capacity at 266 gigawatts in 2023 and at 1,200 gigawatts by 2040 under the integration scenarios, which took universal energy access and higher economic output as inputs. An optimised integrated network would deliver least-cost supply against fragmented national systems, he argued, which made integration worthwhile.</p>
+
+<p>Pointing to 2040 as both the market&#x27;s target year and the plan&#x27;s modelling horizon, he outlined a third phase that works through the regional economic communities on demand forecasting and a bankable project pipeline. Coupling the East African and Southern African power pools is the immediate test, needing a link between Zambia and Tanzania alongside harmonised market rules and compatible grid charges, with a coordinating unit, an oversight committee and working groups already in place.</p>
+
+<p>Saina Shirodkar, of the Goa Energy Development Agency, noted that India&#x27;s net zero target for 2070 cannot be met at national level alone, because resources and priorities differ across 28 states and eight union territories. Planning support reached six states through technical cooperation with the German development agency GIZ, and it was treated as a multi-sectoral exercise rather than the business of one department.</p>
+
+<figure>
+  <img src="../images/S10P3.png" alt="Saina Shirodkar, Goa Energy Development Agency" width="1600" height="900">
+  <figcaption>Saina Shirodkar, Goa Energy Development Agency</figcaption>
+</figure>
+
+<p>Ms Shirodkar, whose state is one of the six, highlighted the process behind it: departmental data collection, consultations, state energy balance sheets and modelling, with each state producing a long-term energy vision and a short- to medium-term action plan. Between 18 and 20 government organisations took part, from agriculture and fisheries to transport and tourism, and the same officers who built the plan then implemented it, which she treats as the root of institutional ownership.</p>
+
+<p>Ms Shirodkar listed three connections between planning and the market. Plans create predictable project pipelines which allow competitive procurement and give investors visibility, while markets and technologies outrun plans and force them to adapt. Renewable generation, in turn, needs transmission, distribution, storage and grid integration behind it.</p>
+
+<p>Goa&#x27;s Clean Energy Roadmap 2050, prepared with GIZ support, targets 100 percent renewable electricity by 2050 and was launched at a G20 clean energy ministerial meeting. Ms Shirodkar stressed that the state does not intend to leave it as a policy document, and that it is being converted into programmes, demonstration projects and investment opportunities.</p>
+
+<p>In Goa the Net Positive Panchayat Initiative starts from community identification of needs and resources, with three pilots covering a rural panchayat, the tourist centre of Kalangut and a developing area. Ms Shirodkar added that the framework is being extended to all 191 panchayats within a year, and that green cooking in schools, hostels and childcare centres is creating daytime demand for solar output.</p>
+
+<p>Ubaid Ullah Khan, of Pakistan&#x27;s Power Planning and Monitoring Company, argued that the market had moved faster than assumptions embedded in conventional planning. The consequence is not that long-term planning has lost relevance, but that it must become adaptive, data-driven and connected to the whole value chain rather than only to what the utility meter sees.</p>
+
+<figure>
+  <img src="../images/S10P4.png" alt="Ubaid Ullah Khan, Power Planning and Monitoring Company, Pakistan" width="1600" height="900">
+  <figcaption>Ubaid Ullah Khan, Power Planning and Monitoring Company, Pakistan</figcaption>
+</figure>
+
+<p>Noting that Pakistan&#x27;s load centres sit far from its generation, he pointed out that the planning problem is where to build capacity and how to evacuate it. Demand is concentrated in the urban, industrial and agricultural belt while hydropower lies in the north and coal and wind in the south.</p>
+
+<p>Mr Khan, speaking for the Integrated Energy Planning Secretariat, explained that generation planning has rested on the indicative generation capacity expansion plan, a ten-year pathway updated through an envelope cycle. Because that pathway rests on the demand forecast, a material departure from what the market is doing distorts the capacity mix and the investment signals that flow from it.</p>
+
+<p>In Pakistan the forecast had drawn on grid sales, macroeconomic drivers and sectoral trends, an approach that weakens when a growing share of electricity is generated behind the meter. He reported that solar imports reached over 50 gigawatts in the last couple of years in a country whose installed capacity is 40 gigawatts, while estimates of actual deployment range from 20 to 29 gigawatts depending on method.</p>
+
+<p>Mr Khan, looking at the consumer end, identified four drivers: high and volatile grid bills, falling module and inverter prices, exposure to outages, and an abundance of turnkey providers. Their aggregate effect, he underscored, is a steeper evening ramp, between 8,000 and 10,000 megawatts, with reverse flows and voltage problems on distribution feeders that were never designed for two-way flows.</p>
+
+<p>Mr Khan, describing the analytical response, added that the secretariat is building an integrated energy model covering the full value chain, with a modelling horizon that runs to 2060, 20 time slices, four seasons and five periods in a day. No single model answers every policy question, so the plan is a modelling ecosystem linking sectoral models, the integrated model and a power system optimiser.</p>
+
+<p>Lorena Melo Silva Perim, of Brazil&#x27;s Ministry of Mines and Energy, began from governance: no single institution in the country holds the planning responsibility. She outlined a division of labour between the ministry, a presidency council that guides the largest decisions, a research company that supplies technical information, a strong regulator and an independent system operator.</p>
+
+<figure>
+  <img src="../images/S10P5.png" alt="Lorena Melo Silva Perim, Ministry of Mines and Energy, Brazil" width="1600" height="900">
+  <figcaption>Lorena Melo Silva Perim, Ministry of Mines and Energy, Brazil</figcaption>
+</figure>
+
+<p>For decades Brazil was a hydropower system whose planning question was whether there would be enough energy, and reservoirs met demand for many months of the year. Ms Perim noted that the concern remains while a second concern has arrived: capacity in critical hours is becoming the binding limit as the country shifts from energy-constrained to capacity-constrained.</p>
+
+<p>Ms Perim, whose ministry revises the plan every year, reported that it is not frozen but adjusted so that its information stays aligned with the market, which she distinguished from trying to stay ahead of it. Since 2012 wind and solar have grown while thermal plants complement the additions, and thermal capacity has gained importance in the hours when the system is tight.</p>
+
+<p>On the demand side she traced a shift in what the grid sees: distributed solar hides part of consumption from the grid, so the operator now works with a net figure rather than the whole. She pointed out that if the sector plan does not act, the market will not deliver the dispatchable capacity the system needs, which is why a capacity auction was designed this year.</p>
+
+<p>On transmission she gave three examples of demand arriving first: a renewables corridor in Minas Gerais, a rural area spanning four states that drew USD 100 million of network investment, and large loads in the Northeast. She argued that being behind the market is not always a disadvantage, since it can secure guarantees of receipts, and that planning therefore has to be continuous rather than a point in time.</p>
+
+<p>Maximilian Parzen, of Open Energy Transition, noted that more than 40 European grid operators must plan together through a ten-year network development plan renewed every two years. He cited a link between Italy and Tunisia, funded at USD 1.4 billion with almost half of it in grant funding, which entered the European list of projects of common interest after the plan identified it as valuable.</p>
+
+<figure>
+  <img src="../images/S10P6.png" alt="Maximilian Parzen, Open Energy Transition" width="1600" height="900">
+  <figcaption>Maximilian Parzen, Open Energy Transition</figcaption>
+</figure>
+
+<p>Mr Parzen, whose organisation later ran the comparison, explained that operation has slipped from an original 2028 target to 2031 in the Italian operator&#x27;s reporting, although the grant funding was secured because the plan had created the trust to invest. “<em>Planning really helps building confidence,</em>” he said, and the same exercise has since shown that free and open source software can reproduce one of the association&#x27;s older proprietary studies.</p>
+
+<p>Mr Parzen, whose organisation promotes open tools, observed that the association has formed an open source strategy with an implementation plan to follow. He cited the European energy regulator&#x27;s head of energy planning, Rafael Ramirez Garcia, as saying that open source modelling for a mandated flexibility needs assessment was a conscious choice. The regulator, he said, cared about better decisions rather than about free cost.</p>
+
+<p>The closing summary found the same difficulty in each of the five cases, namely how planning sends credible signals to markets and investors and how plans must adapt when technologies and market realities move differently. Mamadou, of IRENA&#x27;s Country Engagement and Partnership unit, observed that every country faces similar challenges from a different starting point, a pattern he had heard repeated in exchanges since Tuesday.</p>
+
+<figure>
+  <img src="../images/S10P7.png" alt="A view of the closing segment" width="1600" height="900">
+  <figcaption>A view of the closing segment</figcaption>
+</figure>
+
+<p>He identified clear governance, predictable procurement and agile planning frameworks as the conditions that turn plans into bankable projects. That held whether the pressure came from regional integration in Africa or from distributed generation and peak demand in Pakistan. He added that the value of international exchange lies in understanding why a solution works in its own context rather than in copying it, and handed the floor to the chair of the session.</p>
+</article>
+
+<footer>
+<p><span class="label">Organizer:</span> IRENA and GET.transform</p>
+<p><span class="label">Contact:</span> <a href="mailto:LTES@irena.org">LTES@irena.org</a></p>
+<p><span class="label">For more information:</span> <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, IRENA</a></p>
+
+</footer>
+</main>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Event", "name": "Country cases: when planning meets the market", "startDate": "2026-12-03T16:15:00+01:00", "endDate": "2026-12-03T17:45:00+01:00", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode", "location": {"@type": "Place", "name": "GIZ Campus Forum, Bonn", "address": {"@type": "PostalAddress", "addressLocality": "Bonn", "addressCountry": "DE"}}, "organizer": [{"@type": "Organization", "name": "IRENA"}, {"@type": "Organization", "name": "GET.transform"}]}
+</script>
+</body>
+</html>

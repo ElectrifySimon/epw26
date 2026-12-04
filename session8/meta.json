@@ -1,0 +1,26 @@
+{
+ "kicker": "Energy Planning Week 2026",
+ "breadcrumb": {
+  "label": "Energy Planning Week 2026, Bonn",
+  "url": "https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026"
+ },
+ "date": "3 December 2026",
+ "place": "Bonn, Germany",
+ "subtitle": "Day 3, Session 8",
+ "organizer": "Ministry for the Ecological Transition and the Demographic Challenge, Spain, with IRENA and GET.transform",
+ "contact": "LTES@irena.org",
+ "more": {
+  "label": "Energy Planning Week 2026, IRENA",
+  "url": "https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026"
+ },
+ "slug": "transition-away-from-fossil-fuels",
+ "asset_prefix": "../",
+ "start": "2026-12-03T11:30:00+01:00",
+ "end": "2026-12-03T13:00:00+01:00",
+ "venue": "GIZ Campus Forum, Bonn",
+ "organizers": [
+  "MITECO Spain",
+  "IRENA",
+  "GET.transform"
+ ]
+}

@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planning the transition away from fossil fuels</title>
+<meta name="description" content="The eighth session of Energy Planning Week 2026 turned to the distance between a pledge and the money and machinery that make it real. It sat under the Global Coalition for Energy ">
+<meta property="og:title" content="Planning the transition away from fossil fuels">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://electrifysimon.github.io/epw26/images/S8P1.png">
+<meta name="theme-color" content="#0073ab">
+<link rel="canonical" href="./">
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 400 700;
+  font-display: swap; src: url('../fonts/montserrat-latin.woff2') format('woff2'); }
+
+:root {
+  /* identity, from the participant portal and IRENA Brand Guidelines */
+  --forum: #0073ab; --gcep: #00a3ca; --impl: #f1d64b;
+  --ink: #012a3d; --ink-2: #575757;
+  --body: #16323f; --meta: #4a5a66; --small: #55636d;
+  --rule: #d6e0ea; --rule-soft: #e9f0f8;
+  --paper: #eef3f8; --surface: #ffffff;
+  --accent: #0073ab; --accent-deep: #005f8f;
+  --font: 'Montserrat', 'Segoe UI', system-ui, sans-serif;
+  /* spacing: one 8px scale */
+  --s1: 8px; --s2: 12px; --s3: 16px; --s4: 24px; --s5: 40px; --s6: 64px;
+  /* type: five steps */
+  --t-display: clamp(1.75rem, 3.6vw, 2.35rem);
+  --t-lead: 19.5px; --t-body: 18px; --t-small: 14px; --t-label: 11px;
+  --shadow: 0 1px 2px rgb(10 29 40 / .06), 0 6px 14px -8px rgb(10 29 40 / .10),
+            0 28px 60px -26px rgb(10 29 40 / .38);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--body); font-family: var(--font);
+  font-size: var(--t-body); line-height: 1.72; font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(115% 80% at 50% -18%, #fbfdff 0%, rgba(251,253,255,0) 58%),
+    linear-gradient(180deg, var(--paper) 0%, #e8eff7 100%);
+  background-attachment: fixed; }
+::selection { background: #cfe3f2; color: var(--ink); }
+
+.page { max-width: 50rem; margin: var(--s6) auto; background: var(--surface);
+  border: 1px solid var(--rule-soft); border-radius: 12px;
+  box-shadow: var(--shadow), inset 0 1px 0 #fff;
+  padding: var(--s6) var(--s6) var(--s5); position: relative; overflow: hidden; }
+.tricolour { position: absolute; inset: 0 0 auto 0; height: 4px; display: grid;
+  grid-template-columns: 46fr 20fr 20fr; }
+.tricolour span:nth-child(1) { background: var(--forum); }
+.tricolour span:nth-child(2) { background: var(--gcep); }
+.tricolour span:nth-child(3) { background: var(--impl); }
+
+/* ---------- brand header ---------- */
+.brandbar { display: flex; align-items: center; gap: var(--s2);
+  margin: calc(-1 * var(--s6)) calc(-1 * var(--s6)) var(--s5);
+  padding: var(--s3) var(--s6) var(--s3); border-bottom: 1px solid var(--rule-soft);
+  background: linear-gradient(180deg, #fbfdff, #f6fafd);
+  text-decoration: none; }
+.brand__mark { width: 1.45rem; height: 2rem; flex: none; transform: translateY(1px);
+  background:
+    linear-gradient(var(--forum) 0 0) 0 0      / 100% 46% no-repeat,
+    linear-gradient(var(--gcep) 0 0) 0 54%     / 100% 20% no-repeat,
+    linear-gradient(var(--impl) 0 0) 0 100%    / 100% 20% no-repeat; }
+.brand__text { display: flex; flex-direction: column; line-height: 1.06; }
+.brand__name { color: var(--ink); font-weight: 700; font-size: 1.1875rem;
+  letter-spacing: -.014em; }
+.brand__year { color: var(--ink-2); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .01em; }
+.brand__link { position: absolute; top: var(--s4); right: var(--s4); font-size: 11.5px; font-weight: 600; text-decoration: none;
+  letter-spacing: .1em; text-transform: uppercase; color: #3d4b57;
+  padding-bottom: 3px; border-bottom: 1px solid rgba(0,115,171,.25); }
+.brandbar:hover .brand__link { color: var(--accent); border-bottom-color: var(--accent); }
+
+a { color: var(--accent); text-decoration: none;
+  border-bottom: 1px solid rgba(0,115,171,.32); padding-bottom: .5px;
+  transition: border-color .15s ease, color .15s ease, background-color .15s ease; }
+a:hover { color: var(--accent-deep); border-bottom-color: var(--accent-deep);
+  background: rgba(0,115,171,.05); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+h1 { font-size: var(--t-display); line-height: 1.16; font-weight: 600;
+  letter-spacing: -.019em; color: var(--ink); margin: 0 0 var(--s3); text-wrap: balance; }
+.when { margin: 0 0 var(--s1); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .02em; color: var(--meta); }
+.during { margin: 0 0 var(--s5); padding-top: var(--s3); font-size: var(--t-small);
+  line-height: 1.6; color: var(--meta); border-top: 1px solid var(--rule); }
+
+article p { margin: 0 0 var(--s4); }
+article > p:first-of-type { font-size: var(--t-lead); line-height: 1.62; color: #12303d; }
+
+figure { margin: var(--s5) 0 var(--s4); }
+figure img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px;
+  box-shadow: 0 1px 1px rgb(10 29 40 / .05), 0 10px 26px -16px rgb(10 29 40 / .38); }
+figcaption { margin-top: var(--s2); font-size: var(--t-small); line-height: 1.5;
+  color: var(--small); text-align: center; }
+figcaption strong, footer ul strong { font-weight: 600; color: var(--ink); }
+
+footer { margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--rule);
+  font-size: var(--t-small); line-height: 1.75; color: var(--body); }
+footer p { margin: 0 0 var(--s1); }
+footer .label { display: inline-block; min-width: 10.5rem; font-size: var(--t-label);
+  letter-spacing: .1em; text-transform: uppercase; color: var(--meta); font-weight: 500; }
+footer .credit { margin-top: var(--s3); padding-top: var(--s3);
+  border-top: 1px solid var(--rule-soft); color: var(--small); }
+footer h2 { font-size: var(--t-label); font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--meta); margin: var(--s4) 0 var(--s2); }
+footer ul { list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: 1fr 1fr; gap: var(--s1) var(--s4); color: var(--small); }
+
+@media (max-width: 720px) {
+  body { background: var(--surface); }
+  .page { margin: 0; border: 0; border-radius: 0; box-shadow: none; max-width: none;
+    padding: var(--s5) var(--s4) var(--s4); }
+  .brandbar { margin: calc(-1 * var(--s5)) calc(-1 * var(--s4)) var(--s5);
+    padding: var(--s3) var(--s4); border-radius: 0; }
+  .brand__link { font-size: 10px; letter-spacing: .06em; }
+  article > p:first-of-type { font-size: var(--t-body); }
+  figure { margin: var(--s4) 0; }
+  footer .label { display: block; min-width: 0; margin-bottom: 2px; }
+  footer p { margin-bottom: var(--s2); }
+  footer ul { grid-template-columns: 1fr; }
+}
+@media print {
+  body { background: #fff; font-size: 10.5pt; }
+  .page { margin: 0; padding: 0; box-shadow: none; border: 0; border-radius: 0; max-width: none; }
+  .brandbar { margin: 0 0 18pt; padding: 0 0 8pt; background: none; border-radius: 0; }
+  figure img { box-shadow: none; }
+  figure { break-inside: avoid; }
+  a { color: inherit; border: 0; }
+}
+@media (max-width: 460px) {
+  .brand__link { position: static; display: block; text-align: right; margin: 6px 0 0; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header>
+  <a class="brandbar" href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">
+    <span class="brand__mark" aria-hidden="true"></span>
+    <span class="brand__text">
+      <span class="brand__name">Energy Planning Week</span>
+      <span class="brand__year">2026 · Bonn</span>
+    </span>
+    <a class="brand__link" href="../">All sessions</a>
+  </a>
+  <h1>Planning the transition away from fossil fuels</h1>
+  <p class="when">3 December 2026 | Bonn, Germany</p>
+  <p class="during">This event took place during <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026</a></p>
+</header>
+
+<article>
+<p>The eighth session of Energy Planning Week 2026 turned to the distance between a pledge and the money and machinery that make it real. It sat under the Global Coalition for Energy Planning, convened by the International Renewable Energy Agency (IRENA), and was co-hosted by Spain&#x27;s Ministry for the Ecological Transition and the Demographic Challenge. Karen Grajeda, chief of planning and program support at the agency, moderated four speakers from Brazil, Spain, Mexico and Uruguay.</p>
+
+<figure>
+  <img src="../images/S8P1.png" alt="A view of the session as it opened" width="1600" height="900">
+  <figcaption>A view of the session as it opened</figcaption>
+</figure>
+
+<p>Grajeda began from the call at COP28, the 28th Conference of the Parties, to transition away from fossil fuels in energy systems in a just and equitable manner, and outlined what that call requires of a national plan. Three questions followed: how long a country needs its existing fossil fuel infrastructure, where the electricity comes from when demand is highest, and which investment has to happen first to keep the lights on at an affordable price.</p>
+
+<figure>
+  <img src="../images/S8P2.png" alt="Karen Grajeda, IRENA, moderating" width="1600" height="900">
+  <figcaption>Karen Grajeda, IRENA, moderating</figcaption>
+</figure>
+
+<p>Marta Muñoz, head of service in the sub directorate of energy forecasting and statistics at Spain&#x27;s ministry, outlined a planning system built on a time-based, bottom-up model that reads demand and decarbonisation pathways across every sector of the economy. Its results are compiled in the National Energy and Climate Plan to 2030 and the long-term decarbonisation strategy to 2050, and delivered through regulation in the state gazette and through support programmes.</p>
+
+<p>Muñoz, who had costed the plan rather than only naming its objectives, put the total at 300 billion, of which 20 percent is public and 80 percent private. Reaching the objective scenario instead of the baseline takes a further 267 billion, she added, and delivery rests on six pillars, from electrifying end use and cutting demand to grids, storage, renewable fuels and a just transition.</p>
+
+<figure>
+  <img src="../images/S8P3.png" alt="Marta Muñoz, Ministry for the Ecological Transition and the Demographic Challenge, Spain" width="1600" height="900">
+  <figcaption>Marta Muñoz, Ministry for the Ecological Transition and the Demographic Challenge, Spain</figcaption>
+</figure>
+
+<p>Turning to the power sector, she reported auctions, permitting reform and designated acceleration areas, alongside grants for storage, pumped hydro and demand response, and rules for a capacity mechanism. Spain has just approved a transmission plan to 2030 that will mobilise EUR 17 billion, she noted, to prepare the grids for electrification.</p>
+
+<p>On transport and buildings, she cited electrification, the MOVES programme, a shift to rail and public transport, advanced biofuels for aviation and heavy haulage under binding pathways from 2027 to 2040, renovation support, heat pump grants and an energy savings certificate. She closed on the line she had shown twice on her slides: “<em>What is not measured cannot be controlled.</em>”</p>
+
+<p>Luis Martínez-Montoya, a senior oil and gas transition adviser at the International Institute for Sustainable Development, set out research comparing Mexico and Indonesia, two oil producers past their peak that had both rewritten their policy frameworks within a few years. Mexican crude output has fallen by almost 60 percent, he reported, and Indonesian output by around 56 percent, with Indonesia declaring itself a net oil importer in 2004.</p>
+
+<p>Import dependence is where the two countries converge most painfully, he explained: Mexico buys 74 percent of its natural gas and around 59 percent of its fuel from a single country, while domestic crude meets only 40 percent of Indonesian demand. An oil price shock then hits twice, through the import bill and through the subsidies governments reach for in response. A fuel shock becomes a fiscal shock.</p>
+
+<figure>
+  <img src="../images/S8P4.png" alt="Luis Martínez-Montoya, International Institute for Sustainable Development" width="1600" height="900">
+  <figcaption>Luis Martínez-Montoya, International Institute for Sustainable Development</figcaption>
+</figure>
+
+<p>Money spent holding prices down competes with hospitals, schools and everything else a government might fund, he observed. Both also carry state-owned energy companies, Pemex and the Federal Electricity Commission in Mexico, Pertamina and the national utility PLN in Indonesia, whose capital spending has stayed weighted towards fossil fuels.</p>
+
+<p>From that, Martínez-Montoya argued that the transition should be treated as an energy security strategy rather than a climate obligation alone, since today&#x27;s choices set the energy security available in the near and medium term. He urged Mexico to weigh energy sources in its new binding planning policy by the security they deliver per peso spent, on sovereignty, private finance, speed of deployment and fiscal efficiency.</p>
+
+<p>On Indonesia, he called for the National Energy Council to coordinate every major plan and screen projects at prefeasibility against the four A&#x27;s of energy security: affordability, availability, accessibility and acceptability. Grids and storage come first in both, he pointed out, and Indonesia, which expects 70 percent of its planned renewable electricity to arrive between 2030 and 2034, needs that grid ready.</p>
+
+<p>Noting that renewables supply 50 percent of Brazil&#x27;s energy and almost 90 percent of its electricity, Luana Alves de Melo, an adviser in the energy department of Brazil&#x27;s Ministry of Foreign Affairs, reported the numbers that make her country an outlier. Energy accounts for 28 percent of Brazilian emissions against a world average of 75 percent, and indicative scenarios put renewables at 61 to 81 percent of supply by 2055.</p>
+
+<p>Brazil&#x27;s planning lineage runs back to the oil shocks of the 1970s, she noted, when the biofuels programme and hydropower expansion began and energy was tied to infrastructure and social development. The transition roadmap now being drafted rests on 18 guiding principles, an inter-ministerial council chaired by the president, public contributions and a development period of about a year extendable by 90 days.</p>
+
+<p>Alfonso Blanco, director of operations at Fundación Ivy, went back to 2005, when Uruguay&#x27;s system ran on gas piped from Argentina after a decade without generation investment, and a two-year drought turned a squeeze into a perfect storm. Prices rose sharply in 2005, 2006 and 2007, just as the economy was recovering from Argentina&#x27;s 2001 crisis.</p>
+
+<p>He argued that the answer was to build on what the country had, solar, wind and biomass, adopted to cut fossil fuel imports rather than to cut emissions. The first wind tender failed on price and technology risk, he explained, but by 2015 renewables supplied more than 90 percent of generation, up from 50 percent hydropower in 2005, and electricity cost half what fossil generation would have charged.</p>
+
+<figure>
+  <img src="../images/S8P5.png" alt="Alfonso Blanco, Fundación Ivy" width="1600" height="900">
+  <figcaption>Alfonso Blanco, Fundación Ivy</figcaption>
+</figure>
+
+<p>Operating at that penetration required new tools and a new dispatch model, so Uruguay built one that carried the stochasticity of wind and solar and the complementarity between sources. Hydropower was reclassified from baseload to the battery of the system, and the country now runs at more than 98 percent renewable supply with more than 30 percent wind.</p>
+
+<p>A single buyer in the state utility offered contracts that international investors read as low risk, which he identified as a second factor in the outcome. The third was political: an agreement among parties represented in parliament, settled in 2011, held the development model steady across administrations and is now being reopened for electric mobility and data centres.</p>
+
+<p>Mexico has reversed its energy policy three times in two decades, Martínez-Montoya counted, from a sector closed to private investment to an opening legislated in 2013 and 2014 to a return to state-led planning now beginning. Because energy is written into the constitution, he noted, any reversal needs an absolute majority in Congress, and his prescription was a lighthouse of energy security that every party would use for its planning forecasts.</p>
+
+<p>Brad Little of Natural Resources Canada took the floor with a question for Spain and some Canadian history. Canada had abandoned a plan much like Spain&#x27;s after a change of government, driven by trade disruption and public fear of cost, and he doubted that the benefit to households had ever been quantified properly.</p>
+
+<figure>
+  <img src="../images/S8P6.png" alt="A view of the room during the discussion of affordability" width="1600" height="900">
+  <figcaption>A view of the room during the discussion of affordability</figcaption>
+</figure>
+
+<p>His question came with the arithmetic of that fear. A consumer carbon price of about three cents a litre, taking petrol from 1.30 to 1.33 dollars, was removed with the new government, he explained, and then a Gulf oil shock took the same litre to 1.80 dollars without the same political consequence.</p>
+
+<p>Muñoz, in reply, said Spain had calculated what families would pay for electricity under the objective scenario, and what employment the measures would generate, but conceded that the communication needed work. Involving citizens before approval rather than presenting results afterwards, she stressed, matters as much as the arithmetic, because this is a social transition and not only a technical one.</p>
+
+<p>Blanco countered the cost argument directly, putting a megawatt generated from solar or wind below 30 dollars and unsubsidised fossil generation above that in most markets. The obstacle, he argued, is a narrative that renewables raise household tariffs, and answering it is the work of governments, academics and civil society, because the evidence exists but the public does not have it.</p>
+
+<p>Affordability, Alves de Melo emphasized, sits at the centre of Brazilian planning, written into auctions, programmes and a policy that names energy poverty and a minimum package of energy services. Support can be phased and targeted at vulnerable consumers, she added, and diversification of sources, which she said brings flexibility rather than isolation, is what delivers security.</p>
+
+<p>Nicolo Magnani, of the European Commission&#x27;s Joint Research Centre, noted that the Commission had published its revised energy security package the day before, with critical raw materials written into it. Member states are now encouraged, though not yet required, to weigh materials critical to energy technologies in their national security plans. He put two further questions: whether material flows should enter long-term energy planning directly, and how supply chains could be made resilient without repeating old extractive bargains.</p>
+
+<p>Brazil, Alves de Melo reported, has a new policy for critical and strategic minerals, aimed at domestic aggregation, refining and processing of rare earths, with a working group sorting which minerals need funding and a framework for international agreements under development. The country, she said, resists the securitisation of those materials, because they serve the development of populations and should not become a resource only some countries can reach.</p>
+
+<figure>
+  <img src="../images/S8P7.png" alt="A view of the session during the Brazilian contribution" width="1600" height="900">
+  <figcaption>A view of the session during the Brazilian contribution</figcaption>
+</figure>
+
+<p>Pointing to the 80 percent of critical mineral refining concentrated in China, an unidentified participant called the concentration a value chain conflict already under way. Ores sit in South America, Africa and North America, he observed, but the refining that turns them into components does not.</p>
+
+<p>Dianne of Indonesia&#x27;s Ministry of Energy corrected the Indonesian figures, reporting USD 2.4 billion of renewable investment and 1.3 gigawatts added on grid and rooftop solar in 2025, the country&#x27;s best year. She agreed on subsidies, describing a kerosene to LPG switch begun in 2006 that reached full domestic supply before declining gas output left Indonesia importing 70 percent of the 8.2 million tonnes of liquefied petroleum gas it now consumes.</p>
+
+<p>On Uruguay, she highlighted the hydro-as-battery logic as the lesson she would take home, since Indonesia had treated hydropower as baseload, and named Brazil&#x27;s biofuels experience as the other reference point. Martínez-Montoya accepted her correction as a hazard of research, noting that a paper stops at the data available when writing ends.</p>
+
+<p>Alves de Melo, in her last minute, invited cooperation, citing coalition seminars for Latin America, the Caribbean and Africa, and the COP30 presidency roadmap for a just, orderly and equitable transition. The roadmap, she explained, offers countries a self-assessment method for reading actors, levers and barriers across supply, demand and the transformation of economic systems.</p>
+
+<p>Grajeda closed with Alice in Wonderland, where the cat tells Alice that “<em>it depends where you want to get to</em>”, and left the room with the same question for its planners. The session had started half an hour late and was still taking contributions at the end, having traced four national starting points and one shared argument about sequencing, cost and political durability.</p>
+
+<figure>
+  <img src="../images/S8P8.png" alt="A view of the closing segment" width="1600" height="900">
+  <figcaption>A view of the closing segment</figcaption>
+</figure>
+</article>
+
+<footer>
+<p><span class="label">Organizer:</span> Ministry for the Ecological Transition and the Demographic Challenge, Spain, with IRENA and GET.transform</p>
+<p><span class="label">Contact:</span> <a href="mailto:LTES@irena.org">LTES@irena.org</a></p>
+<p><span class="label">For more information:</span> <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, IRENA</a></p>
+
+</footer>
+</main>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Event", "name": "Planning the transition away from fossil fuels", "startDate": "2026-12-03T11:30:00+01:00", "endDate": "2026-12-03T13:00:00+01:00", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode", "location": {"@type": "Place", "name": "GIZ Campus Forum, Bonn", "address": {"@type": "PostalAddress", "addressLocality": "Bonn", "addressCountry": "DE"}}, "organizer": [{"@type": "Organization", "name": "MITECO Spain"}, {"@type": "Organization", "name": "IRENA"}, {"@type": "Organization", "name": "GET.transform"}]}
+</script>
+</body>
+</html>
