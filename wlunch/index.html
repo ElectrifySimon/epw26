@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planning for universal access: turning national targets into a bankable last mile</title>
+<meta name="description" content="Nolwazi Khumalo, of the International Renewable Energy Agency, opened the working lunch on the access dimension of the investment gap, with country cases from Kenya, Bhutan, Lesoth">
+<meta property="og:title" content="Planning for universal access: turning national targets into a bankable last mile">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://electrifysimon.github.io/epw26/images/WL1.png">
+<meta name="theme-color" content="#0073ab">
+<link rel="canonical" href="./">
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 400 700;
+  font-display: swap; src: url('../fonts/montserrat-latin.woff2') format('woff2'); }
+
+:root {
+  /* identity, from the participant portal and IRENA Brand Guidelines */
+  --forum: #0073ab; --gcep: #00a3ca; --impl: #f1d64b;
+  --ink: #012a3d; --ink-2: #575757;
+  --body: #16323f; --meta: #4a5a66; --small: #55636d;
+  --rule: #d6e0ea; --rule-soft: #e9f0f8;
+  --paper: #eef3f8; --surface: #ffffff;
+  --accent: #0073ab; --accent-deep: #005f8f;
+  --font: 'Montserrat', 'Segoe UI', system-ui, sans-serif;
+  /* spacing: one 8px scale */
+  --s1: 8px; --s2: 12px; --s3: 16px; --s4: 24px; --s5: 40px; --s6: 64px;
+  /* type: five steps */
+  --t-display: clamp(1.75rem, 3.6vw, 2.35rem);
+  --t-lead: 19.5px; --t-body: 18px; --t-small: 14px; --t-label: 11px;
+  --shadow: 0 1px 2px rgb(10 29 40 / .06), 0 6px 14px -8px rgb(10 29 40 / .10),
+            0 28px 60px -26px rgb(10 29 40 / .38);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--body); font-family: var(--font);
+  font-size: var(--t-body); line-height: 1.72; font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(115% 80% at 50% -18%, #fbfdff 0%, rgba(251,253,255,0) 58%),
+    linear-gradient(180deg, var(--paper) 0%, #e8eff7 100%);
+  background-attachment: fixed; }
+::selection { background: #cfe3f2; color: var(--ink); }
+
+.page { max-width: 50rem; margin: var(--s6) auto; background: var(--surface);
+  border: 1px solid var(--rule-soft); border-radius: 12px;
+  box-shadow: var(--shadow), inset 0 1px 0 #fff;
+  padding: var(--s6) var(--s6) var(--s5); position: relative; overflow: hidden; }
+.tricolour { position: absolute; inset: 0 0 auto 0; height: 4px; display: grid;
+  grid-template-columns: 46fr 20fr 20fr; }
+.tricolour span:nth-child(1) { background: var(--forum); }
+.tricolour span:nth-child(2) { background: var(--gcep); }
+.tricolour span:nth-child(3) { background: var(--impl); }
+
+/* ---------- brand header ---------- */
+.brandbar { display: flex; align-items: center; gap: var(--s2);
+  margin: calc(-1 * var(--s6)) calc(-1 * var(--s6)) var(--s5);
+  padding: var(--s3) var(--s6) var(--s3); border-bottom: 1px solid var(--rule-soft);
+  background: linear-gradient(180deg, #fbfdff, #f6fafd);
+  text-decoration: none; }
+.brand__mark { width: 1.45rem; height: 2rem; flex: none; transform: translateY(1px);
+  background:
+    linear-gradient(var(--forum) 0 0) 0 0      / 100% 46% no-repeat,
+    linear-gradient(var(--gcep) 0 0) 0 54%     / 100% 20% no-repeat,
+    linear-gradient(var(--impl) 0 0) 0 100%    / 100% 20% no-repeat; }
+.brand__text { display: flex; flex-direction: column; line-height: 1.06; }
+.brand__name { color: var(--ink); font-weight: 700; font-size: 1.1875rem;
+  letter-spacing: -.014em; }
+.brand__year { color: var(--ink-2); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .01em; }
+.brand__link { position: absolute; top: var(--s4); right: var(--s4); font-size: 11.5px; font-weight: 600; text-decoration: none;
+  letter-spacing: .1em; text-transform: uppercase; color: #3d4b57;
+  padding-bottom: 3px; border-bottom: 1px solid rgba(0,115,171,.25); }
+.brandbar:hover .brand__link { color: var(--accent); border-bottom-color: var(--accent); }
+
+a { color: var(--accent); text-decoration: none;
+  border-bottom: 1px solid rgba(0,115,171,.32); padding-bottom: .5px;
+  transition: border-color .15s ease, color .15s ease, background-color .15s ease; }
+a:hover { color: var(--accent-deep); border-bottom-color: var(--accent-deep);
+  background: rgba(0,115,171,.05); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+h1 { font-size: var(--t-display); line-height: 1.16; font-weight: 600;
+  letter-spacing: -.019em; color: var(--ink); margin: 0 0 var(--s3); text-wrap: balance; }
+.when { margin: 0 0 var(--s1); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .02em; color: var(--meta); }
+.during { margin: 0 0 var(--s5); padding-top: var(--s3); font-size: var(--t-small);
+  line-height: 1.6; color: var(--meta); border-top: 1px solid var(--rule); }
+
+article p { margin: 0 0 var(--s4); }
+article > p:first-of-type { font-size: var(--t-lead); line-height: 1.62; color: #12303d; }
+
+figure { margin: var(--s5) 0 var(--s4); }
+figure img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px;
+  box-shadow: 0 1px 1px rgb(10 29 40 / .05), 0 10px 26px -16px rgb(10 29 40 / .38); }
+figcaption { margin-top: var(--s2); font-size: var(--t-small); line-height: 1.5;
+  color: var(--small); text-align: center; }
+figcaption strong, footer ul strong { font-weight: 600; color: var(--ink); }
+
+footer { margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--rule);
+  font-size: var(--t-small); line-height: 1.75; color: var(--body); }
+footer p { margin: 0 0 var(--s1); }
+footer .label { display: inline-block; min-width: 10.5rem; font-size: var(--t-label);
+  letter-spacing: .1em; text-transform: uppercase; color: var(--meta); font-weight: 500; }
+footer .credit { margin-top: var(--s3); padding-top: var(--s3);
+  border-top: 1px solid var(--rule-soft); color: var(--small); }
+footer h2 { font-size: var(--t-label); font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--meta); margin: var(--s4) 0 var(--s2); }
+footer ul { list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: 1fr 1fr; gap: var(--s1) var(--s4); color: var(--small); }
+
+@media (max-width: 720px) {
+  body { background: var(--surface); }
+  .page { margin: 0; border: 0; border-radius: 0; box-shadow: none; max-width: none;
+    padding: var(--s5) var(--s4) var(--s4); }
+  .brandbar { margin: calc(-1 * var(--s5)) calc(-1 * var(--s4)) var(--s5);
+    padding: var(--s3) var(--s4); border-radius: 0; }
+  .brand__link { font-size: 10px; letter-spacing: .06em; }
+  article > p:first-of-type { font-size: var(--t-body); }
+  figure { margin: var(--s4) 0; }
+  footer .label { display: block; min-width: 0; margin-bottom: 2px; }
+  footer p { margin-bottom: var(--s2); }
+  footer ul { grid-template-columns: 1fr; }
+}
+@media print {
+  body { background: #fff; font-size: 10.5pt; }
+  .page { margin: 0; padding: 0; box-shadow: none; border: 0; border-radius: 0; max-width: none; }
+  .brandbar { margin: 0 0 18pt; padding: 0 0 8pt; background: none; border-radius: 0; }
+  figure img { box-shadow: none; }
+  figure { break-inside: avoid; }
+  a { color: inherit; border: 0; }
+}
+@media (max-width: 460px) {
+  .brand__link { position: static; display: block; text-align: right; margin: 6px 0 0; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header>
+  <a class="brandbar" href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">
+    <span class="brand__mark" aria-hidden="true"></span>
+    <span class="brand__text">
+      <span class="brand__name">Energy Planning Week</span>
+      <span class="brand__year">2026 · Bonn</span>
+    </span>
+    <a class="brand__link" href="../">All sessions</a>
+  </a>
+  <h1>Planning for universal access: turning national targets into a bankable last mile</h1>
+  <p class="when">3 December 2026 | Bonn, Germany</p>
+  <p class="during">This event took place during <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026</a></p>
+</header>
+
+<article>
+<p>Nolwazi Khumalo, of the International Renewable Energy Agency, opened the working lunch on the access dimension of the investment gap, with country cases from Kenya, Bhutan, Lesotho and Eswatini to come first. Targeted interventions from partner institutions including VITO, GIZ, VIDA and the European Bank for Reconstruction and Development were to follow, she said, then questions from the floor, in a session inside the lunch break at the GIZ Campus Forum.</p>
+
+<figure>
+  <img src="../images/WL1.png" alt="A view of the session as it opened" width="1600" height="900">
+  <figcaption>A view of the session as it opened</figcaption>
+</figure>
+
+<p>Thierry Odou, of IRENA, began with the number the room already knew and did not enjoy hearing, about 600 million people still without access after decades of effort. On the current trajectory, 2030 arrives with the same 600 million still waiting, most of them in remote rural areas that are hardest to reach.</p>
+
+<figure>
+  <img src="../images/WL2.png" alt="Thierry Odou, IRENA" width="1600" height="900">
+  <figcaption>Thierry Odou, IRENA</figcaption>
+</figure>
+
+<p>In the 22 countries that hold 80 percent of those 600 million, he noted, 12 have current plans while others carry strategies already a few years old. Those countries score above 70 out of 100 on the Regulatory Indicators for Sustainable Energy, yet the plans seldom reach the stage of a financed project.</p>
+
+<p>Affordability, he argued, is the tighter constraint, since only 22 percent of those without access can pay for a basic solar home system, the simplest entry point to a basic service level. Add that filter and the 600 million becomes closer to 1 billion people, a definition question he put to the panellists.</p>
+
+<p>Noting that Mission 300 had connected 64 million people through national compacts by November, he stressed that pledges now exceed the 300 million set by the World Bank and the African Development Bank. Pace is the harder problem, since universal access by 2030 needs about 100 million connections a year, a rate only India has managed.</p>
+
+<p>On the benefit side he reported that every dollar invested in access by 2030 yields about a 4.6 return, against two at the current pace, a return he traced to schooling, farm productivity and local business. Investment does not follow that case, since less than 1 percent of global investment reaches Sub-Saharan Africa and capital there costs 12 percent against 3.8 percent in Europe.</p>
+
+<p>Dimitris Mentis, of the World Resources Institute, outlined the Energy Access Explorer, an open source geospatial platform built as a digital public good for climate-compliant energy planning and investment. It synthesises demand and supply data at a granular level, and a multi-criteria engine lets users with different priorities identify where money should go.</p>
+
+<figure>
+  <img src="../images/WL3.png" alt="Dimitris Mentis, World Resources Institute" width="1600" height="900">
+  <figcaption>Dimitris Mentis, World Resources Institute</figcaption>
+</figure>
+
+<p>Pointing to Ethiopia he said the World Bank and the utility used the platform, with the Ministry of Water and Energy, to target 90 million people in 145 woredas for a subsidy-based off-grid scheme, and that in Kenya it links 47 county plans to the national one. It runs in more than 20 geographies, has been adopted by over 100 government agencies and reaches 45,010 users, 48 percent of them women.</p>
+
+<p>Small-scale solar, he pointed out, is poorly recorded, which is why the institute is building an open source algorithm that reads high resolution satellite imagery at accuracy above 90 percent, for launch in the first quarter. Cooking has to enter the planning equation as an additional load, and work with partners on a clean cooking strategy will be presented in Nairobi next month.</p>
+
+<p>Sina Makana, a senior economic planner in Lesotho&#x27;s Ministry of Energy, said the planning problem at home is a rural gap, with 37.7 percent of rural households connected against 80.6 percent in urban areas and about 56 percent of the population living in the countryside. The country targets universal access by 2030 alongside 75 percent access to clean cooking, a burden that falls mainly on women and girls.</p>
+
+<figure>
+  <img src="../images/WL4.png" alt="Sina Makana, Ministry of Energy, Lesotho" width="1600" height="900">
+  <figcaption>Sina Makana, Ministry of Energy, Lesotho</figcaption>
+</figure>
+
+<p>The 2018 Electrification Master Plan, she explained, ranked unelectrified households by distance from the power line, and a 2025 National Electrification Strategy corrected its shortfall by weighing solar home systems, mini-grids and grid extension against the lowest cost of service. Under the national compact, 45,600 new connections are needed, 26,000 of them on grid and the rest off-grid. USD 5 million from the World Bank now finances rural solar home systems and mini-grids.</p>
+
+<p>Tabi Ngosi, Eswatini&#x27;s director of energy, noted that access stood at about 5 percent in 2000, almost all of it urban, with no plan in place. The first target was public institutions, so schools and clinics were electrified through grants and the government budget, and access has since reached 88 percent.</p>
+
+<figure>
+  <img src="../images/WL5.png" alt="Tabi Ngosi, Eswatini" width="1600" height="900">
+  <figcaption>Tabi Ngosi, Eswatini</figcaption>
+</figure>
+
+<p>On the last mile she reported that households were organised into group schemes so that one visit could electrify a significant number, with a connection charge under USD 20 and the infrastructure extended to them. The remaining 12 percent is the harder stretch, where off-grid systems are expensive, productive use has to be built into the plan, subsidies cover households that cannot afford the wire and affordability pushes clean cooking into a strategy of its own.</p>
+
+<p>Tshering Yangki, a principal engineer in Bhutan&#x27;s Department of Energy, said her country meets the question from the other side, with access already at 100 percent for a population of 800,000. Hydropower potential is estimated at 33,000 megawatts against 3,600 megawatts installed, yet run-of-river plants lose flow in winter, when generation can fall to 20 percent while demand peaks and the country imports from India.</p>
+
+<figure>
+  <img src="../images/WL6.png" alt="Tshering Yangki, Department of Energy, Bhutan" width="1600" height="900">
+  <figcaption>Tshering Yangki, Department of Energy, Bhutan</figcaption>
+</figure>
+
+<p>Government, she explained, set universal access as a national priority in the early 2000s for delivery by 2013, and the goal was reached in 2016 and 2017. Mountainous terrain and high altitude forced off-grid systems at the hardest sites, where transport and a construction window of three to six months set the pace. Her distinction was that grid access is one milestone while reliable, affordable supply is another.</p>
+
+<p>David Kibe Kariuki, a deputy director at Kenya&#x27;s Energy and Petroleum Regulatory Authority, reported access rising from about 37 percent in 2013 to about 79 percent, on grid work led by the Rural Electrification Authority and licensed mini-grid and micro-grid generators. Rooftop solar remains the gap in that record, because its growth is undocumented and therefore invisible to government.</p>
+
+<figure>
+  <img src="../images/WL7.png" alt="David Kibe Kariuki, Energy and Petroleum Regulatory Authority, Kenya" width="1600" height="900">
+  <figcaption>David Kibe Kariuki, Energy and Petroleum Regulatory Authority, Kenya</figcaption>
+</figure>
+
+<p>Turning to the strategy his authority launched in February 2025, he outlined a plan for the harder cases, including migratory communities in the dispersed north, where a fixed connection would be abandoned in the dry season, and underserved settlements where residents cannot pay or do not know how to connect. High-cost areas call for mini-grids and stand-alone systems rather than poles and wire. Mini-grid investors avoid the poorest areas, so public money and development partners have to backstop them as social programmes.</p>
+
+<p>The numbers, as he identified them, come to 4 million connections from intensifying existing infrastructure, slightly over half a million from densification, 320,000 from grid extension, 200,000 from mini-grids and 10,000 from stand-alone solar. That totals 5.1 million new connections by 2030 and takes Kenya to 15 million, which the authority treats as universal access.</p>
+
+<p>Carlos Guerrero Lucendo, a researcher at VITO, observed that demand evolves once electrification begins, and that research has not settled how far and how fast a community&#x27;s consumption climbs over five or twenty years. Planners therefore have to anticipate and adapt, which is why he welcomed linking plans to monitoring rather than fixing a number once.</p>
+
+<p>On the finance link he called for national climate modelling for Nationally Determined Contributions and long-term low emission development strategies to be joined to geospatial electrification plans. The reason is financial, since those instruments exist partly to attract private climate finance, and a financier reads an electrification plan that speaks to them more readily than one that does not.</p>
+
+<p>Joel Yongoua Nana, of Sustainable Energy Africa, added rooftop solar to the picture, citing a report released three months earlier that estimated about 1.3 gigawatts installed in Kenya within a survey of all 54 African countries. One country that integrated those numbers into its planning now foresees no procurement of utility-scale solar at all, such is the effect of capacity that official statistics had missed.</p>
+
+<figure>
+  <img src="../images/WL8.png" alt="Joel Yongoua Nana, Sustainable Energy Africa" width="1600" height="900">
+  <figcaption>Joel Yongoua Nana, Sustainable Energy Africa</figcaption>
+</figure>
+
+<p>In one country hit by unprecedented load shedding in June, ministries began calling the regulator at night to hurry net billing rules through, because rooftop solar looked like the fastest and cheapest relief. Those rules are now close to promulgation after six months of work, and he urged that distributed capacity be counted in national targets or the targets will mislead.</p>
+
+<p>Nabin, of VIDA, argued that planning is usually done by a ministry for its own use, while electrification in Sub-Saharan Africa now depends heavily on private developers and on several donors working in parallel. In several countries his organisation maps every community and power line so that the ministry becomes a central database, and a USD 500 million programme in Sierra Leone draws on the same data.</p>
+
+<figure>
+  <img src="../images/WL9.png" alt="Nabin, VIDA" width="1600" height="900">
+  <figcaption>Nabin, VIDA</figcaption>
+</figure>
+
+<p>Pointing to the market he emphasized that publishing the map changes developer behaviour, because firms can read a pipeline and skip costly surveys while governments steer them with differentiated subsidies that pay more for villages nobody would otherwise reach. Private companies are told to “<em>choose a village, build it, get going</em>”, and planning then works as a coordinating unit for donors rather than a list of priorities held by one ministry.</p>
+
+<p>Jose, of the European Bank for Reconstruction and Development, reported that the bank has recently expanded into Sub-Saharan Africa, in Nigeria, Kenya, Senegal and Cote d&#x27;Ivoire, and that it is still learning a region whose problems differ from Central Asia&#x27;s Soviet-era assets. Plans are only a part of a bank&#x27;s story, since the first question is who the counterparty is and whether the balance sheet supports repayment, whether the borrower is the state or a private developer.</p>
+
+<p>On the evidence of the hour the binding constraint was rarely the plan itself, since 22 countries hold strategies and regulatory scores above 70 and still struggle to reach a financed project. What recurred was data fine enough to find the household, finance willing to accept a social return, and a planning process that treats developers and donors as users rather than spectators.</p>
+</article>
+
+<footer>
+<p><span class="label">Organizer:</span> IRENA and GET.transform</p>
+<p><span class="label">Contact:</span> <a href="mailto:LTES@irena.org">LTES@irena.org</a></p>
+<p><span class="label">For more information:</span> <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, IRENA</a></p>
+
+</footer>
+</main>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Event", "name": "Planning for universal access: turning national targets into a bankable last mile", "startDate": "2026-12-03T13:00:00+01:00", "endDate": "2026-12-03T14:00:00+01:00", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode", "location": {"@type": "Place", "name": "GIZ Campus Forum, Bonn", "address": {"@type": "PostalAddress", "addressLocality": "Bonn", "addressCountry": "DE"}}, "organizer": [{"@type": "Organization", "name": "IRENA"}, {"@type": "Organization", "name": "GET.transform"}]}
+</script>
+</body>
+</html>

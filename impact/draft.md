@@ -8,7 +8,7 @@ Brazil's national energy plan, and the ten-year expansion plan alongside it, wer
 
 [FIGURE: IMP1.png | A view of the session as it opened]
 
-Stefanie Bradtner of GIZ, who hosted the session, noted that Brazil had gained from the peer exchange the network offers and would present two planning instruments in illustration. She set the country case at the head of a day that would pass through geopolitical uncertainty, artificial intelligence in power systems, and climate risk and adaptation in national energy scenarios.
+Stefanie Bradtner of GET.transform, who hosted the session, noted that Brazil had gained from the peer exchange the network offers and would present two planning instruments in illustration. She set the country case at the head of a day that would pass through geopolitical uncertainty, artificial intelligence in power systems, and climate risk and adaptation in national energy scenarios.
 
 Daniel Russo, who was at IRENA when the network started, explained that the Long Term Energy Scenarios Network, the LTES Network, began in 2018 and that Brazil's Energy Research Office already carried a near mythical reputation among its members. A team of dozens had been devoted to energy planning there for more than a decade, which was why the office had been invited to open the programme.
 

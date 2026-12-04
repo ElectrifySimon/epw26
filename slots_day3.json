@@ -1,0 +1,207 @@
+{
+ "session7": [
+  {
+   "slot": "S7P1",
+   "after": 0,
+   "caption": "A view of the session as it opened"
+  },
+  {
+   "slot": "S7P2",
+   "after": 3,
+   "caption": "Asami Miketa, World Bank, moderating"
+  },
+  {
+   "slot": "S7P3",
+   "after": 7,
+   "caption": "Vivien Foster, Imperial College London"
+  },
+  {
+   "slot": "S7P4",
+   "after": 11,
+   "caption": "José Campos, European Bank for Reconstruction and Development"
+  },
+  {
+   "slot": "S7P5",
+   "after": 15,
+   "caption": "Mauricio Bernhardt Maciel, Brazilian Development Bank"
+  },
+  {
+   "slot": "S7P6",
+   "after": 18,
+   "caption": "A view of the room during the country interventions"
+  },
+  {
+   "slot": "S7P7",
+   "after": 30,
+   "caption": "A view of the closing segment"
+  }
+ ],
+ "session8": [
+  {
+   "slot": "S8P1",
+   "after": 0,
+   "caption": "A view of the session as it opened"
+  },
+  {
+   "slot": "S8P2",
+   "after": 1,
+   "caption": "Karen Grajeda, IRENA, moderating"
+  },
+  {
+   "slot": "S8P3",
+   "after": 3,
+   "caption": "Marta Muñoz, Ministry for the Ecological Transition and the Demographic Challenge, Spain"
+  },
+  {
+   "slot": "S8P4",
+   "after": 7,
+   "caption": "Luis Martínez-Montoya, International Institute for Sustainable Development"
+  },
+  {
+   "slot": "S8P5",
+   "after": 14,
+   "caption": "Alfonso Blanco, Fundación Ivy"
+  },
+  {
+   "slot": "S8P6",
+   "after": 18,
+   "caption": "A view of the room during the discussion of affordability"
+  },
+  {
+   "slot": "S8P7",
+   "after": 24,
+   "caption": "A view of the session during the Brazilian contribution"
+  },
+  {
+   "slot": "S8P8",
+   "after": 29,
+   "caption": "A view of the closing segment"
+  }
+ ],
+ "wlunch": [
+  {
+   "slot": "WL1",
+   "after": 0,
+   "caption": "A view of the session as it opened"
+  },
+  {
+   "slot": "WL2",
+   "after": 1,
+   "caption": "Thierry Odou, IRENA"
+  },
+  {
+   "slot": "WL3",
+   "after": 6,
+   "caption": "Dimitris Mentis, World Resources Institute"
+  },
+  {
+   "slot": "WL4",
+   "after": 9,
+   "caption": "Sina Makana, Ministry of Energy, Lesotho"
+  },
+  {
+   "slot": "WL5",
+   "after": 11,
+   "caption": "Tabi Ngosi, Eswatini"
+  },
+  {
+   "slot": "WL6",
+   "after": 13,
+   "caption": "Tshering Yangki, Department of Energy, Bhutan"
+  },
+  {
+   "slot": "WL7",
+   "after": 15,
+   "caption": "David Kibe Kariuki, Energy and Petroleum Regulatory Authority, Kenya"
+  },
+  {
+   "slot": "WL8",
+   "after": 20,
+   "caption": "Joel Yongoua Nana, Sustainable Energy Africa"
+  },
+  {
+   "slot": "WL9",
+   "after": 22,
+   "caption": "Nabin, VIDA"
+  }
+ ],
+ "session9": [
+  {
+   "slot": "S9P1",
+   "after": 0,
+   "caption": "A view of the session during the opening presentation"
+  },
+  {
+   "slot": "S9P2",
+   "after": 4,
+   "caption": "Toby Couture, E3 Analytics"
+  },
+  {
+   "slot": "S9P3",
+   "after": 5,
+   "caption": "Isabel Abreu, ALER"
+  },
+  {
+   "slot": "S9P4",
+   "after": 9,
+   "caption": "Sebastian Sterl, European Commission DG ENER"
+  },
+  {
+   "slot": "S9P5",
+   "after": 11,
+   "caption": "Sehlule Ndlovu, SolarPower Europe"
+  },
+  {
+   "slot": "S9P6",
+   "after": 14,
+   "caption": "Benjamin Pflüger, Fraunhofer IEG"
+  },
+  {
+   "slot": "S9P7",
+   "after": 22,
+   "caption": "A view of the room during questions from the floor"
+  },
+  {
+   "slot": "S9P8",
+   "after": 28,
+   "caption": "A view of the closing segment"
+  }
+ ],
+ "session10": [
+  {
+   "slot": "S10P1",
+   "after": 0,
+   "caption": "A view of the session as it opened"
+  },
+  {
+   "slot": "S10P2",
+   "after": 2,
+   "caption": "Bothwell Batidzirai, African Union Commission"
+  },
+  {
+   "slot": "S10P3",
+   "after": 6,
+   "caption": "Saina Shirodkar, Goa Energy Development Agency"
+  },
+  {
+   "slot": "S10P4",
+   "after": 11,
+   "caption": "Ubaid Ullah Khan, Power Planning and Monitoring Company, Pakistan"
+  },
+  {
+   "slot": "S10P5",
+   "after": 17,
+   "caption": "Lorena Melo Silva Perim, Ministry of Mines and Energy, Brazil"
+  },
+  {
+   "slot": "S10P6",
+   "after": 22,
+   "caption": "Maximilian Parzen, Open Energy Transition"
+  },
+  {
+   "slot": "S10P7",
+   "after": 25,
+   "caption": "A view of the closing segment"
+  }
+ ]
+}
