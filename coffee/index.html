@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The sea needs a clearer ask: energy scenarios and marine space in one frame</title>
+<meta name="description" content="The fourth morning of Energy Planning Week turned to a question the programme had not yet tested: how long-term energy scenarios and marine spatial planning can be made to inform e">
+<meta property="og:title" content="The sea needs a clearer ask: energy scenarios and marine space in one frame">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://electrifysimon.github.io/epw26/images/CSP1.jpg">
+<meta name="theme-color" content="#0073ab">
+<link rel="canonical" href="./">
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 400 700;
+  font-display: swap; src: url('../fonts/montserrat-latin.woff2') format('woff2'); }
+
+:root {
+  /* identity, from the participant portal and IRENA Brand Guidelines */
+  --forum: #0073ab; --gcep: #00a3ca; --impl: #f1d64b;
+  --ink: #012a3d; --ink-2: #575757;
+  --body: #16323f; --meta: #4a5a66; --small: #55636d;
+  --rule: #d6e0ea; --rule-soft: #e9f0f8;
+  --paper: #eef3f8; --surface: #ffffff;
+  --accent: #0073ab; --accent-deep: #005f8f;
+  --font: 'Montserrat', 'Segoe UI', system-ui, sans-serif;
+  /* spacing: one 8px scale */
+  --s1: 8px; --s2: 12px; --s3: 16px; --s4: 24px; --s5: 40px; --s6: 64px;
+  /* type: five steps */
+  --t-display: clamp(1.75rem, 3.6vw, 2.35rem);
+  --t-lead: 19.5px; --t-body: 18px; --t-small: 14px; --t-label: 11px;
+  --shadow: 0 1px 2px rgb(10 29 40 / .06), 0 6px 14px -8px rgb(10 29 40 / .10),
+            0 28px 60px -26px rgb(10 29 40 / .38);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--body); font-family: var(--font);
+  font-size: var(--t-body); line-height: 1.72; font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(115% 80% at 50% -18%, #fbfdff 0%, rgba(251,253,255,0) 58%),
+    linear-gradient(180deg, var(--paper) 0%, #e8eff7 100%);
+  background-attachment: fixed; }
+::selection { background: #cfe3f2; color: var(--ink); }
+
+.page { max-width: 50rem; margin: var(--s6) auto; background: var(--surface);
+  border: 1px solid var(--rule-soft); border-radius: 12px;
+  box-shadow: var(--shadow), inset 0 1px 0 #fff;
+  padding: var(--s6) var(--s6) var(--s5); position: relative; overflow: hidden; }
+.tricolour { position: absolute; inset: 0 0 auto 0; height: 4px; display: grid;
+  grid-template-columns: 46fr 20fr 20fr; }
+.tricolour span:nth-child(1) { background: var(--forum); }
+.tricolour span:nth-child(2) { background: var(--gcep); }
+.tricolour span:nth-child(3) { background: var(--impl); }
+
+/* ---------- brand header ---------- */
+.brandbar { display: flex; align-items: center; gap: var(--s2);
+  margin: calc(-1 * var(--s6)) calc(-1 * var(--s6)) var(--s5);
+  padding: var(--s3) var(--s6) var(--s3); border-bottom: 1px solid var(--rule-soft);
+  background: linear-gradient(180deg, #fbfdff, #f6fafd);
+  text-decoration: none; }
+.brand__mark { width: 1.45rem; height: 2rem; flex: none; transform: translateY(1px);
+  background:
+    linear-gradient(var(--forum) 0 0) 0 0      / 100% 46% no-repeat,
+    linear-gradient(var(--gcep) 0 0) 0 54%     / 100% 20% no-repeat,
+    linear-gradient(var(--impl) 0 0) 0 100%    / 100% 20% no-repeat; }
+.brand__text { display: flex; flex-direction: column; line-height: 1.06; }
+.brand__name { color: var(--ink); font-weight: 700; font-size: 1.1875rem;
+  letter-spacing: -.014em; }
+.brand__year { color: var(--ink-2); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .01em; }
+.brand__link { position: absolute; top: var(--s4); right: var(--s4); font-size: 11.5px; font-weight: 600; text-decoration: none;
+  letter-spacing: .1em; text-transform: uppercase; color: #3d4b57;
+  padding-bottom: 3px; border-bottom: 1px solid rgba(0,115,171,.25); }
+.brandbar:hover .brand__link { color: var(--accent); border-bottom-color: var(--accent); }
+
+a { color: var(--accent); text-decoration: none;
+  border-bottom: 1px solid rgba(0,115,171,.32); padding-bottom: .5px;
+  transition: border-color .15s ease, color .15s ease, background-color .15s ease; }
+a:hover { color: var(--accent-deep); border-bottom-color: var(--accent-deep);
+  background: rgba(0,115,171,.05); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+h1 { font-size: var(--t-display); line-height: 1.16; font-weight: 600;
+  letter-spacing: -.019em; color: var(--ink); margin: 0 0 var(--s3); text-wrap: balance; }
+.when { margin: 0 0 var(--s1); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .02em; color: var(--meta); }
+.during { margin: 0 0 var(--s5); padding-top: var(--s3); font-size: var(--t-small);
+  line-height: 1.6; color: var(--meta); border-top: 1px solid var(--rule); }
+
+article p { margin: 0 0 var(--s4); }
+article > p:first-of-type { font-size: var(--t-lead); line-height: 1.62; color: #12303d; }
+
+figure { margin: var(--s5) 0 var(--s4); }
+figure img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px;
+  box-shadow: 0 1px 1px rgb(10 29 40 / .05), 0 10px 26px -16px rgb(10 29 40 / .38); }
+figcaption { margin-top: var(--s2); font-size: var(--t-small); line-height: 1.5;
+  color: var(--small); text-align: center; }
+figcaption strong, footer ul strong { font-weight: 600; color: var(--ink); }
+
+footer { margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--rule);
+  font-size: var(--t-small); line-height: 1.75; color: var(--body); }
+footer p { margin: 0 0 var(--s1); }
+footer .label { display: inline-block; min-width: 10.5rem; font-size: var(--t-label);
+  letter-spacing: .1em; text-transform: uppercase; color: var(--meta); font-weight: 500; }
+footer .credit { margin-top: var(--s3); padding-top: var(--s3);
+  border-top: 1px solid var(--rule-soft); color: var(--small); }
+footer h2 { font-size: var(--t-label); font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--meta); margin: var(--s4) 0 var(--s2); }
+footer ul { list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: 1fr 1fr; gap: var(--s1) var(--s4); color: var(--small); }
+
+@media (max-width: 720px) {
+  body { background: var(--surface); }
+  .page { margin: 0; border: 0; border-radius: 0; box-shadow: none; max-width: none;
+    padding: var(--s5) var(--s4) var(--s4); }
+  .brandbar { margin: calc(-1 * var(--s5)) calc(-1 * var(--s4)) var(--s5);
+    padding: var(--s3) var(--s4); border-radius: 0; }
+  .brand__link { font-size: 10px; letter-spacing: .06em; }
+  article > p:first-of-type { font-size: var(--t-body); }
+  figure { margin: var(--s4) 0; }
+  footer .label { display: block; min-width: 0; margin-bottom: 2px; }
+  footer p { margin-bottom: var(--s2); }
+  footer ul { grid-template-columns: 1fr; }
+}
+@media print {
+  body { background: #fff; font-size: 10.5pt; }
+  .page { margin: 0; padding: 0; box-shadow: none; border: 0; border-radius: 0; max-width: none; }
+  .brandbar { margin: 0 0 18pt; padding: 0 0 8pt; background: none; border-radius: 0; }
+  figure img { box-shadow: none; }
+  figure { break-inside: avoid; }
+  a { color: inherit; border: 0; }
+}
+@media (max-width: 460px) {
+  .brand__link { position: static; display: block; text-align: right; margin: 6px 0 0; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header>
+  <a class="brandbar" href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">
+    <span class="brand__mark" aria-hidden="true"></span>
+    <span class="brand__text">
+      <span class="brand__name">Energy Planning Week</span>
+      <span class="brand__year">2026 · Bonn</span>
+    </span>
+    <a class="brand__link" href="../">All sessions</a>
+  </a>
+  <h1>The sea needs a clearer ask: energy scenarios and marine space in one frame</h1>
+  <p class="when">4 December 2026 | Bonn, Germany</p>
+  <p class="during">This event took place during <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026</a></p>
+</header>
+
+<article>
+<p>The fourth morning of Energy Planning Week turned to a question the programme had not yet tested: how long-term energy scenarios and marine spatial planning can be made to inform each other. Anke Schoenlau, of the International Renewable Energy Agency, moderated. The speakers were Matías Paredes, Laura Gușatu, Rory O&#x27;Leary of Ireland&#x27;s Department of Climate, Energy and the Environment, and Rodrigo Barbosa of NSOE. The session asked what each planning process needs from the other.</p>
+
+<figure>
+  <img src="../images/CSP1.jpg" alt="A view of the room as the session opened" width="1600" height="900">
+  <figcaption>A view of the room as the session opened</figcaption>
+</figure>
+
+<p>Ms Schoenlau framed the case from the properties of offshore wind. The technology offers high capacity factors and is scalable, can supply large demand and support industrial development, but it requires heavy upfront investment, which is why permitting and planning bear on lead times and cost. Long-term scenarios say how much electricity a system may need and which infrastructure follows. Marine spatial planning says how the sea is used, by whom, and where, and it carries information on ecosystems, communities, fishing, shipping and military activity.</p>
+
+<p>Mr O&#x27;Leary began with the mismatch that runs through the topic. Energy planning looks at output and marine planning looks at space, and the work is to marry the two. His unit sits in the same department as the energy division, which he treated as an advantage, since alignment across government mattered more than any single instrument, and a silo mentality was the thing to avoid. Marine planning, he said, can pick up the demand once the ask and its timeframe are clear.</p>
+
+<p>The legal basis took four or five years to build. It came from the European Union&#x27;s maritime spatial planning directive, implemented through a national marine planning framework and a marine planning policy statement, with a footing in the Maritime Area Planning Act and a regulator, the Maritime Area Regulatory Authority, granting early consents, seabed rights and licences. Mr O&#x27;Leary said the framework had to serve every marine user while offshore wind took most of the attention, and that the build had been under way since 2020 and 2021.</p>
+
+<figure>
+  <img src="../images/CSP2.jpg" alt="Rory O&#x27;Leary, Department of Climate, Energy and the Environment" width="1600" height="900">
+  <figcaption>Rory O&#x27;Leary, Department of Climate, Energy and the Environment</figcaption>
+</figure>
+
+<p>Ireland&#x27;s targets are ambitious, at five gigawatts by 2030 and fifteen gigawatts designated in the plan now being prepared. The maritime area inside the exclusive economic zone extends to almost 500,000 square kilometres, which he called very significant space in theory. Technical constraints reduce it sharply, he added, and that reduction is the practical business of the exercise. The 2030 figure is the nearer test; the plan carries the larger number.</p>
+
+<p>The ask, he argued, has to stay consistent. A target that changes midway through a statutory process is difficult to absorb, because the process is lengthy, engaged and statutorily rigorous. “<em>The clearer the question and the ask is, the easier it is to work that through the planning system,</em>” Mr O&#x27;Leary said, and he asked for the breakdown by technology that would turn a headline figure into a task a planner can discharge.</p>
+
+<p>Ireland moved from a developer-led system to a plan-led one in 2023. Five projects on the east coast, which would deliver about three and a half gigawatts if permitted and connected, came through the earlier system, predated the new framework and transitioned into it. He said the delay in permitting showed that leaving the development sector to decide where to build causes problems, including for the communities that receive the projects.</p>
+
+<p>The designated maritime area plan is national, covering every coast within one document, and is about halfway through a two-year programme. A draft goes to statutory public consultation in the first quarter of next year. It will designate sites and set policy, and it will stay technology agnostic, with areas suitable for fixed and floating wind alike, leaving industry and technology to settle the choice later. He said the plan was on target at the end of the year.</p>
+
+<p>That agnosticism is not shared across the industry. Mr O&#x27;Leary reported no common voice: one group says to concentrate on fixed foundations, calls floating unviable and costly, and, in his words, “<em>some would say we&#x27;re wasting our time</em>”, while another holds that floating is the future and must be planned for. Without a split by technology, a marine planner cannot size the search, and the question of what is feasible is answered with industry rather than for it.</p>
+
+<figure>
+  <img src="../images/CSP3.jpg" alt="A view of the room during the discussion" width="1600" height="900">
+  <figcaption>A view of the room during the discussion</figcaption>
+</figure>
+
+<p>Distance to port set another constraint. Past 50 nautical miles from an accessible Irish port, towing distances lengthen and deployment becomes harder, so the plan applies a buffer at that line, and not every port is suitable for operations and maintenance. He argued that investment at plan level de-risks delivery, since “<em>a good plan will allow good planning</em>”, and that European work on shortening permits concentrates on projects rather than on what a plan can settle in advance.</p>
+
+<p>Rodrigo Barbosa, of NSOE, confined his remarks to the cross-border element of transmission planning. National planning stays with the transmission operators, and the quantity of offshore generation and its broad location are a member state decision, as Ireland&#x27;s move to a plan-led approach illustrated. His contribution was to show what a transmission planner does with an ambition that it does not set, and with information it has to estimate rather than choose.</p>
+
+<p>The ten-year network development plan is the central product, and two of its parts bear on offshore wind: an infrastructure gaps report and an offshore network development plan. Both come from one modelling exercise that asks where additional interconnection would lower the total cost of running the system. The offshore plan carries a second objective, translating member state ambitions into something coherent for transmission, and that second objective is what makes offshore different.</p>
+
+<p>Offshore differs from onshore in what has to be planned, not only in how much. A connection can serve a single plant and a single country, or it can carry an interconnector function between countries, or it can be hybrid, and the choice changes the cost and the corridor. Distance between nodes, and between a node and its landing point, feeds directly into that cost, which is where marine spatial plans become useful.</p>
+
+<figure>
+  <img src="../images/CSP4.jpg" alt="Rodrigo Barbosa, NSOE" width="1600" height="900">
+  <figcaption>Rodrigo Barbosa, NSOE</figcaption>
+</figure>
+
+<p>Member states supply a single number, sometimes split by sea basin, rather than a set of planned wind farms. Transmission operators must break it into plausible points at sea, working with the marine plan and the relevant ministry. Granularity has a cost: “<em>the more you break it down, the better in terms of granularity</em>”, he said, though the model grows more complex, and two large nodes would make the exercise useless. Full precision was never the aim, only corridors that make sense and can be revised.</p>
+
+<p>Mr Barbosa described an output of corridors that probably make sense, of parts worth connecting and of places where hybrids and cross-border links pay, with the plan adapting as projects become real. “<em>The planning can go adapting and always point to the right direction,</em>” he said, without closing options that later planning might need, and without claiming to know which wind farms will be built.</p>
+
+<p>Laura Gușatu, a post-doctoral researcher in a planning department, began from why stakeholders belong in the process at all. Marine spatial planning, she said, offers a way to democratise the use of space, and it is transformative because it can foster mutual learning across energy, fisheries, nature protection and other uses. “<em>MSP brings the possibility to democratize the use of space,</em>” she said, putting the normative requirement before the practical case.</p>
+
+<p>She offered three categories of good practice. The first embeds several perspectives in long-term plans and makes the impacts of energy visible: the Dutch North Sea Agreement brought government and sea users together and produced a transition fund for fisheries, alongside discussion of how space is shared among users. The second is transparent platforms, such as the Greater North Sea Basin Initiative, and project-level consultation, as at a 1.2 gigawatt Polish offshore farm in the Baltic.</p>
+
+<figure>
+  <img src="../images/CSP5.jpg" alt="Laura Gușatu, planning researcher" width="1600" height="900">
+  <figcaption>Laura Gușatu, planning researcher</figcaption>
+</figure>
+
+<p>The third is to make trade-offs visible at more than project scale, with mitigation options accounted for. On timing she put engagement anywhere between data collection and project approval, and cited reports finding a low degree of integration of socioeconomic data in marine plans, caused by missing explicit data and by poor understanding of how onshore and offshore processes intertwine. She also named stakeholder fatigue, since constant engagement can lower interest.</p>
+
+<p>Mr O&#x27;Leary recognised the description. Ireland has not yet reached statutory consultation with the general public, but spent the year in intensive engagement with three pillars: the fishing community, the environmental sector, and the offshore and wind industry. An advisory group meets regularly, and a seafood working group, independently chaired but supported by the ministry, has sat for four years to build trust between fishing and offshore wind, which he said remained hard won.</p>
+
+<p>Matías Paredes, speaking from Chile, described a market at an earlier stage, where offshore wind must compete with technologies that are better developed despite good resource along 4,000 kilometres of coast. Chile identified the maritime concessions already granted, removed those areas, and overlapped the remainder with sites of good resource, but the regulation was not built for the task and an environmental baseline is still needed for early projects. “<em>This technology won&#x27;t be available tomorrow,</em>” he said, so trust has to be built today by updating rules.</p>
+
+<figure>
+  <img src="../images/CSP6.jpg" alt="Matías Paredes, Chile" width="1600" height="900">
+  <figcaption>Matías Paredes, Chile</figcaption>
+</figure>
+
+<p>Ms Schoenlau closed by drawing the strands together. Infrastructure needs and shifting demand projections shape long-term planning, and stakeholders have to be brought in early without being asked to give all their time. The discussion between marine spatial planning and long-term energy planning should continue, she concluded, because what each process does changes what the other can deliver.</p>
+</article>
+
+<footer>
+<p><span class="label">Organizer:</span> IRENA and GET.transform</p>
+<p><span class="label">Contact:</span> <a href="mailto:LTES@irena.org">LTES@irena.org</a></p>
+<p><span class="label">For more information:</span> <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, IRENA</a></p>
+
+<h2>Selected images</h2>
+<ul>
+  <li>A view of the room as the session opened</li>
+  <li>Rory O&#x27;Leary, Department of Climate, Energy and the Environment</li>
+  <li>A view of the room during the discussion</li>
+  <li>Rodrigo Barbosa, NSOE</li>
+  <li>Laura Gușatu, planning researcher</li>
+  <li>Matías Paredes, Chile</li>
+</ul>
+</footer>
+</main>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Event", "name": "The sea needs a clearer ask: energy scenarios and marine space in one frame", "startDate": "2026-12-04T08:15:00+01:00", "endDate": "2026-12-04T09:00:00+01:00", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode", "location": {"@type": "Place", "name": "GIZ Campus Forum, Bonn", "address": {"@type": "PostalAddress", "addressLocality": "Bonn", "addressCountry": "DE"}}, "organizer": [{"@type": "Organization", "name": "IRENA"}, {"@type": "Organization", "name": "GET.transform"}]}
+</script>
+</body>
+</html>
