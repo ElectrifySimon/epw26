@@ -1,0 +1,252 @@
+{
+ "impact": [
+  {
+   "slot": "IMP1",
+   "after_para": 0,
+   "shot": "wide",
+   "caption": "A view of the session as it opened"
+  },
+  {
+   "slot": "IMP2",
+   "after_para": 3,
+   "shot": "th",
+   "caption": "Filipe de Pádua, Energy Research Office, Brazil"
+  },
+  {
+   "slot": "IMP3",
+   "after_para": 7,
+   "shot": "wide",
+   "caption": "A view of the session during the walk through the PNE 2055 work areas"
+  },
+  {
+   "slot": "IMP4",
+   "after_para": 10,
+   "shot": "th",
+   "caption": "Lidiane de Almeida Modesto, Energy Research Office, Brazil"
+  },
+  {
+   "slot": "IMP5",
+   "after_para": 18,
+   "shot": "wide",
+   "caption": "A view of the room during the discussion of new electricity loads"
+  },
+  {
+   "slot": "IMP6",
+   "after_para": 22,
+   "shot": "wide",
+   "caption": "A view of the closing segment"
+  }
+ ],
+ "session4": [
+  {
+   "slot": "S4P1",
+   "after_para": 0,
+   "shot": "wide",
+   "caption": "A view of the session as it opened"
+  },
+  {
+   "slot": "S4P2",
+   "after_para": 1,
+   "shot": "th",
+   "caption": "Norela Constantinescu, Deputy Director, IRENA Innovation and Technology Centre"
+  },
+  {
+   "slot": "S4P3",
+   "after_para": 5,
+   "shot": "th",
+   "caption": "Reshma Francy, World Energy Council"
+  },
+  {
+   "slot": "S4P4",
+   "after_para": 12,
+   "shot": "th",
+   "caption": "Mungai Kihara, Energy and Petroleum Regulatory Authority, Kenya"
+  },
+  {
+   "slot": "S4P5",
+   "after_para": 15,
+   "shot": "th",
+   "caption": "Daniel Pérez Nombela, Ministry for Ecological Transition and Demographic Challenge, Spain"
+  },
+  {
+   "slot": "S4P6",
+   "after_para": 17,
+   "shot": "th",
+   "caption": "Juan Lucero, National Energy Secretariat, Panama"
+  },
+  {
+   "slot": "S4P7",
+   "after_para": 19,
+   "shot": "wide",
+   "caption": "A view of the room during questions from the floor"
+  },
+  {
+   "slot": "S4P8",
+   "after_para": 28,
+   "shot": "wide",
+   "caption": "A view of the closing segment"
+  }
+ ],
+ "lunch": [
+  {
+   "slot": "LS1",
+   "after_para": 0,
+   "shot": "wide",
+   "caption": "A view of the session as it opened"
+  },
+  {
+   "slot": "LS2",
+   "after_para": 2,
+   "shot": "th",
+   "caption": "Yunshu Li, International Atomic Energy Agency"
+  },
+  {
+   "slot": "LS3",
+   "after_para": 9,
+   "shot": "th",
+   "caption": "Alessandro Chiodi, E4SMA"
+  },
+  {
+   "slot": "LS4",
+   "after_para": 13,
+   "shot": "th",
+   "caption": "Charlie Heaps, Stockholm Environment Institute"
+  },
+  {
+   "slot": "LS5",
+   "after_para": 16,
+   "shot": "th",
+   "caption": "Mark Howells, Climate Compatible Growth, Imperial College London"
+  },
+  {
+   "slot": "LS6",
+   "after_para": 18,
+   "shot": "th",
+   "caption": "Matt Gray, TransitionZero"
+  },
+  {
+   "slot": "LS7",
+   "after_para": 20,
+   "shot": "th",
+   "caption": "Nabin Raj Gaihre, VIDA"
+  },
+  {
+   "slot": "LS8",
+   "after_para": 22,
+   "shot": "th",
+   "caption": "Dietram Oppelt, Technology Executive Committee, UNFCCC"
+  }
+ ],
+ "session5": [
+  {
+   "slot": "S5P1",
+   "after_para": 0,
+   "shot": "wide",
+   "caption": "A view of the session as it opened"
+  },
+  {
+   "slot": "S5P2",
+   "after_para": 2,
+   "shot": "th",
+   "caption": "Charlie Heaps, Stockholm Environment Institute"
+  },
+  {
+   "slot": "S5P3",
+   "after_para": 4,
+   "shot": "th",
+   "caption": "Seoungho Lee, Korea Energy Economics Institute"
+  },
+  {
+   "slot": "S5P4",
+   "after_para": 6,
+   "shot": "th",
+   "caption": "Maxime Gersch-Souvignet, United Nations University"
+  },
+  {
+   "slot": "S5P5",
+   "after_para": 15,
+   "shot": "th",
+   "caption": "Ines Jacob, IRENA"
+  },
+  {
+   "slot": "S5P6",
+   "after_para": 19,
+   "shot": "th",
+   "caption": "Laura Cristina Marín Ortiz, UPME, Colombia"
+  },
+  {
+   "slot": "S5P7",
+   "after_para": 21,
+   "shot": "th",
+   "caption": "Malaika Charles, Saint Lucia utility"
+  },
+  {
+   "slot": "S5P8",
+   "after_para": 23,
+   "shot": "th",
+   "caption": "Brad Little, Natural Resources Canada"
+  },
+  {
+   "slot": "S5P9",
+   "after_para": 31,
+   "shot": "wide",
+   "caption": "A view of the room during the closing discussion"
+  }
+ ],
+ "session6": [
+  {
+   "slot": "S6P1",
+   "after_para": 0,
+   "shot": "wide",
+   "caption": "A view of the session as it opened"
+  },
+  {
+   "slot": "S6P2",
+   "after_para": 2,
+   "shot": "th",
+   "caption": "Bishal Parajuli, IRENA"
+  },
+  {
+   "slot": "S6P3",
+   "after_para": 5,
+   "shot": "th",
+   "caption": "Mohammad Amin Tahavori, VITO"
+  },
+  {
+   "slot": "S6P4",
+   "after_para": 7,
+   "shot": "th",
+   "caption": "Matías Paredes, Ministry of Energy, Chile"
+  },
+  {
+   "slot": "S6P5",
+   "after_para": 14,
+   "shot": "th",
+   "caption": "Ema Gusheva, Utrecht University"
+  },
+  {
+   "slot": "S6P6",
+   "after_para": 18,
+   "shot": "th",
+   "caption": "Jochen Bard, Fraunhofer CINES"
+  },
+  {
+   "slot": "S6P7",
+   "after_para": 24,
+   "shot": "wide",
+   "caption": "A view of the room during the exchange on locational pricing"
+  },
+  {
+   "slot": "S6P8",
+   "after_para": 30,
+   "shot": "th",
+   "caption": "Simon Benmarraze, IRENA"
+  },
+  {
+   "slot": "S6P9",
+   "after_para": 33,
+   "shot": "wide",
+   "caption": "A view of the closing segment"
+  }
+ ]
+}
