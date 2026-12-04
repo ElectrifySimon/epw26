@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regional plans find the cheapest power, but nobody can compel the wires</title>
+<meta name="description" content="The third deep dive asked how regional planning can align national priorities with interconnection, and where the two pull apart. Thomas Schmitz moderated, and the panel spanned fo">
+<meta property="og:title" content="Regional plans find the cheapest power, but nobody can compel the wires">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://electrifysimon.github.io/epw26/images/D3P1.jpg">
+<meta name="theme-color" content="#0073ab">
+<link rel="canonical" href="./">
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 400 700;
+  font-display: swap; src: url('../fonts/montserrat-latin.woff2') format('woff2'); }
+
+:root {
+  /* identity, from the participant portal and IRENA Brand Guidelines */
+  --forum: #0073ab; --gcep: #00a3ca; --impl: #f1d64b;
+  --ink: #012a3d; --ink-2: #575757;
+  --body: #16323f; --meta: #4a5a66; --small: #55636d;
+  --rule: #d6e0ea; --rule-soft: #e9f0f8;
+  --paper: #eef3f8; --surface: #ffffff;
+  --accent: #0073ab; --accent-deep: #005f8f;
+  --font: 'Montserrat', 'Segoe UI', system-ui, sans-serif;
+  /* spacing: one 8px scale */
+  --s1: 8px; --s2: 12px; --s3: 16px; --s4: 24px; --s5: 40px; --s6: 64px;
+  /* type: five steps */
+  --t-display: clamp(1.75rem, 3.6vw, 2.35rem);
+  --t-lead: 19.5px; --t-body: 18px; --t-small: 14px; --t-label: 11px;
+  --shadow: 0 1px 2px rgb(10 29 40 / .06), 0 6px 14px -8px rgb(10 29 40 / .10),
+            0 28px 60px -26px rgb(10 29 40 / .38);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--body); font-family: var(--font);
+  font-size: var(--t-body); line-height: 1.72; font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(115% 80% at 50% -18%, #fbfdff 0%, rgba(251,253,255,0) 58%),
+    linear-gradient(180deg, var(--paper) 0%, #e8eff7 100%);
+  background-attachment: fixed; }
+::selection { background: #cfe3f2; color: var(--ink); }
+
+.page { max-width: 50rem; margin: var(--s6) auto; background: var(--surface);
+  border: 1px solid var(--rule-soft); border-radius: 12px;
+  box-shadow: var(--shadow), inset 0 1px 0 #fff;
+  padding: var(--s6) var(--s6) var(--s5); position: relative; overflow: hidden; }
+.tricolour { position: absolute; inset: 0 0 auto 0; height: 4px; display: grid;
+  grid-template-columns: 46fr 20fr 20fr; }
+.tricolour span:nth-child(1) { background: var(--forum); }
+.tricolour span:nth-child(2) { background: var(--gcep); }
+.tricolour span:nth-child(3) { background: var(--impl); }
+
+/* ---------- brand header ---------- */
+.brandbar { display: flex; align-items: center; gap: var(--s2);
+  margin: calc(-1 * var(--s6)) calc(-1 * var(--s6)) var(--s5);
+  padding: var(--s3) var(--s6) var(--s3); border-bottom: 1px solid var(--rule-soft);
+  background: linear-gradient(180deg, #fbfdff, #f6fafd);
+  text-decoration: none; }
+.brand__mark { width: 1.45rem; height: 2rem; flex: none; transform: translateY(1px);
+  background:
+    linear-gradient(var(--forum) 0 0) 0 0      / 100% 46% no-repeat,
+    linear-gradient(var(--gcep) 0 0) 0 54%     / 100% 20% no-repeat,
+    linear-gradient(var(--impl) 0 0) 0 100%    / 100% 20% no-repeat; }
+.brand__text { display: flex; flex-direction: column; line-height: 1.06; }
+.brand__name { color: var(--ink); font-weight: 700; font-size: 1.1875rem;
+  letter-spacing: -.014em; }
+.brand__year { color: var(--ink-2); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .01em; }
+.brand__link { position: absolute; top: var(--s4); right: var(--s4); font-size: 11.5px; font-weight: 600; text-decoration: none;
+  letter-spacing: .1em; text-transform: uppercase; color: #3d4b57;
+  padding-bottom: 3px; border-bottom: 1px solid rgba(0,115,171,.25); }
+.brandbar:hover .brand__link { color: var(--accent); border-bottom-color: var(--accent); }
+
+a { color: var(--accent); text-decoration: none;
+  border-bottom: 1px solid rgba(0,115,171,.32); padding-bottom: .5px;
+  transition: border-color .15s ease, color .15s ease, background-color .15s ease; }
+a:hover { color: var(--accent-deep); border-bottom-color: var(--accent-deep);
+  background: rgba(0,115,171,.05); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+h1 { font-size: var(--t-display); line-height: 1.16; font-weight: 600;
+  letter-spacing: -.019em; color: var(--ink); margin: 0 0 var(--s3); text-wrap: balance; }
+.when { margin: 0 0 var(--s1); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .02em; color: var(--meta); }
+.during { margin: 0 0 var(--s5); padding-top: var(--s3); font-size: var(--t-small);
+  line-height: 1.6; color: var(--meta); border-top: 1px solid var(--rule); }
+
+article p { margin: 0 0 var(--s4); }
+article > p:first-of-type { font-size: var(--t-lead); line-height: 1.62; color: #12303d; }
+
+figure { margin: var(--s5) 0 var(--s4); }
+figure img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px;
+  box-shadow: 0 1px 1px rgb(10 29 40 / .05), 0 10px 26px -16px rgb(10 29 40 / .38); }
+figcaption { margin-top: var(--s2); font-size: var(--t-small); line-height: 1.5;
+  color: var(--small); text-align: center; }
+figcaption strong, footer ul strong { font-weight: 600; color: var(--ink); }
+
+footer { margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--rule);
+  font-size: var(--t-small); line-height: 1.75; color: var(--body); }
+footer p { margin: 0 0 var(--s1); }
+footer .label { display: inline-block; min-width: 10.5rem; font-size: var(--t-label);
+  letter-spacing: .1em; text-transform: uppercase; color: var(--meta); font-weight: 500; }
+footer .credit { margin-top: var(--s3); padding-top: var(--s3);
+  border-top: 1px solid var(--rule-soft); color: var(--small); }
+footer h2 { font-size: var(--t-label); font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--meta); margin: var(--s4) 0 var(--s2); }
+footer ul { list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: 1fr 1fr; gap: var(--s1) var(--s4); color: var(--small); }
+
+@media (max-width: 720px) {
+  body { background: var(--surface); }
+  .page { margin: 0; border: 0; border-radius: 0; box-shadow: none; max-width: none;
+    padding: var(--s5) var(--s4) var(--s4); }
+  .brandbar { margin: calc(-1 * var(--s5)) calc(-1 * var(--s4)) var(--s5);
+    padding: var(--s3) var(--s4); border-radius: 0; }
+  .brand__link { font-size: 10px; letter-spacing: .06em; }
+  article > p:first-of-type { font-size: var(--t-body); }
+  figure { margin: var(--s4) 0; }
+  footer .label { display: block; min-width: 0; margin-bottom: 2px; }
+  footer p { margin-bottom: var(--s2); }
+  footer ul { grid-template-columns: 1fr; }
+}
+@media print {
+  body { background: #fff; font-size: 10.5pt; }
+  .page { margin: 0; padding: 0; box-shadow: none; border: 0; border-radius: 0; max-width: none; }
+  .brandbar { margin: 0 0 18pt; padding: 0 0 8pt; background: none; border-radius: 0; }
+  figure img { box-shadow: none; }
+  figure { break-inside: avoid; }
+  a { color: inherit; border: 0; }
+}
+@media (max-width: 460px) {
+  .brand__link { position: static; display: block; text-align: right; margin: 6px 0 0; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header>
+  <a class="brandbar" href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">
+    <span class="brand__mark" aria-hidden="true"></span>
+    <span class="brand__text">
+      <span class="brand__name">Energy Planning Week</span>
+      <span class="brand__year">2026 · Bonn</span>
+    </span>
+    <a class="brand__link" href="../">All sessions</a>
+  </a>
+  <h1>Regional plans find the cheapest power, but nobody can compel the wires</h1>
+  <p class="when">4 December 2026 | Bonn, Germany</p>
+  <p class="during">This event took place during <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026</a></p>
+</header>
+
+<article>
+<p>The third deep dive asked how regional planning can align national priorities with interconnection, and where the two pull apart. Thomas Schmitz moderated, and the panel spanned four regions: Shehu Ibrahim Khaleel of the African Union Commission, Sydney Zimba of the Southern African Power Pool, Yudiandra Yuwono of the ASEAN Centre for Energy, Abdurashid Mirzaev of the Central Asian dispatching centre and Alfonso Blanco of Fundación Ivy, with Sebastian Sterl and Crispen Zana. Every case returned one difficulty: a regional plan carries least-cost logic but no authority of its own.</p>
+
+<figure>
+  <img src="../images/D3P1.jpg" alt="A view of the room as the panel took the stage" width="1600" height="900">
+  <figcaption>A view of the room as the panel took the stage</figcaption>
+</figure>
+
+<p>Mr Schmitz opened by stepping from the continental scale down to the regional one and then to the national scale beneath it, putting his first question to Crispen Zana, former advisor to AUDA-NEPAD. He asked how the Continental Power Systems Master Plan should now advance towards investment rather than towards another round of planning. The recording began as the panel was taking the stage, so the session&#x27;s earlier framing was not captured.</p>
+
+<p>Mr Zana described the master plan as the African Union&#x27;s flagship programme for Agenda 2063, built to bring the continent into a single electricity grid. He dated the modelling work to the years between 2020 and 2023, crediting the European Union, the German government and the modellers who worked alongside IRENA. The plan, he said, had reached its implementation stage, and the work ahead lay in building.</p>
+
+<p>He argued against returning to design work, comparing the continent to a householder who approves drawings and then orders a second set before the first stone is laid. “<em>We don&#x27;t want to be stuck re-planning and re-planning before we start even building,</em>” Mr Zana said. For Africa, he added, the shift would go straight to implementation, because a plan redrawn is a plan unbuilt.</p>
+
+<figure>
+  <img src="../images/D3P2.jpg" alt="Crispen Zana, former advisor to AUDA-NEPAD" width="1600" height="900">
+  <figcaption>Crispen Zana, former advisor to AUDA-NEPAD</figcaption>
+</figure>
+
+<p>Mr Zana then set out the layers he believes the plan still needs. The first is industrialisation, driven by the competition for critical minerals, and he used Botswana&#x27;s copper as an example of a resource long known but neglected while diamonds held attention. The purpose, he said, was productive use of the electricity being planned, so that projects raise the economic standard of the people living near them rather than only the voltage on a line.</p>
+
+<p>He turned next to who pays, and to a source he said had been overlooked. Mr Zana reported that the African Development Bank had identified the diaspora as the largest financier of African development, and said Zimbabwe expected USD 3 billion from its citizens abroad this year. That money, he noted, had never been written into an electrification plan, and planning investment continentally would guide both investors and the partners he invited to join.</p>
+
+<p>Moving to the regional tier, Mr Zimba introduced the Southern African Power Pool as an intergovernmental body representing utilities in 12 countries with a combined population of about 400 million. He put installed capacity at roughly 86 gigawatts against demand of 46, and said a competitive market carried between 15 and 20 percent of trade, with the remainder exchanged under bilateral agreements between utilities.</p>
+
+<p>He explained how the regional plan is assembled. Data is collected from every member utility, planning committees meet to plan for the region rather than the nation, and national master plans serve as a reference where they exist. Validation sends data back and forth, external consultants then model an optimum for the region with support from GIZ, and the pool&#x27;s principal tool carries a subscription its members find expensive.</p>
+
+<figure>
+  <img src="../images/D3P3.jpg" alt="Sydney Zimba, Southern African Power Pool" width="1600" height="900">
+  <figcaption>Sydney Zimba, Southern African Power Pool</figcaption>
+</figure>
+
+<p>The political step follows, and Mr Zimba described it plainly. Ministers check whether their own projects appear in the plan and ask where the data came from when they do not, since inclusion is read as a route to easier financing. He countered that the regional plan optimises towards a least-cost solution, so a country may find importing from a neighbour cheaper than building its own priority project.</p>
+
+<p>On obstacles he put data first. Information is sometimes unavailable and sometimes marked confidential, and he noted that the continental database set up under the master plan, known as Mwanga, still locks regional data from users elsewhere. “<em>Why should some data about the power station be confidential?</em>” he asked, adding that such inputs dilute every modelled result and weaken the case built on it.</p>
+
+<p>He then addressed custody, the constraint he considered structural. The pool holds the plan but cannot make its tasks mandatory, and he offered the central corridor as an example: an extra circuit over roughly 150 kilometres at 330 kilovolts would unlock about 600 megawatts from south to north, yet the line sits inside one country, and the pool has no power to impose it on a member that does not rank it first.</p>
+
+<figure>
+  <img src="../images/D3P4.jpg" alt="A view of the room during the panel discussion" width="1600" height="900">
+  <figcaption>A view of the room during the panel discussion</figcaption>
+</figure>
+
+<p>He closed with packaging and money. A plan that does not reach bankable quality is hard for investors to pick up, and an advisory unit at the pool now works on that gap. Financing remained the largest challenge, and transmission had to be planned alongside generation, since constrained networks were already stranding power while new solar tested the stability of the grid.</p>
+
+<p>Alfonso Blanco, formerly executive director of OLADE, opened the Latin American account by claiming the greenest grid in the world, with 70 percent renewables in the power mix. He traced integration to large binational hydropower, naming Itaipu between Paraguay and Brazil and Salto Grande between Uruguay and Argentina as the origin of the region&#x27;s interconnections and of the bilateral exchanges that followed them.</p>
+
+<p>He described the Central American market as a further achievement, a corridor of countries running a centralised market and central dispatch under the SICA agreement. Guatemala, he said, was trying to leave the arrangement because of internal problems, and the missing link between Panama and South America was under construction through protected jungle, a project long in the pipeline and hard to build.</p>
+
+<p>In South America he identified two sub-regional systems with different logics. The Andean countries seek harmonisation of regulatory frameworks rather than a single market, while the southern cone works through bilateral exchanges, and neither aims at one system operator. Mr Blanco explained the reluctance as sovereignty: countries fear losing control of their own systems and want energy security whatever the geopolitical risk of dependence on a neighbour.</p>
+
+<figure>
+  <img src="../images/D3P5.jpg" alt="Alfonso Blanco, Fundación Ivy" width="1600" height="900">
+  <figcaption>Alfonso Blanco, Fundación Ivy</figcaption>
+</figure>
+
+<p>He then named the barrier to aligning regional targets with national plans. Oil producing countries subsidise electricity and fossil fuels, and incumbent generators exert strong pressure once a regional recommendation reaches national implementation. Without a mandatory decision from a supranational body, he argued, a shared goal such as 70 percent renewables is very difficult to adopt at home, however readily ministers accept it in council.</p>
+
+<p>Yudiandra Yuwono of the ASEAN Centre for Energy described a similar architecture of aspiration. Planning starts from common goals of prosperity, translated into the ASEAN Economic Community Vision to 2050 and then into the bloc&#x27;s plan of action on energy cooperation, with the centre&#x27;s role resting on knowledge of synergies between member states. The plan of action, he conceded, is not legally binding, and “<em>everyone wants to keep their sovereignty in this,</em>” he said, which left the centre offering a vision while respecting each member&#x27;s direction.</p>
+
+<p>Abdurashid Mirzaev described Central Asia as a system that survived partition. The dispatching and coordination centre is an international non-governmental organisation founded by the system operators of Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan, and it kept the interconnected network built in the Soviet period. The gap, he said, is institutional, since no body holds a mandate for regional energy planning and each operator therefore contributes on its own.</p>
+
+<p>Mr Mirzaev listed the joint work that continues without one: a project he called Kaza 1000 linking Tajikistan, Uzbekistan and Pakistan, substations for a power plant, hydropower in Tajikistan and Kyrgyzstan, a green corridor with Azerbaijan, and a World Bank project he called Remit. Operators solving their own problems alone no longer made sense, he said: “<em>I think it&#x27;s time to combine all our efforts.</em>”</p>
+
+<figure>
+  <img src="../images/D3P6.jpg" alt="A view of the room as questions were invited" width="1600" height="900">
+  <figcaption>A view of the room as questions were invited</figcaption>
+</figure>
+
+<p>The floor brought the sharpest challenge. A participant from Bangladesh observed that continents were competing over whose grid was greener and more reliable while Asia had no continental grid at all, only sub-regional arrangements. He listed floods and unseasonal snow across South and Southeast Asia and asked whose responsibility it was, urging IRENA to gather the continent on one platform.</p>
+
+<p>Mr Schmitz closed with a summary of his own notes. Regional energy planning, he said, is not an easy task and requires a willingness to compromise, mutual understanding and openness to cooperation. “<em>Regional integration offers significant benefits to all participating countries,</em>” he concluded, allowing them to achieve together what would be more difficult alone, and he thanked the panel and the room.</p>
+</article>
+
+<footer>
+<p><span class="label">Organizer:</span> IRENA and GET.transform</p>
+<p><span class="label">Contact:</span> <a href="mailto:LTES@irena.org">LTES@irena.org</a></p>
+<p><span class="label">For more information:</span> <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, IRENA</a></p>
+
+<h2>Selected images</h2>
+<ul>
+  <li>A view of the room as the panel took the stage</li>
+  <li>Crispen Zana, former advisor to AUDA-NEPAD</li>
+  <li>Sydney Zimba, Southern African Power Pool</li>
+  <li>A view of the room during the panel discussion</li>
+  <li>Alfonso Blanco, Fundación Ivy</li>
+  <li>A view of the room as questions were invited</li>
+</ul>
+</footer>
+</main>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Event", "name": "Regional plans find the cheapest power, but nobody can compel the wires", "startDate": "2026-12-04T11:30:00+01:00", "endDate": "2026-12-04T13:00:00+01:00", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode", "location": {"@type": "Place", "name": "GIZ Campus Forum, Bonn", "address": {"@type": "PostalAddress", "addressLocality": "Bonn", "addressCountry": "DE"}}, "organizer": [{"@type": "Organization", "name": "IRENA"}, {"@type": "Organization", "name": "GET.transform"}]}
+</script>
+</body>
+</html>

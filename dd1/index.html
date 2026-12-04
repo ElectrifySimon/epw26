@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data centres outrun the planning that must serve them</title>
+<meta name="description" content="Deep Dive 1, on greening data centres, examined the fastest-growing load on power systems and what it does to planning under uncertainty. James Walker of the International Renewabl">
+<meta property="og:title" content="Data centres outrun the planning that must serve them">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://electrifysimon.github.io/epw26/images/D1P1.jpg">
+<meta name="theme-color" content="#0073ab">
+<link rel="canonical" href="./">
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 400 700;
+  font-display: swap; src: url('../fonts/montserrat-latin.woff2') format('woff2'); }
+
+:root {
+  /* identity, from the participant portal and IRENA Brand Guidelines */
+  --forum: #0073ab; --gcep: #00a3ca; --impl: #f1d64b;
+  --ink: #012a3d; --ink-2: #575757;
+  --body: #16323f; --meta: #4a5a66; --small: #55636d;
+  --rule: #d6e0ea; --rule-soft: #e9f0f8;
+  --paper: #eef3f8; --surface: #ffffff;
+  --accent: #0073ab; --accent-deep: #005f8f;
+  --font: 'Montserrat', 'Segoe UI', system-ui, sans-serif;
+  /* spacing: one 8px scale */
+  --s1: 8px; --s2: 12px; --s3: 16px; --s4: 24px; --s5: 40px; --s6: 64px;
+  /* type: five steps */
+  --t-display: clamp(1.75rem, 3.6vw, 2.35rem);
+  --t-lead: 19.5px; --t-body: 18px; --t-small: 14px; --t-label: 11px;
+  --shadow: 0 1px 2px rgb(10 29 40 / .06), 0 6px 14px -8px rgb(10 29 40 / .10),
+            0 28px 60px -26px rgb(10 29 40 / .38);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--body); font-family: var(--font);
+  font-size: var(--t-body); line-height: 1.72; font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(115% 80% at 50% -18%, #fbfdff 0%, rgba(251,253,255,0) 58%),
+    linear-gradient(180deg, var(--paper) 0%, #e8eff7 100%);
+  background-attachment: fixed; }
+::selection { background: #cfe3f2; color: var(--ink); }
+
+.page { max-width: 50rem; margin: var(--s6) auto; background: var(--surface);
+  border: 1px solid var(--rule-soft); border-radius: 12px;
+  box-shadow: var(--shadow), inset 0 1px 0 #fff;
+  padding: var(--s6) var(--s6) var(--s5); position: relative; overflow: hidden; }
+.tricolour { position: absolute; inset: 0 0 auto 0; height: 4px; display: grid;
+  grid-template-columns: 46fr 20fr 20fr; }
+.tricolour span:nth-child(1) { background: var(--forum); }
+.tricolour span:nth-child(2) { background: var(--gcep); }
+.tricolour span:nth-child(3) { background: var(--impl); }
+
+/* ---------- brand header ---------- */
+.brandbar { display: flex; align-items: center; gap: var(--s2);
+  margin: calc(-1 * var(--s6)) calc(-1 * var(--s6)) var(--s5);
+  padding: var(--s3) var(--s6) var(--s3); border-bottom: 1px solid var(--rule-soft);
+  background: linear-gradient(180deg, #fbfdff, #f6fafd);
+  text-decoration: none; }
+.brand__mark { width: 1.45rem; height: 2rem; flex: none; transform: translateY(1px);
+  background:
+    linear-gradient(var(--forum) 0 0) 0 0      / 100% 46% no-repeat,
+    linear-gradient(var(--gcep) 0 0) 0 54%     / 100% 20% no-repeat,
+    linear-gradient(var(--impl) 0 0) 0 100%    / 100% 20% no-repeat; }
+.brand__text { display: flex; flex-direction: column; line-height: 1.06; }
+.brand__name { color: var(--ink); font-weight: 700; font-size: 1.1875rem;
+  letter-spacing: -.014em; }
+.brand__year { color: var(--ink-2); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .01em; }
+.brand__link { position: absolute; top: var(--s4); right: var(--s4); font-size: 11.5px; font-weight: 600; text-decoration: none;
+  letter-spacing: .1em; text-transform: uppercase; color: #3d4b57;
+  padding-bottom: 3px; border-bottom: 1px solid rgba(0,115,171,.25); }
+.brandbar:hover .brand__link { color: var(--accent); border-bottom-color: var(--accent); }
+
+a { color: var(--accent); text-decoration: none;
+  border-bottom: 1px solid rgba(0,115,171,.32); padding-bottom: .5px;
+  transition: border-color .15s ease, color .15s ease, background-color .15s ease; }
+a:hover { color: var(--accent-deep); border-bottom-color: var(--accent-deep);
+  background: rgba(0,115,171,.05); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+h1 { font-size: var(--t-display); line-height: 1.16; font-weight: 600;
+  letter-spacing: -.019em; color: var(--ink); margin: 0 0 var(--s3); text-wrap: balance; }
+.when { margin: 0 0 var(--s1); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .02em; color: var(--meta); }
+.during { margin: 0 0 var(--s5); padding-top: var(--s3); font-size: var(--t-small);
+  line-height: 1.6; color: var(--meta); border-top: 1px solid var(--rule); }
+
+article p { margin: 0 0 var(--s4); }
+article > p:first-of-type { font-size: var(--t-lead); line-height: 1.62; color: #12303d; }
+
+figure { margin: var(--s5) 0 var(--s4); }
+figure img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px;
+  box-shadow: 0 1px 1px rgb(10 29 40 / .05), 0 10px 26px -16px rgb(10 29 40 / .38); }
+figcaption { margin-top: var(--s2); font-size: var(--t-small); line-height: 1.5;
+  color: var(--small); text-align: center; }
+figcaption strong, footer ul strong { font-weight: 600; color: var(--ink); }
+
+footer { margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--rule);
+  font-size: var(--t-small); line-height: 1.75; color: var(--body); }
+footer p { margin: 0 0 var(--s1); }
+footer .label { display: inline-block; min-width: 10.5rem; font-size: var(--t-label);
+  letter-spacing: .1em; text-transform: uppercase; color: var(--meta); font-weight: 500; }
+footer .credit { margin-top: var(--s3); padding-top: var(--s3);
+  border-top: 1px solid var(--rule-soft); color: var(--small); }
+footer h2 { font-size: var(--t-label); font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--meta); margin: var(--s4) 0 var(--s2); }
+footer ul { list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: 1fr 1fr; gap: var(--s1) var(--s4); color: var(--small); }
+
+@media (max-width: 720px) {
+  body { background: var(--surface); }
+  .page { margin: 0; border: 0; border-radius: 0; box-shadow: none; max-width: none;
+    padding: var(--s5) var(--s4) var(--s4); }
+  .brandbar { margin: calc(-1 * var(--s5)) calc(-1 * var(--s4)) var(--s5);
+    padding: var(--s3) var(--s4); border-radius: 0; }
+  .brand__link { font-size: 10px; letter-spacing: .06em; }
+  article > p:first-of-type { font-size: var(--t-body); }
+  figure { margin: var(--s4) 0; }
+  footer .label { display: block; min-width: 0; margin-bottom: 2px; }
+  footer p { margin-bottom: var(--s2); }
+  footer ul { grid-template-columns: 1fr; }
+}
+@media print {
+  body { background: #fff; font-size: 10.5pt; }
+  .page { margin: 0; padding: 0; box-shadow: none; border: 0; border-radius: 0; max-width: none; }
+  .brandbar { margin: 0 0 18pt; padding: 0 0 8pt; background: none; border-radius: 0; }
+  figure img { box-shadow: none; }
+  figure { break-inside: avoid; }
+  a { color: inherit; border: 0; }
+}
+@media (max-width: 460px) {
+  .brand__link { position: static; display: block; text-align: right; margin: 6px 0 0; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header>
+  <a class="brandbar" href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">
+    <span class="brand__mark" aria-hidden="true"></span>
+    <span class="brand__text">
+      <span class="brand__name">Energy Planning Week</span>
+      <span class="brand__year">2026 · Bonn</span>
+    </span>
+    <a class="brand__link" href="../">All sessions</a>
+  </a>
+  <h1>Data centres outrun the planning that must serve them</h1>
+  <p class="when">4 December 2026 | Bonn, Germany</p>
+  <p class="during">This event took place during <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026</a></p>
+</header>
+
+<article>
+<p>Deep Dive 1, on greening data centres, examined the fastest-growing load on power systems and what it does to planning under uncertainty. James Walker of the International Renewable Energy Agency (IRENA) moderated, with scene-setting from Adrian Gonzalez and a panel from regional to local scale: Mohammad Rizki Kresnawan of the ASEAN Centre for Energy, Mohd Najib Mohd Shah of the Energy Commission of Malaysia, Atsede Gualu Endegnanew of the Eastern Africa Power Pool, Rohit Sen of the ICLEI World Secretariat and Nicola Magnani of the European Commission Joint Research Centre.</p>
+
+<figure>
+  <img src="../images/D1P1.jpg" alt="A view of the room as the session opened" width="1600" height="900">
+  <figcaption>A view of the room as the session opened</figcaption>
+</figure>
+
+<p>Mr Walker opened by describing IRENA&#x27;s innovation work as a search for novel solutions across the whole energy system, covering policy, regulation, business models and system operation rather than technology alone. Listening remotely during the week, he said he had heard two themes: the tools that artificial intelligence offers planners, and the uncertainty those same technologies create. The session, he said, would try to draw a relationship between them.</p>
+
+<p>Adrian Gonzalez began the scene-setting with the size of the load. The sector consumed around 550 terawatt hours globally, and Bloomberg New Energy Finance expects it to reach 7 per cent of global electricity demand by 2035, despite doubts about connecting new load to congested grids. He said IRENA was &quot;not that much into the race&quot; of forecasting and would concentrate on sourcing, which the agency treats as the core of the sector&#x27;s sustainability.</p>
+
+<p>He argued that the source, not the server, decides the footprint. The losses of a thermal cycle and the cooling water of a coal, gas or nuclear station belong to the data centre&#x27;s account too, so a building can look efficient while the chain that feeds it does not. Renewables avoid emissions and cut water consumption along that chain, which made sourcing the decisive question rather than the efficiency of the servers.</p>
+
+<p>He reported that solar had dominated the corporate power purchase agreements signed for data centres, making the sector the largest offtaker of renewable agreements in recent years, though the volume had fallen this year. Orders for gas turbines were full into the following year in the United States and elsewhere, he added, which left solar, and in some cases onshore wind, as the fastest way to power new load.</p>
+
+<figure>
+  <img src="../images/D1P2.jpg" alt="Adrian Gonzalez, IRENA" width="1600" height="900">
+  <figcaption>Adrian Gonzalez, IRENA</figcaption>
+</figure>
+
+<p>He warned that clean energy carries no fixed meaning in the sector, since the term can cover nuclear or even gas in a coal-heavy system. He also noted that solar output does not match a data centre&#x27;s profile, which led IRENA to three principles for a green data centre: additionality, so that the renewable supply is new to the system; temporal correlation, matched hour by hour through storage or a diversified portfolio; and geographic correlation, so that generation and consumption sit in the same power system.</p>
+
+<p>He acknowledged that the principles come at a cost, then argued that the cost is falling. An IRENA report on round-the-clock renewables published this year found that the premium for high temporal correlation is no longer large, as battery and renewable costs dropped. A Bloomberg break-even analysis, he said, showed that in Germany renewables with storage could serve around 80 per cent of the year&#x27;s hours at the price of gas, and in Saudi Arabia around 60 per cent.</p>
+
+<p>He identified two uncertainties that make planning difficult. The first is speculation: in Poland, projects queuing for grid connection fell from between 150 and 200 gigawatts to about 10 gigawatts after a regulatory update last summer, an order of magnitude in a few months. The second is moratoria, which he said were spreading across the United States and had been announced in Amsterdam, Singapore and the state of New York. Ordered deployment, he argued, would reduce both.</p>
+
+<p>Mohammad Rizki Kresnawan, a senior energy modeller at the ASEAN Centre for Energy, joined online and apologised for not travelling to Bonn. In the centre&#x27;s latest outlook, he said, data centres accounted for more than 20 per cent of electricity demand, and their growth to 2030 would equal about one fifth of additional demand under its coordinated transition scenario. &quot;Uncertainty is substantial in this&quot;, he said.</p>
+
+<figure>
+  <img src="../images/D1P3.jpg" alt="Mohammad Rizki Kresnawan, ASEAN Centre for Energy" width="1600" height="900">
+  <figcaption>Mohammad Rizki Kresnawan, ASEAN Centre for Energy</figcaption>
+</figure>
+
+<p>Across six ASEAN countries, he reported, data centre consumption could rise from around 20 terawatt hours to 113 terawatt hours by 2030, with wide uncertainty to 2035 once committed plans are exhausted. Indonesia and Malaysia would account for almost 80 per cent of demand in 2035. He attributed the load to three levers: hardware power density, the penetration and utilisation of artificial intelligence, and power usage effectiveness, none of which tracks population or output.</p>
+
+<p>Growth of that kind, he said, would need 53.5 to 82 gigawatts of additional generation by 2035 across the six countries, a major investment decision for member states. The timing does not fit. A data centre takes two to five years to build, while generation and grid infrastructure take five to eight, and he saw temporal flexibility, more battery storage and regional interconnection as the response, so that the burden of a new load is shared.</p>
+
+<p>Mohd Najib Mohd Shah, of the Energy Commission of Malaysia, described integrated system planning that covers supply, demand forecasting and network connection. Data centres take about 7 per cent of Malaysian demand today, and the commission projects about 31 per cent by 2035. He called the trajectory a steep challenge for a system that must keep operating securely while the largest single block of new demand arrives.</p>
+
+<figure>
+  <img src="../images/D1P4.jpg" alt="Mohd Najib Mohd Shah, Energy Commission of Malaysia" width="1600" height="900">
+  <figcaption>Mohd Najib Mohd Shah, Energy Commission of Malaysia</figcaption>
+</figure>
+
+<p>He explained that Malaysia runs a single buyer model, in which one entity plans and forecasts while the utility plans infrastructure and seeks capital approval from the commission. The uncertainty is therefore narrow but sharp: how many megawatts will materialise, and when. &quot;We need to filter all the phantom demand&quot;, he said, describing meetings with developers one by one to establish who stands behind each request and whether they are credible.</p>
+
+<p>On who pays, he said the commission was applying the principle of cost causation. Under a causer pays approach, whoever imposes a cost on the grid is allocated that cost through the tariff, so that very large connections do not fall on other consumers. Further measures would follow, he added, to ensure that data centre investment is shared fairly and does not displace the country&#x27;s wider development.</p>
+
+<p>Ms Endegnanew introduced the Eastern Africa Power Pool as a regional intergovernmental organisation with 16 member utilities, and said few of its countries have rules for data centres. Ethiopia leads because the Grand Ethiopian Renaissance Dam left surplus energy of more than 5 gigawatts, tariffs were low and the climate is cool. The first centres arrived in 2023, and in the last fiscal year they took 30 per cent of total demand, supplied by hydro.</p>
+
+<figure>
+  <img src="../images/D1P5.jpg" alt="Atsede Gualu Endegnanew, Eastern Africa Power Pool" width="1600" height="900">
+  <figcaption>Atsede Gualu Endegnanew, Eastern Africa Power Pool</figcaption>
+</figure>
+
+<p>That success brought strain. Data centres now account for around 20 per cent of peak demand, and the utility has moved to time-of-use tariffs, though the price remains between 3 and 6 cents a kilowatt hour, far below the region. The government has frozen new permits because demand outran what the system could support. A dry year linked to El Nino added a further problem, and she said the utility plans to cut the energy supplied to data centres substantially.</p>
+
+<p>She argued that such loads need a firm entry point in the plan. Industrial demand can be assumed to ramp up after commissioning, but these customers reached 10 terawatt hours within two years in Ethiopia. Ms Endegnanew put it plainly: &quot;they can go online very quickly&quot;. Her test is the investment licence, which shows that a developer has made a financial commitment and secured the demand that justifies it.</p>
+
+<p>Rohit Sen, head of sustainable energy at the ICLEI World Secretariat, which represents more than 2,500 cities and regional governments, reframed the question as a local one. A data centre may be a matter of national interest, but Mr Sen described it as one substation, one water source, one piece of land the city could have used, and &quot;that one community next to it&quot;, which feels the shortage and the higher bills.</p>
+
+<figure>
+  <img src="../images/D1P6.jpg" alt="Rohit Sen, ICLEI World Secretariat" width="1600" height="900">
+  <figcaption>Rohit Sen, ICLEI World Secretariat</figcaption>
+</figure>
+
+<p>He argued for integrating the load across sectors rather than treating it as an energy question alone. Data centres should appear in local planning as a separate entity, not hidden inside a commercial category, alongside water, land use and heat. He sketched configurations that could serve a site and its neighbours: on-site renewables, a power purchase agreement with an independent producer, a nearby wastewater treatment plant, or methane recovery to generate power when solar is unavailable.</p>
+
+<p>Mr Sen observed that objections are rarely to data centres as such. Communities ask for &quot;better planning so we are not impacted in a bad way&quot;, he said. Local government should therefore sit at the table as a first layer of scrutiny rather than downstream of a national decision, and non-disclosure agreements that hide energy and water figures undermine trust. He offered five tests: plan, place, pair, protect and publish.</p>
+
+<p>Nicola Magnani, a team leader at the European Commission&#x27;s Joint Research Centre, brought a materials perspective. His team&#x27;s core work covers materials for wind, solar and batteries, and has extended to energy-intensive industry, mobility and the digital transition, including data centres. He noted that the Commission had published a revision of the Energy Security Directive that week, naming information and communication technologies and critical raw materials for national risk assessment, without imposing mandatory measures.</p>
+
+<figure>
+  <img src="../images/D1P7.jpg" alt="Nicola Magnani, European Commission Joint Research Centre" width="1600" height="900">
+  <figcaption>Nicola Magnani, European Commission Joint Research Centre</figcaption>
+</figure>
+
+<p>His central point was about scenarios. A 2023 estimate assumed that server and storage deployment would roughly double between 2020 and 2030, and the latest IEA report suggests that has already happened. Neodymium demand was put at up to 2 per cent of global supply by 2030, against at least 17 per cent for wind alone, with defence, industry and mobility competing for it. &quot;The key word here is planning&quot;, Mr Magnani said, since renewable plants can be built faster than the components they need, shifting the bottleneck to materials.</p>
+
+<p>Mr Walker closed without a synthesis, saying the discussion had opened a box: the uncertainty and the potential impacts of data centre development cross so many thresholds and touch so many stakeholders that &quot;I don&#x27;t think we&#x27;ve solved anything with this discussion&quot;. What the session offered instead was a set of perspectives and principles, and perhaps some better questions. He thanked the panellists and the colleagues from IRENA&#x27;s long-term energy scenario team, GIZ and GET.transform.</p>
+</article>
+
+<footer>
+<p><span class="label">Organizer:</span> IRENA and GET.transform</p>
+<p><span class="label">Contact:</span> <a href="mailto:LTES@irena.org">LTES@irena.org</a></p>
+<p><span class="label">For more information:</span> <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, IRENA</a></p>
+
+<h2>Selected images</h2>
+<ul>
+  <li>A view of the room as the session opened</li>
+  <li>Adrian Gonzalez, IRENA</li>
+  <li>Mohammad Rizki Kresnawan, ASEAN Centre for Energy</li>
+  <li>Mohd Najib Mohd Shah, Energy Commission of Malaysia</li>
+  <li>Atsede Gualu Endegnanew, Eastern Africa Power Pool</li>
+  <li>Rohit Sen, ICLEI World Secretariat</li>
+  <li>Nicola Magnani, European Commission Joint Research Centre</li>
+</ul>
+</footer>
+</main>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Event", "name": "Data centres outrun the planning that must serve them", "startDate": "2026-12-04T09:00:00+01:00", "endDate": "2026-12-04T10:00:00+01:00", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode", "location": {"@type": "Place", "name": "GIZ Campus Forum, Bonn", "address": {"@type": "PostalAddress", "addressLocality": "Bonn", "addressCountry": "DE"}}, "organizer": [{"@type": "Organization", "name": "IRENA"}, {"@type": "Organization", "name": "GET.transform"}]}
+</script>
+</body>
+</html>
