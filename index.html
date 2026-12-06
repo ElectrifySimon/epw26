@@ -112,7 +112,12 @@ footer p { margin: 0 0 4px; }
 footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
   letter-spacing: .1em; text-transform: uppercase; color: var(--meta); font-weight: 500; }
 
-@media (max-width: 1120px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 1120px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .subnav { flex-wrap: wrap; }
+  .pills { flex-wrap: wrap; overflow: visible; }
+  .jump { margin-left: 0; width: 100%; }
+}
 @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
 @media (max-width: 720px) {
   body { background: var(--surface); }
@@ -125,6 +130,9 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
   .pills::-webkit-scrollbar { display: none; }
   .jump { margin-left: 0; width: 100%; }
   .jump label { flex: none; }
+  .pill { padding: 7px 11px; font-size: 10.5px; letter-spacing: .06em; }
+  .pill__date { display: none; }
+  .subnav { gap: 6px; }
   .jump select { flex: 1; max-width: none; }
   footer .label { display: block; min-width: 0; margin-bottom: 2px; }
 }
@@ -142,10 +150,10 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
 </header>
 
 <nav class="subnav" aria-label="Jump to a day or session">
-  <span class="pills"><a class="pill" href="#day-1">Day 1 · Tue 1 Dec</a>
-  <a class="pill" href="#day-2">Day 2 · Wed 2 Dec</a>
-  <a class="pill" href="#day-3">Day 3 · Thu 3 Dec</a>
-  <a class="pill" href="#day-4">Day 4 · Fri 4 Dec</a></span>
+  <span class="pills"><a class="pill" href="#day-1"><span class="pill__day">Day 1</span><span class="pill__date"> · Tue 1 Dec</span></a>
+  <a class="pill" href="#day-2"><span class="pill__day">Day 2</span><span class="pill__date"> · Wed 2 Dec</span></a>
+  <a class="pill" href="#day-3"><span class="pill__day">Day 3</span><span class="pill__date"> · Thu 3 Dec</span></a>
+  <a class="pill" href="#day-4"><span class="pill__day">Day 4</span><span class="pill__date"> · Fri 4 Dec</span></a></span>
   <span class="jump"><label for="sessionjump">Jump to session</label>
   <select id="sessionjump">
     <option value="">Choose a session</option>
