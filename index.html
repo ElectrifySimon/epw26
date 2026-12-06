@@ -75,7 +75,7 @@ h1 { font-size: clamp(1.9rem, 3.4vw, 2.4rem); line-height: 1.14; font-weight: 60
 .pill[aria-current="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
 .jump { margin-left: auto; display: flex; align-items: center; gap: 10px; white-space: nowrap;
   font-size: 10.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--meta); }
-.jump select { appearance: none; -webkit-appearance: none; font-family: inherit; font-size: 13px;
+.jump select { min-height: 34px; appearance: none; -webkit-appearance: none; font-family: inherit; font-size: 13px;
   font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--ink);
   background: #fff url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230073ab' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 10px center;
   border: 1px solid var(--rule); border-radius: 8px; padding: 7px 30px 7px 11px; max-width: 17rem; cursor: pointer; }
@@ -123,7 +123,8 @@ h1 { font-size: clamp(1.9rem, 3.4vw, 2.4rem); line-height: 1.14; font-weight: 60
 .closing h2 { margin: 0 0 8px; font-size: 1.2rem; color: var(--ink); font-weight: 600; letter-spacing: -.01em; }
 .closing p { margin: 0 0 12px; font-size: 15px; color: var(--small); max-width: 70ch; }
 @media (max-width: 1120px) {
-  .pill { padding: 6px 9px; font-size: 10px; letter-spacing: .04em; }
+  .dayhead, .card { scroll-margin-top: 110px; }
+  .pill { padding: 7px 10px; font-size: 10px; letter-spacing: .04em; }
   .pills { gap: 5px; }
   .pill__date, .pill__extra { display: none; }
 }
@@ -131,7 +132,8 @@ h1 { font-size: clamp(1.9rem, 3.4vw, 2.4rem); line-height: 1.14; font-weight: 60
   .pill { padding: 5px 7px; font-size: 9.5px; letter-spacing: .02em; }
   .pills { gap: 4px; }
 }
-@media (max-width: 720px) { .closing { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 720px) { .dayhead, .card { scroll-margin-top: 104px; }
+  .closing { grid-template-columns: minmax(0, 1fr); }
   .closing__art { width: 148px; } }
 
 footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--rule);
