@@ -51,6 +51,9 @@ Mr Gafaro drew a conclusion from the two cases: stability, which had sat in the 
 
 Bolivia intended to add solar and wind equivalent to 58 to 60 per cent of its demand within five to six years, he said, and its own analysis showed what that would do in an isolated system. Disconnection of a transmission line would cut short-circuit power, voltage oscillations would be severe, inertia would fall sharply and the controls of the new plants would interact badly.
 
+[FIGURE: D2P6.jpg | Jimmy Cesar Gonzales Arispe, National Dispatch Center, Bolivia]
+
+
 The master plan therefore proposed remedies still under study. A minimum of synchronous generation, drawn from hydro and thermal plants, would be kept running; synchronous condensers were expected within the next year to raise short-circuit power; and battery storage was being examined for frequency regulation and inertia, with Chile's experience cited as a reference. Asked how technical findings reached policy, he described a modest channel: the dispatch centre took part in planning and supplied results that informed the ministry's decisions.
 
 [FIGURE: D2P7.jpg | A view of the panel during the closing discussion]
