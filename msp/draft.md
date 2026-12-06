@@ -47,7 +47,6 @@ Laura Gușatu, a post-doctoral researcher in a planning department, began from w
 
 She offered three categories of good practice. The first embeds several perspectives in long-term plans and makes the impacts of energy visible: the Dutch North Sea Agreement brought government and sea users together and produced a transition fund for fisheries, alongside discussion of how space is shared among users. The second is transparent platforms, such as the Greater North Sea Basin Initiative, and project-level consultation, as at a 1.2 gigawatt Polish offshore farm in the Baltic.
 
-[FIGURE: CSP5.jpg | Laura Gușatu, planning researcher]
 
 The third is to make trade-offs visible at more than project scale, with mitigation options accounted for. On timing she put engagement anywhere between data collection and project approval, and cited reports finding a low degree of integration of socioeconomic data in marine plans, caused by missing explicit data and by poor understanding of how onshore and offshore processes intertwine. She also named stakeholder fatigue, since constant engagement can lower interest.
 
