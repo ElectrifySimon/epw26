@@ -134,6 +134,20 @@ footer ul { list-style: none; margin: 0; padding: 0; display: grid;
 @media (max-width: 460px) {
   .brand__link { position: static; display: block; text-align: right; margin: 6px 0 0; }
 }
+
+.pager{width:100%;border-top:1px solid rgba(0,0,0,.12);margin-top:3.5rem;background:rgba(0,0,0,.02)}
+.pager__inner{max-width:1100px;margin:0 auto;padding:1.6rem 1.25rem;display:grid;grid-template-columns:1fr auto 1fr;gap:1.25rem;align-items:center}
+.pager a{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:inherit;padding:.9rem 1rem;border:1px solid rgba(0,0,0,.12);background:#fff;min-height:56px}
+.pager a:hover{border-color:rgba(0,0,0,.35)}
+.pager a:focus-visible{outline:3px solid #0b6b3a;outline-offset:2px}
+.pager a svg{flex:0 0 auto;opacity:.65}
+.pager__next{grid-column:3;justify-content:flex-end;text-align:right}
+.pager__dir{display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+.pager__title{display:block;font-size:.95rem;line-height:1.3}
+.pager__all{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:inherit;opacity:.7;white-space:nowrap}
+.pager__all:hover{opacity:1}
+@media(max-width:640px){.pager__inner{grid-template-columns:1fr;gap:.6rem}.pager__next{grid-column:1;justify-content:flex-start;text-align:left}.pager__next svg{order:2}.pager__all{order:3;padding:.4rem 0}}
+
 </style>
 </head>
 <body>
@@ -248,6 +262,7 @@ footer ul { list-style: none; margin: 0; padding: 0; display: grid;
 </figure>
 </article>
 
+<nav class="pager" aria-label="Session navigation"><div class="pager__inner"><a class="pager__prev" href="../wlunch/" rel="prev"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="pager__dir">Previous</span><span class="pager__title">Working lunch session: Planning for universal access - turning national targets into a bankable last mile</span></span></a><a class="pager__all" href="../">All sessions</a><a class="pager__next" href="../session10/" rel="next"><span><span class="pager__dir">Next</span><span class="pager__title">Country cases - when planning meets the market</span></span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></nav>
 <footer><p><span class="label">Organizer:</span> GET.transform, with IRENA</p>
 <p><span class="label">For more information:</span> <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, IRENA</a></p>
 </footer>
