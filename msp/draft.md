@@ -36,7 +36,6 @@ The ten-year network development plan is the central product, and two of its par
 
 Offshore differs from onshore in what has to be planned, not only in how much. A connection can serve a single plant and a single country, or it can carry an interconnector function between countries, or it can be hybrid, and the choice changes the cost and the corridor. Distance between nodes, and between a node and its landing point, feeds directly into that cost, which is where marine spatial plans become useful.
 
-[FIGURE: CSP4.jpg | Rodrigo Barbosa, NSOE]
 
 Member states supply a single number, sometimes split by sea basin, rather than a set of planned wind farms. Transmission operators must break it into plausible points at sea, working with the marine plan and the relevant ministry. Granularity has a cost: “the more you break it down, the better in terms of granularity”, he said, though the model grows more complex, and two large nodes would make the exercise useless. Full precision was never the aim, only corridors that make sense and can be revised.
 

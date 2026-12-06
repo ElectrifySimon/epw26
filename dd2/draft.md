@@ -46,7 +46,6 @@ Those requirements then had to enter the optimisation models, where they were hi
 
 He returned to adaptability when asked how Chile had deployed storage so quickly. Its plans could be updated every year, he said, which made planning continuous as technologies developed. A previous long-term exercise had identified the need for storage and the system operator had reached the same conclusion, producing a shared view that arbitrage and ancillary services had become viable. A capacity payment, giving a four-hour battery 98 per cent of its capacity, then made investment less dependent on price spreads that storage itself narrows.
 
-[FIGURE: D2P6.jpg | Jimmy Cesar Gonzales Arispe, National Dispatch Center, Bolivia]
 
 Mr Gafaro drew a conclusion from the two cases: stability, which had sat in the corner of his opening slide, had ended up shaping the planning discussion, which he took as a sign that the system could not be treated in isolation. He then turned to Bolivia. Mr Gonzales Arispe, of its National Dispatch Center, set out the scale: 3.5 gigawatts of capacity against 1.8 gigawatts of demand, no interconnection to any neighbour, about 70 per cent gas-fired thermal, 20 per cent hydro, and the rest biomass, solar and wind.
 
