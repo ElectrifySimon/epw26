@@ -33,9 +33,9 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .page { max-width: 76rem; margin: 56px auto; background: var(--surface);
   border: 1px solid var(--rule-soft); border-radius: 12px;
   box-shadow: var(--shadow), inset 0 1px 0 #fff;
-  padding: 56px 56px 40px; position: relative; overflow: hidden; }
+  padding: 56px 56px 40px; position: relative; overflow: visible; }
 .tricolour { position: absolute; inset: 0 0 auto 0; height: 4px; display: grid;
-  grid-template-columns: 46fr 20fr 20fr; }
+  grid-template-columns: 46fr 20fr 20fr; border-radius: 12px 12px 0 0; overflow: hidden; }
 .tricolour span:nth-child(1) { background: var(--forum); }
 .tricolour span:nth-child(2) { background: var(--gcep); }
 .tricolour span:nth-child(3) { background: var(--impl); }
@@ -58,13 +58,31 @@ h1 { font-size: clamp(1.9rem, 3.4vw, 2.4rem); line-height: 1.14; font-weight: 60
 .when { margin: 0 0 4px; font-size: 14px; font-weight: 500; letter-spacing: .02em; color: var(--meta); }
 .intro { margin: 18px 0 4px; font-size: 18.5px; line-height: 1.6; color: #12303d; max-width: 62ch; }
 
-.dayhead { margin: 34px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--rule);
+.subnav { position: sticky; top: 0; z-index: 30; display: flex; flex-wrap: wrap;
+  align-items: center; gap: 8px; margin: 0 -56px 8px; padding: 12px 56px;
+  background: rgba(255,255,255,.94); backdrop-filter: saturate(1.2) blur(8px);
+  border-bottom: 1px solid var(--rule-soft); }
+.pills { display: flex; gap: 8px; }
+.pill { display: inline-block; flex: none; padding: 9px 15px; border: 1px solid var(--rule);
+  border-radius: 999px; background: #fff; color: var(--meta); font-size: 11.5px;
+  font-weight: 600; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap;
+  transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
+.pill:hover { border-color: var(--accent); color: var(--accent-deep); }
+.pill[aria-current="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.jump { margin-left: auto; display: flex; align-items: center; gap: 10px;
+  font-size: 10.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--meta); }
+.jump select { appearance: none; -webkit-appearance: none; font-family: inherit; font-size: 13px;
+  font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--ink);
+  background: #fff url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230073ab' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 10px center;
+  border: 1px solid var(--rule); border-radius: 8px; padding: 7px 30px 7px 11px; max-width: 22rem; cursor: pointer; }
+.jump select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.dayhead { scroll-margin-top: 84px; margin: 34px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--rule);
   font-size: 11.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
   color: var(--accent-deep); }
 
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 24px; }
 
-.card { display: flex; flex-direction: column; border: 1px solid var(--rule-soft);
+.card { scroll-margin-top: 84px; display: flex; flex-direction: column; border: 1px solid var(--rule-soft);
   border-radius: 10px; overflow: hidden; background: var(--surface);
   transition: box-shadow .18s ease, transform .18s ease; }
 .card:hover { box-shadow: 0 10px 30px -18px rgb(10 29 40 / .45); transform: translateY(-2px); }
@@ -99,6 +117,13 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
   .page { margin: 0; border: 0; border-radius: 0; box-shadow: none; padding: 40px 22px 32px; }
   .brandbar { margin: -40px -22px 32px; padding: 14px 22px; }
   .intro { font-size: 17px; }
+  .subnav { margin: 0 -22px 4px; padding: 10px 22px; }
+  .subnav { flex-direction: column; align-items: stretch; gap: 10px; }
+  .pills { overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .pills::-webkit-scrollbar { display: none; }
+  .jump { margin-left: 0; width: 100%; }
+  .jump label { flex: none; }
+  .jump select { flex: 1; max-width: none; }
   footer .label { display: block; min-width: 0; margin-bottom: 2px; }
 }
 </style>
@@ -114,11 +139,47 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
   </span>
 </header>
 
+<nav class="subnav" aria-label="Jump to a day or session">
+  <span class="pills"><a class="pill" href="#day-1">Day 1 · Tue 1 Dec</a>
+  <a class="pill" href="#day-2">Day 2 · Wed 2 Dec</a>
+  <a class="pill" href="#day-3">Day 3 · Thu 3 Dec</a>
+  <a class="pill" href="#day-4">Day 4 · Fri 4 Dec</a></span>
+  <span class="jump"><label for="sessionjump">Jump to session</label>
+  <select id="sessionjump" onchange="if(this.value)location.hash=this.value">
+    <option value="">Choose a session</option>
+    <optgroup label="Day 1 · Tue 1 Dec">
+      <option value="#session1">Session 1 | Electrification and the outcomes of COP31</option>
+      <option value="#session2">Session 2 | Building planning ecosystems that survive political cycles</option>
+      <option value="#session3">Session 3 | Data governance, sharing and quality assurance</option>
+    </optgroup>
+    <optgroup label="Day 2 · Wed 2 Dec">
+      <option value="#impact">Impact session | Brazil&#x27;s national energy plan and the LTES Network</option>
+      <option value="#session4">Session 4 | Planning under geopolitical uncertainty</option>
+      <option value="#lunch">Lunch session | Machine learning and artificial intelligence for planning</option>
+      <option value="#session5">Session 5 | Climate risks and adaptation in national energy scenarios</option>
+      <option value="#session6">Session 6 | Transformative methods, transformative scenarios</option>
+    </optgroup>
+    <optgroup label="Day 3 · Thu 3 Dec">
+      <option value="#session7">Session 7 | From energy planning to investment decisions: power utilities</option>
+      <option value="#session8">Session 8 | Planning the transition away from fossil fuels</option>
+      <option value="#wlunch">Working lunch | Planning for universal access</option>
+      <option value="#session9">Session 9 | From plans to delivery: enabling energy markets</option>
+      <option value="#session10">Session 10 | Country cases: when planning meets the market</option>
+    </optgroup>
+    <optgroup label="Day 4 · Fri 4 Dec">
+      <option value="#msp">Coffee session | The sea needs a clearer ask</option>
+      <option value="#dd1">Deep Dive 1 | Data centres outrun the planning that must serve them</option>
+      <option value="#dd2">Deep Dive 2 | Grid capacity and flexibility must be planned together</option>
+      <option value="#dd3">Deep Dive 3 | Regional plans find the cheapest power, but nobody can compel the wires</option>
+    </optgroup>
+  </select></span>
+</nav>
+
 <h1>Energy Planning Week 2026</h1>
 <p class="when">1 to 4 December 2026 | Bonn, Germany</p>
 <p class="intro">Seventeen sessions on how long-term energy scenarios become policy, investment and delivery, reported from the GIZ Campus Forum in Bonn. Each entry carries the session card, the institutions that convened it, and what the discussion concluded.</p>
-<h2 class="dayhead">Day 1 · Tuesday 1 December</h2>
-<div class="grid"><a class="card" href="session1/">
+<h2 class="dayhead" id="day-1">Day 1 · Tuesday 1 December</h2>
+<div class="grid"><a class="card" id="session1" href="session1/">
   <span class="card__img"><img src="assets/cards/session1.jpg" alt="Session card: Electrification and the outcomes of COP31" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Session 1 · 10:25 to 12:00</span>
@@ -127,7 +188,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">The COP31 outcome fixes electrification as the organising goal, and the session examined what national scenarios must now represent: faster demand growth, grid and flexibility constraints, and the climate record against which those assumptions will be tested.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a><a class="card" href="session2/">
+</a><a class="card" id="session2" href="session2/">
   <span class="card__img"><img src="assets/cards/session2.jpg" alt="Session card: Building planning ecosystems that survive political cycles" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Session 2 · 12:30 to 14:15</span>
@@ -136,7 +197,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">Continuity in planning rests less on the plan than on the institutions that produce it. Cases from Canada, Germany and Uruguay showed that legal anchors, cross-party support and open data carry analytical capacity through a change of government.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a><a class="card" href="session3/">
+</a><a class="card" id="session3" href="session3/">
   <span class="card__img"><img src="assets/cards/session3.jpg" alt="Session card: Data governance, sharing and quality assurance" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Session 3 · 15:45 to 17:30</span>
@@ -145,8 +206,8 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">A scenario is only as credible as the data behind it. The session set out what quality assurance, ownership and sharing rules must look like if models are to survive updating, and announced an IRENA work stream on artificial intelligence and digitalisation.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a></div><h2 class="dayhead">Day 2 · Wednesday 2 December</h2>
-<div class="grid"><a class="card" href="impact/">
+</a></div><h2 class="dayhead" id="day-2">Day 2 · Wednesday 2 December</h2>
+<div class="grid"><a class="card" id="impact" href="impact/">
   <span class="card__img"><img src="assets/cards/impact.jpg" alt="Session card: Brazil&#x27;s national energy plan and the LTES Network" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Impact session · 09:15 to 10:00</span>
@@ -155,7 +216,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">Brazil&#x27;s ten-year expansion plan was presented as a working example of a national plan with a modelling network behind it, covering demand, hydro and non-hydro renewables, and the institutional routine that keeps the plan current between editions.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a><a class="card" href="session4/">
+</a><a class="card" id="session4" href="session4/">
   <span class="card__img"><img src="assets/cards/session4.jpg" alt="Session card: Planning under geopolitical uncertainty" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Session 4 · 10:30 to 12:15</span>
@@ -164,7 +225,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">Shocks now arrive faster than plans are revised. Planners from Kenya, Spain and Panama described how they absorb fuel price movements, supply chain disruption and security priorities, and where the time, security and industrial dimensions of a plan conflict.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a><a class="card" href="lunch/">
+</a><a class="card" id="lunch" href="lunch/">
   <span class="card__img"><img src="assets/cards/lunch.jpg" alt="Session card: Machine learning and artificial intelligence for planning" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Lunch session · 12:15 to 13:30</span>
@@ -173,7 +234,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">The lunch session separated what artificial intelligence already does in planning offices from what is claimed for it, with demonstrations of demand forecasting, model translation and data cleaning, and a caution about outputs that read as confident without being verifiable.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a><a class="card" href="session5/">
+</a><a class="card" id="session5" href="session5/">
   <span class="card__img"><img src="assets/cards/session5.jpg" alt="Session card: Climate risks and adaptation in national energy scenarios" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Session 5 · 13:30 to 15:15</span>
@@ -182,7 +243,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">Adaptation changes what a plan must supply and what a system can physically deliver. The session paired research on climate projections with country cases, and asked whether standards built on the recent record still describe the climate the assets will face.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a><a class="card" href="session6/">
+</a><a class="card" id="session6" href="session6/">
   <span class="card__img"><img src="assets/cards/session6.jpg" alt="Session card: Transformative methods, transformative scenarios" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Session 6 · 15:45 to 17:30</span>
@@ -191,8 +252,8 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">Where classical optimisation assumes a stable world, the session tested methods that do not. Four research presentations and a panel took up uncertainty, behaviour and equity, and closed on the distance between a credible scenario and a signed investment decision.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a></div><h2 class="dayhead">Day 3 · Thursday 3 December</h2>
-<div class="grid"><a class="card" href="session7/">
+</a></div><h2 class="dayhead" id="day-3">Day 3 · Thursday 3 December</h2>
+<div class="grid"><a class="card" id="session7" href="session7/">
   <span class="card__img"><img src="assets/cards/session7.jpg" alt="Session card: From energy planning to investment decisions: power utilities" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Session 7 · 09:30 to 11:00</span>
@@ -201,7 +262,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">Utilities sit where a plan becomes a purchase. The session examined the instruments that give a plan legal weight, the institutions that must own it, and how regulation and procurement translate a scenario into an investment decision.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a><a class="card" href="session8/">
+</a><a class="card" id="session8" href="session8/">
   <span class="card__img"><img src="assets/cards/session8.jpg" alt="Session card: Planning the transition away from fossil fuels" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Session 8 · 11:30 to 13:00</span>
@@ -210,7 +271,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">Pledges to move away from fossil fuels meet the machinery that would deliver them. Four national starting points showed how different the constraints are, and how much of the task falls to sequencing, compensation and the credibility of the end date.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a><a class="card" href="wlunch/">
+</a><a class="card" id="wlunch" href="wlunch/">
   <span class="card__img"><img src="assets/cards/wlunch.jpg" alt="Session card: Planning for universal access" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Working lunch · 13:00 to 14:30</span>
@@ -219,7 +280,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">Access targets stall less on strategy than on the last mile. Cases from Kenya, Bhutan, Lesotho and Eswatini, with VITO, GIZ, VIDA and the European Bank for Reconstruction and Development, pointed to household level data, finance that accepts a social return, and delivery treated as a discipline of its own.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a><a class="card" href="session9/">
+</a><a class="card" id="session9" href="session9/">
   <span class="card__img"><img src="assets/cards/session9.jpg" alt="Session card: From plans to delivery: enabling energy markets" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Session 9 · 14:30 to 15:45</span>
@@ -228,7 +289,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">Demand forecasts have missed badly, and the session asked what that does to investment. The panel argued that credibility rather than accuracy is what investors price: coherence across documents, honesty about what will not be delivered, and predictable procurement.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a><a class="card" href="session10/">
+</a><a class="card" id="session10" href="session10/">
   <span class="card__img"><img src="assets/cards/session10.jpg" alt="Session card: Country cases: when planning meets the market" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Session 10 · 16:15 to 17:45</span>
@@ -237,8 +298,8 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">Five planners described what happens when a plan meets a market that moves first. Clear governance, predictable procurement and adaptable frameworks recurred as the conditions that turn a plan into a bankable project, whether the pressure came from regional integration or from distributed generation.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a></div><h2 class="dayhead">Day 4 · Friday 4 December</h2>
-<div class="grid"><a class="card" href="msp/">
+</a></div><h2 class="dayhead" id="day-4">Day 4 · Friday 4 December</h2>
+<div class="grid"><a class="card" id="msp" href="msp/">
   <span class="card__img"><img src="assets/cards/msp.jpg" alt="Session card: The sea needs a clearer ask" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Coffee session · 08:15 to 09:00</span>
@@ -247,7 +308,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">Marine spatial planning and long-term energy planning answer different questions about the same sea. The session examined how offshore wind targets, fisheries, shipping and nature protection can be sequenced, and what each process needs to know from the other.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a><a class="card" href="dd1/">
+</a><a class="card" id="dd1" href="dd1/">
   <span class="card__img"><img src="assets/cards/dd1.jpg" alt="Session card: Data centres outrun the planning that must serve them" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Deep Dive 1 · 09:00 to 10:00</span>
@@ -256,7 +317,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">Data centres are among the fastest-growing loads on power systems. The session weighed demand projections against connection queues and local grid limits, and concluded that the uncertainty crosses too many thresholds for a single planning assumption to hold.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a><a class="card" href="dd2/">
+</a><a class="card" id="dd2" href="dd2/">
   <span class="card__img"><img src="assets/cards/dd2.jpg" alt="Session card: Grid capacity and flexibility must be planned together" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Deep Dive 2 · 10:00 to 11:00</span>
@@ -265,7 +326,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__text">Grid capacity and flexibility are planned on different clocks. The session examined why the sequence of generation first and networks afterwards no longer holds, and what distribution networks, storage and demand response require from a plan that must now anticipate both.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a><a class="card" href="dd3/">
+</a><a class="card" id="dd3" href="dd3/">
   <span class="card__img"><img src="assets/cards/dd3.jpg" alt="Session card: Regional plans find the cheapest power, but nobody can compel the wires" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Deep Dive 3 · 11:30 to 13:00</span>
@@ -286,5 +347,28 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
 <p><span class="label">For more information:</span> <a href="https://energyplanningweek.info">Energy Planning Week 2026 programme</a></p>
 </footer>
 </main>
+<script>
+(function () {
+  var pills = Array.prototype.slice.call(document.querySelectorAll('.pill'));
+  var heads = Array.prototype.slice.call(document.querySelectorAll('.dayhead'));
+  function sync() {
+    var y = window.scrollY + 120, active = heads[0];
+    heads.forEach(function (h) { if (h.offsetTop <= y) active = h; });
+    pills.forEach(function (p, i) {
+      p.setAttribute('aria-current', heads[i] === active ? 'true' : 'false');
+    });
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+  pills.forEach(function (p) {
+    p.addEventListener('click', function (e) {
+      e.preventDefault();
+      var t = document.querySelector(p.getAttribute('href'));
+      if (t) { window.scrollTo({ top: t.offsetTop - 70, behavior: 'smooth' }); history.replaceState(null, '', p.getAttribute('href')); }
+    });
+  });
+})();
+</script>
 </body>
 </html>
