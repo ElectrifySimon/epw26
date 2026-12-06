@@ -176,6 +176,26 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
 .about { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--rule); }
 .about h2 { margin: 0 0 8px; font-size: 1rem; font-weight: 600; color: var(--ink); }
 .about p { margin: 0 0 8px; font-size: 14px; line-height: 1.7; color: #40525f; max-width: 72ch; }
+
+body { overflow-x: hidden; }
+.contents { width: 100vw; margin-left: calc(50% - 50vw); margin-top: 34px; margin-bottom: 10px;
+  padding: 34px 0 38px; background: #f5fafd; border-top: 1px solid var(--rule-soft);
+  border-bottom: 1px solid var(--rule-soft); }
+.contents__inner { max-width: 76rem; margin: 0 auto; padding: 0 40px; }
+.contents__head { margin: 0 0 20px; font-size: 11px; font-weight: 700; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--meta); }
+.cdays { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px 30px; }
+.cday__top { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; flex-wrap: wrap; }
+.pill--day { display: inline-block; padding: 5px 13px; border-radius: 999px; background: var(--ink);
+  color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.cday__date { font-size: 12px; color: var(--meta); }
+.cday__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.cday__list a { display: flex; align-items: center; gap: 9px; padding: 7px 8px 7px 6px;
+  border-radius: 7px; font-size: 14px; color: #26404d; transition: background .12s, color .12s; }
+.cday__list a:hover { background: #e6f2f9; color: var(--accent-deep); }
+.cic { width: 17px; height: 17px; flex: none; color: var(--accent); }
+@media (max-width: 1000px) { .cdays { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .cdays { grid-template-columns: 1fr; } .contents__inner { padding: 0 22px; } }
 </style>
 </head>
 <body>
@@ -243,15 +263,53 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
   </select></span>
 </nav>
 
-<nav class="contents" aria-label="Contents">
-  <h2 class="contents__head">Contents</h2>
-  <ol class="contents__list">
-    <li><span class="contents__day">Day 1</span> <a href="#opening">Welcome remarks</a> · <a href="#keynote">Keynote</a> · <a href="#session1">Session 1</a> · <a href="#session2">Session 2</a> · <a href="#session3">Session 3</a></li>
-    <li><span class="contents__day">Day 2</span> <a href="#impact">Impact session</a> · <a href="#session4">Session 4</a> · <a href="#lunch">Lunch session</a> · <a href="#session5">Session 5</a> · <a href="#session6">Session 6</a></li>
-    <li><span class="contents__day">Day 3</span> <a href="#session7">Session 7</a> · <a href="#session8">Session 8</a> · <a href="#wlunch">Working lunch</a> · <a href="#session9">Session 9</a> · <a href="#session10">Session 10</a></li>
-    <li><span class="contents__day">Day 4</span> <a href="#msp">Coffee session</a> · <a href="#dd1">Deep Dive 1</a> · <a href="#dd2">Deep Dive 2</a> · <a href="#dd3">Deep Dive 3</a> · <a href="#closing">Closing remarks</a></li>
-  </ol>
-</nav>
+<section class="contents" aria-label="Contents">
+  <div class="contents__inner">
+    <h2 class="contents__head">Contents</h2>
+    <div class="cdays">
+      <div class="cday">
+        <p class="cday__top"><span class="pill pill--day">Day 1</span><span class="cday__date">Tuesday 1 December</span></p>
+        <ul class="cday__list">
+<li><a href="#opening"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3v18M4 4h11l-1.6 3.2L15 10H4"/></svg><span>Welcome remarks</span></a></li>
+<li><a href="#keynote"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span>Keynote</span></a></li>
+<li><a href="#session1"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Session 1</span></a></li>
+<li><a href="#session2"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Session 2</span></a></li>
+<li><a href="#session3"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Session 3</span></a></li>
+        </ul>
+      </div>
+      <div class="cday">
+        <p class="cday__top"><span class="pill pill--day">Day 2</span><span class="cday__date">Wednesday 2 December</span></p>
+        <ul class="cday__list">
+<li><a href="#impact"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg><span>Impact session</span></a></li>
+<li><a href="#session4"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Session 4</span></a></li>
+<li><a href="#lunch"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 9h2a3 3 0 0 1 0 6h-2"/></svg><span>Lunch session</span></a></li>
+<li><a href="#session5"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Session 5</span></a></li>
+<li><a href="#session6"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Session 6</span></a></li>
+        </ul>
+      </div>
+      <div class="cday">
+        <p class="cday__top"><span class="pill pill--day">Day 3</span><span class="cday__date">Thursday 3 December</span></p>
+        <ul class="cday__list">
+<li><a href="#session7"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Session 7</span></a></li>
+<li><a href="#session8"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Session 8</span></a></li>
+<li><a href="#wlunch"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 9h2a3 3 0 0 1 0 6h-2"/></svg><span>Working lunch</span></a></li>
+<li><a href="#session9"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Session 9</span></a></li>
+<li><a href="#session10"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Session 10</span></a></li>
+        </ul>
+      </div>
+      <div class="cday">
+        <p class="cday__top"><span class="pill pill--day">Day 4</span><span class="cday__date">Friday 4 December</span></p>
+        <ul class="cday__list">
+<li><a href="#msp"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 9h2a3 3 0 0 1 0 6h-2"/></svg><span>Coffee session</span></a></li>
+<li><a href="#dd1"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>Deep Dive 1</span></a></li>
+<li><a href="#dd2"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>Deep Dive 2</span></a></li>
+<li><a href="#dd3"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>Deep Dive 3</span></a></li>
+<li><a href="#closing"><svg class="cic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16 10"/></svg><span>Closing remarks</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
 
 <h2 class="dayhead" id="opening-section">Day 1, opening and keynote · Tuesday 1 December</h2>
 <div class="grid grid--lede"><a class="card" id="opening" href="opening/">
