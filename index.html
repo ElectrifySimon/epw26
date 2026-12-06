@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Energy Planning Week 2026: session reports</title>
-<meta name="description" content="Session reports from Energy Planning Week 2026, held in Bonn from 1 to 4 December 2026 and co-hosted by IRENA and GET.transform.">
+<title>Energy Planning Week 2026: the record from Bonn</title>
+<meta name="description" content="The record of Energy Planning Week 2026, Bonn, 1 to 4 December 2026: twenty reports on how long-term energy scenarios become policy, investment and delivery.">
 <meta name="theme-color" content="#0073ab">
 <link rel="canonical" href="./">
 <link rel="icon" href="data:,">
@@ -122,6 +122,15 @@ h1 { font-size: clamp(1.9rem, 3.4vw, 2.4rem); line-height: 1.14; font-weight: 60
   border: 1px solid #b9cbdb; background: #f2f7fb; }
 .closing h2 { margin: 0 0 8px; font-size: 1.2rem; color: var(--ink); font-weight: 600; letter-spacing: -.01em; }
 .closing p { margin: 0 0 12px; font-size: 15px; color: var(--small); max-width: 70ch; }
+@media (max-width: 1120px) {
+  .pill { padding: 6px 9px; font-size: 10px; letter-spacing: .04em; }
+  .pills { gap: 5px; }
+  .pill__date, .pill__extra { display: none; }
+}
+@media (max-width: 360px) {
+  .pill { padding: 5px 7px; font-size: 9.5px; letter-spacing: .02em; }
+  .pills { gap: 4px; }
+}
 @media (max-width: 720px) { .closing { grid-template-columns: minmax(0, 1fr); }
   .closing__art { width: 148px; } }
 
@@ -136,8 +145,8 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
   .grid--lede { grid-template-columns: minmax(0, 1fr); }
   .subnav { flex-wrap: wrap; }
   .pills { flex-wrap: wrap; overflow: visible; }
-  .jump { margin-left: 0; width: 100%; }
 }
+@media (max-width: 900px) { .jump { margin-left: 0; } }
 @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
 @media (max-width: 720px) {
   .grid--lede .card { flex-direction: column; }
@@ -152,11 +161,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
   .pills::-webkit-scrollbar { display: none; }
   .jump { margin-left: 0; width: 100%; }
   .jump label { flex: none; }
-  .pill { padding: 6px 8px; font-size: 10px; letter-spacing: .03em; }
-  .pills { gap: 5px; }
-  .pill__date { display: none; }
-  .pill__extra { display: none; }
-  .contents__day { display: block; min-width: 0; }
+  .contents__day { flex: 0 0 100%; }
   .subnav { gap: 6px; }
   .jump select { flex: 1 1 0; min-width: 0; max-width: none; }
   footer .label { display: block; min-width: 0; margin-bottom: 2px; }
@@ -165,9 +170,12 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
   border-left: 3px solid var(--accent); border-radius: 8px; background: #f8fbfe; }
 .contents__head { margin: 0 0 10px; font-size: 11px; font-weight: 700; letter-spacing: .12em;
   text-transform: uppercase; color: var(--accent-deep); }
-.contents__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
-.contents__list li { font-size: 14px; line-height: 1.7; color: var(--small); }
-.contents__day { display: inline-block; min-width: 3.6rem; font-weight: 600; color: var(--ink); }
+.contents__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+.contents__list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px;
+  font-size: 14px; line-height: 1.65; color: var(--small); }
+.contents__items { display: flex; flex-wrap: wrap; gap: 2px 14px; min-width: 0; }
+.contents__items a { white-space: nowrap; }
+.contents__day { flex: 0 0 3.4rem; font-weight: 600; color: var(--ink); }
 .about { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--rule); }
 .about h2 { margin: 0 0 8px; font-size: 1rem; font-weight: 600; color: var(--ink); }
 .about p { margin: 0 0 8px; font-size: 14px; line-height: 1.7; color: #40525f; max-width: 72ch; }
@@ -185,9 +193,9 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
 </header>
 
 <p class="kicker">IRENA and GET.transform</p>
-<h1>Proceedings of Energy Planning Week 2026</h1>
-<p class="when">1 to 4 December 2026 | Bonn, Germany | 20 reports</p>
-<p class="intro">Twenty reports from the GIZ Campus Forum in Bonn, in the order the programme ran: the opening, the keynote, seventeen sessions and the closing remarks. Each entry records the institutions that convened it, what the discussion established, and what it left open.</p>
+<h1>Energy Planning Week 2026: the record</h1>
+<p class="when">Bonn, 1 to 4 December 2026 | 20 reports</p>
+<p class="intro">Energy Planning Week 2026 ran from 1 to 4 December at the GIZ Campus Forum in Bonn, convened by IRENA and GET.transform, with the COP31 outcome as its frame. Twenty reports follow in programme order: the opening, the keynote, seventeen sessions and the closing remarks. Each records what the session established and what it left open. Read together, they trace a planning community told to rebuild its practice.</p>
 <nav class="subnav" aria-label="Jump to a day or session">
   <span class="pills"><a class="pill" href="#opening-section"><span class="pill__day">Opening<span class="pill__extra"> &amp; keynote</span></span><span class="pill__date"></span></a>
   <a class="pill" href="#day-1"><span class="pill__day">Day 1</span><span class="pill__date"> · 1 Dec</span></a>
@@ -235,10 +243,10 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
 <nav class="contents" aria-label="Contents">
   <h2 class="contents__head">Contents</h2>
   <ol class="contents__list">
-    <li><span class="contents__day">Day 1</span> <a href="#opening">Welcome remarks</a> · <a href="#keynote">Keynote</a> · <a href="#session1">Session 1</a> · <a href="#session2">Session 2</a> · <a href="#session3">Session 3</a></li>
-    <li><span class="contents__day">Day 2</span> <a href="#impact">Impact session</a> · <a href="#session4">Session 4</a> · <a href="#lunch">Lunch session</a> · <a href="#session5">Session 5</a> · <a href="#session6">Session 6</a></li>
-    <li><span class="contents__day">Day 3</span> <a href="#session7">Session 7</a> · <a href="#session8">Session 8</a> · <a href="#wlunch">Working lunch</a> · <a href="#session9">Session 9</a> · <a href="#session10">Session 10</a></li>
-    <li><span class="contents__day">Day 4</span> <a href="#msp">Coffee session</a> · <a href="#dd1">Deep Dive 1</a> · <a href="#dd2">Deep Dive 2</a> · <a href="#dd3">Deep Dive 3</a> · <a href="#closing">Closing remarks</a></li>
+    <li><span class="contents__day">Day 1</span><span class="contents__items"><a href="#opening">Welcome remarks</a><a href="#keynote">Keynote</a><a href="#session1">Session 1</a><a href="#session2">Session 2</a><a href="#session3">Session 3</a></span></li>
+    <li><span class="contents__day">Day 2</span><span class="contents__items"><a href="#impact">Impact session</a><a href="#session4">Session 4</a><a href="#lunch">Lunch session</a><a href="#session5">Session 5</a><a href="#session6">Session 6</a></span></li>
+    <li><span class="contents__day">Day 3</span><span class="contents__items"><a href="#session7">Session 7</a><a href="#session8">Session 8</a><a href="#wlunch">Working lunch</a><a href="#session9">Session 9</a><a href="#session10">Session 10</a></span></li>
+    <li><span class="contents__day">Day 4</span><span class="contents__items"><a href="#msp">Coffee session</a><a href="#dd1">Deep Dive 1</a><a href="#dd2">Deep Dive 2</a><a href="#dd3">Deep Dive 3</a><a href="#closing">Closing remarks</a></span></li>
   </ol>
 </nav>
 
