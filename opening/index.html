@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome remarks: the week opens on an implementation agenda</title>
+<meta name="description" content="The opening of Energy Planning Week 2026 in Bonn, with Germany, IRENA, GIZ, Denmark and the Clean Energy Ministerial setting out what the 35 by 35 pledge asks of national planning.">
+<meta property="og:title" content="Welcome remarks: the week opens on an implementation agenda">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://electrifysimon.github.io/epw26/assets/cards/opening.jpg">
+<meta name="theme-color" content="#0073ab">
+<link rel="canonical" href="./">
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 400 700;
+  font-display: swap; src: url('../fonts/montserrat-latin.woff2') format('woff2'); }
+
+:root {
+  /* identity, from the participant portal and IRENA Brand Guidelines */
+  --forum: #0073ab; --gcep: #00a3ca; --impl: #f1d64b;
+  --ink: #012a3d; --ink-2: #575757;
+  --body: #16323f; --meta: #4a5a66; --small: #55636d;
+  --rule: #d6e0ea; --rule-soft: #e9f0f8;
+  --paper: #eef3f8; --surface: #ffffff;
+  --accent: #0073ab; --accent-deep: #005f8f;
+  --font: 'Montserrat', 'Segoe UI', system-ui, sans-serif;
+  /* spacing: one 8px scale */
+  --s1: 8px; --s2: 12px; --s3: 16px; --s4: 24px; --s5: 40px; --s6: 64px;
+  /* type: five steps */
+  --t-display: clamp(1.75rem, 3.6vw, 2.35rem);
+  --t-lead: 19.5px; --t-body: 18px; --t-small: 14px; --t-label: 11px;
+  --shadow: 0 1px 2px rgb(10 29 40 / .06), 0 6px 14px -8px rgb(10 29 40 / .10),
+            0 28px 60px -26px rgb(10 29 40 / .38);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--body); font-family: var(--font);
+  font-size: var(--t-body); line-height: 1.72; font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(115% 80% at 50% -18%, #fbfdff 0%, rgba(251,253,255,0) 58%),
+    linear-gradient(180deg, var(--paper) 0%, #e8eff7 100%);
+  background-attachment: fixed; }
+::selection { background: #cfe3f2; color: var(--ink); }
+
+.page { max-width: 50rem; margin: var(--s6) auto; background: var(--surface);
+  border: 1px solid var(--rule-soft); border-radius: 12px;
+  box-shadow: var(--shadow), inset 0 1px 0 #fff;
+  padding: var(--s6) var(--s6) var(--s5); position: relative; overflow: hidden; }
+.tricolour { position: absolute; inset: 0 0 auto 0; height: 4px; display: grid;
+  grid-template-columns: 46fr 20fr 20fr; }
+.tricolour span:nth-child(1) { background: var(--forum); }
+.tricolour span:nth-child(2) { background: var(--gcep); }
+.tricolour span:nth-child(3) { background: var(--impl); }
+
+/* ---------- brand header ---------- */
+.brandbar { display: flex; align-items: center; gap: var(--s2);
+  margin: calc(-1 * var(--s6)) calc(-1 * var(--s6)) var(--s5);
+  padding: var(--s3) var(--s6) var(--s3); border-bottom: 1px solid var(--rule-soft);
+  background: linear-gradient(180deg, #fbfdff, #f6fafd);
+  text-decoration: none; }
+.brand__mark { width: 1.45rem; height: 2rem; flex: none; transform: translateY(1px);
+  background:
+    linear-gradient(var(--forum) 0 0) 0 0      / 100% 46% no-repeat,
+    linear-gradient(var(--gcep) 0 0) 0 54%     / 100% 20% no-repeat,
+    linear-gradient(var(--impl) 0 0) 0 100%    / 100% 20% no-repeat; }
+.brand__text { display: flex; flex-direction: column; line-height: 1.06; }
+.brand__name { color: var(--ink); font-weight: 700; font-size: 1.1875rem;
+  letter-spacing: -.014em; }
+.brand__year { color: var(--ink-2); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .01em; }
+.brand__link { position: absolute; top: var(--s4); right: var(--s4); font-size: 11.5px; font-weight: 600; text-decoration: none;
+  letter-spacing: .1em; text-transform: uppercase; color: #3d4b57;
+  padding-bottom: 3px; border-bottom: 1px solid rgba(0,115,171,.25); }
+.brandbar:hover .brand__link { color: var(--accent); border-bottom-color: var(--accent); }
+
+a { color: var(--accent); text-decoration: none;
+  border-bottom: 1px solid rgba(0,115,171,.32); padding-bottom: .5px;
+  transition: border-color .15s ease, color .15s ease, background-color .15s ease; }
+a:hover { color: var(--accent-deep); border-bottom-color: var(--accent-deep);
+  background: rgba(0,115,171,.05); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+h1 { font-size: var(--t-display); line-height: 1.16; font-weight: 600;
+  letter-spacing: -.019em; color: var(--ink); margin: 0 0 var(--s3); text-wrap: balance; }
+.when { margin: 0 0 var(--s1); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .02em; color: var(--meta); }
+.during { margin: 0 0 var(--s5); padding-top: var(--s3); font-size: var(--t-small);
+  line-height: 1.6; color: var(--meta); border-top: 1px solid var(--rule); }
+
+article p { margin: 0 0 var(--s4); }
+article > p:first-of-type { font-size: var(--t-lead); line-height: 1.62; color: #12303d; }
+
+figure { margin: var(--s5) 0 var(--s4); }
+figure img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px;
+  box-shadow: 0 1px 1px rgb(10 29 40 / .05), 0 10px 26px -16px rgb(10 29 40 / .38); }
+figcaption { margin-top: var(--s2); font-size: var(--t-small); line-height: 1.5;
+  color: var(--small); text-align: center; }
+figcaption strong, footer ul strong { font-weight: 600; color: var(--ink); }
+
+footer { margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--rule);
+  font-size: var(--t-small); line-height: 1.75; color: var(--body); }
+footer p { margin: 0 0 var(--s1); }
+footer .label { display: inline-block; min-width: 10.5rem; font-size: var(--t-label);
+  letter-spacing: .1em; text-transform: uppercase; color: var(--meta); font-weight: 500; }
+footer .credit { margin-top: var(--s3); padding-top: var(--s3);
+  border-top: 1px solid var(--rule-soft); color: var(--small); }
+footer h2 { font-size: var(--t-label); font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--meta); margin: var(--s4) 0 var(--s2); }
+footer ul { list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: 1fr 1fr; gap: var(--s1) var(--s4); color: var(--small); }
+
+@media (max-width: 720px) {
+  body { background: var(--surface); }
+  .page { margin: 0; border: 0; border-radius: 0; box-shadow: none; max-width: none;
+    padding: var(--s5) var(--s4) var(--s4); }
+  .brandbar { margin: calc(-1 * var(--s5)) calc(-1 * var(--s4)) var(--s5);
+    padding: var(--s3) var(--s4); border-radius: 0; }
+  .brand__link { font-size: 10px; letter-spacing: .06em; }
+  article > p:first-of-type { font-size: var(--t-body); }
+  figure { margin: var(--s4) 0; }
+  footer .label { display: block; min-width: 0; margin-bottom: 2px; }
+  footer p { margin-bottom: var(--s2); }
+  footer ul { grid-template-columns: 1fr; }
+}
+@media print {
+  body { background: #fff; font-size: 10.5pt; }
+  .page { margin: 0; padding: 0; box-shadow: none; border: 0; border-radius: 0; max-width: none; }
+  .brandbar { margin: 0 0 18pt; padding: 0 0 8pt; background: none; border-radius: 0; }
+  figure img { box-shadow: none; }
+  figure { break-inside: avoid; }
+  a { color: inherit; border: 0; }
+}
+@media (max-width: 460px) {
+  .brand__link { position: static; display: block; text-align: right; margin: 6px 0 0; }
+}
+
+/* photograph slots that wait for the gallery */
+.ph { aspect-ratio: 16 / 9; border: 1px dashed #c9d6e3; border-radius: 6px;
+  background: linear-gradient(180deg, #f8fbfe, #edf3f9);
+  display: grid; place-items: center; }
+.ph span { padding: 0 16px; font-size: var(--t-label); font-weight: 600;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--meta); text-align: center; }
+</style>
+</head>
+<body>
+<main class="page">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header>
+  <a class="brandbar" href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">
+    <span class="brand__mark" aria-hidden="true"></span>
+    <span class="brand__text">
+      <span class="brand__name">Energy Planning Week</span>
+      <span class="brand__year">2026 · Bonn</span>
+    </span>
+    <a class="brand__link" href="../">All sessions</a>
+  </a>
+  <h1>Welcome remarks: the week opens on an implementation agenda</h1>
+  <p class="when">1 December 2026 | Bonn, Germany</p>
+  <p class="during">This event took place during <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026</a></p>
+</header>
+
+<article>
+<p>Energy Planning Week 2026 opened on the morning of 1 December in the GIZ Campus Forum in Bonn, with almost 800 participants registered from 120 countries and a programme built around one question: how long-term energy scenarios become policy, investment and delivery. IRENA convened the week with GET.transform, GIZ hosted it, and the opening ceremony shared the first morning with a keynote and the first session.</p>
+
+<figure>
+  <img src="../images/OP1.jpg" alt="A view of the room during the opening ceremony" width="1600" height="900">
+  <figcaption>A view of the room during the opening ceremony</figcaption>
+</figure>
+
+<p>Stefanie Bradtner, communications manager at GET.transform, opened with the logistics of four days and a description of who was in the room: delegates from Egypt, Zimbabwe, Indonesia, Malaysia, Ukraine and Lesotho among them, alongside energy planners, policy makers, technical partners, financial institutions and researchers. She called the week the largest gathering of the energy planning community that IRENA had hosted, and pointed to a topic wall where participants could park ideas for the next edition.</p>
+
+<p>The first substantive remarks came from Dr Tania Vorwerk, deputy director for climate, environment and health at the Federal Ministry for Economic Cooperation and Development (BMZ). Germany’s own transition, she said, shows what planning has to carry: renewable energy supplied just over 6 per cent of electricity consumption in 2000 and 55 per cent in 2025, and the target is at least 80 per cent by 2030, which requires coordinated decisions on grids, storage and flexibility as demand grows.</p>
+
+<p>Vorwerk acknowledged that COP31 in Antalya ended without an overarching agreement, and set the 35 by 35 electrification pledge against that result as evidence that momentum exists to build on. The pledge seeks a 35 per cent share for electricity in global final energy consumption by 2035. Solar photovoltaics, batteries and distributed generation have developed faster than most forecasts allowed, she noted, so plans have to stay open to revision as costs and technologies move.</p>
+
+<p>Countries start from very different places, Vorwerk continued. In many, the immediate priority is connecting people and making supply reliable and affordable, and reliable energy is the foundation for industrialisation and jobs. In Germany, universal access to affordable, reliable and sustainable energy remains central, including clean cooking and solutions that low-income households can afford. A power system plan can show where a new connection is needed, she argued, but building it requires knowing who will deliver, who will pay and who carries the risk, which is why the Global Coalition for Energy Planning brings planning and finance ministries to the same table.</p>
+
+<p>BMZ supports the transition in around 50 partner countries, she added, and both examples she gave sit inside GET.pro, the European programme financed by the European Union, Germany, Norway, Sweden, the Netherlands, Denmark and Austria. GET.transform connects planning to investment, and GET.invest prepares projects and connects developers to financiers. She closed with the 2004 renewables conference in Bonn, where representatives of 154 countries agreed a programme of action, and the hope that a review from 2036 would find a comparable legacy: stronger planning institutions, transparent and regularly updated plans, and investments delivered.</p>
+
+<figure>
+  <img src="../images/OP2.jpg" alt="A minister or head of delegation at the opening" width="1600" height="900">
+  <figcaption>A minister or head of delegation at the opening</figcaption>
+</figure>
+
+<p>Norela Constantinescu, deputy director of the IRENA Innovation and Technology Centre, put numbers to the week: almost 800 registrations from 120 countries, close to the agency’s 172 members. She placed the meeting two weeks after COP31, where consensus had not been reached, and identified the electrification pledge as the outcome that matters for planning: IRENA and the International Energy Agency assessed a 35 per cent share for electricity by 2035 as achievable, and 75 countries and more than 150 businesses have since associated themselves with it.</p>
+
+<p>The planning task has changed shape, Constantinescu argued. Wind and solar photovoltaics accounted for 90 per cent of capacity deployed last year, electrification is the most efficient route for using that output, and variability has consequences for grids, flexibility and the end-use sectors where demand is growing. Planners now have to say where demand appears and when, not only how much, which introduces a dynamic that volumes alone cannot capture. She added artificial intelligence and data centres to the list of new loads, and geopolitical uncertainty to the conditions planners work under, and said the practice of planning itself will change as a result.</p>
+
+<p>Two networks carry the work, she said. The Long-Term Energy Scenarios network began at the Clean Energy Ministerial in 2018, is coordinated by IRENA and co-led by Denmark and Germany, and now brings together 55 member countries and partners. The Global Coalition for Energy Planning was launched in 2025 under Brazil’s leadership, with IRENA hosting its secretariat, and has reached 23 members; its regional work has started in Latin America and the Caribbean and in Africa, with the Inter-American Development Bank and the African Development Bank, to connect planning to investment.</p>
+
+<figure>
+  <img src="../images/OP3.jpg" alt="Norela Constantinescu, IRENA" width="1600" height="900">
+  <figcaption>Norela Constantinescu, IRENA</figcaption>
+</figure>
+
+<p>Stefan Mager, head of infrastructure, energy, water and mobility at GIZ, welcomed participants and described a portfolio of 54 projects in more than 50 countries, worth around EUR 1.5 billion and financed mainly by BMZ. GET.transform, which he described as a flagship, connects planning with regulation, market development and implementation, is financed by the European Union, Germany, Norway, the Netherlands, Sweden and Austria, and mobilises more than 200 energy experts in response to requests from partner countries.</p>
+
+<p>He offered three examples: work with the Southern African Power Pool on regional planning that links national priorities to cooperation, an integrated resource plan developed with the National University of Lesotho, and a project with the Peruvian system operator COES that improved generation forecasts for 16 wind and solar plants and fed updated technical rules. Planning, Mager argued, is not a technical exercise but a political one, at the centre of industrial policy and national security, and its job includes avoiding infrastructure that becomes expensive, underused or vulnerable to a changing climate. That requires national ownership, institutions with strong mandates, skilled people and data, and it explains why he described the 35 by 35 goal as an implementation challenge.</p>
+
+<p>Hanne Jersild, chief advisor at the Danish Ministry of Climate, Energy and Utilities, joined online and traced Denmark’s scenario tradition to the oil crises of the 1970s, when the incentive was security of supply at acceptable cost. Long-term planning now underpins Danish energy and climate policy, she said, and long-term modelling sits at the centre of bilateral energy partnerships with more than 20 countries.</p>
+
+<p>On COP31, Jersild reported that the European Union and other progressive countries, including several of the most climate vulnerable, could not support the presidency’s final draft decision text because it did not reflect the urgency or the science. The 35 by 35 initiative stood out on the positive side of the action agenda, she said, while the transition itself needs sustained political commitment and deliberate planning rather than a single decision.</p>
+
+<p>Vanessa Schmidt, senior policy officer at the Federal Ministry for Economic Affairs and Energy, spoke next and noted that the week also opened the seventh International Forum on Long-Term Energy Scenarios for the Clean Energy Transition. Germany’s answer to silo planning is the System Development Strategy, an integrated cross-sectoral view of electricity, gas and hydrogen infrastructure to 2045, built on national long-term scenarios commissioned by the ministry and developed with scientific institutes.</p>
+
+<p>Those scenarios model pathways to climate neutrality under differing assumptions on electrification, flexibility, technology costs and hydrogen imports, Schmidt explained, and function as a strategic stress test rather than a prediction. They identify infrastructure bottlenecks early and inform the electricity grid development plan and the core hydrogen network, and they are published with their assumptions so that policy makers, regulators, industry and civil society work from a shared evidence base. Good scenarios do not end political debate, she said, they raise its quality.</p>
+
+<p>Shikha Bhasin, partnerships manager at the Clean Energy Ministerial, spoke in place of Jean-François Gagné, who had a prior commitment. She described the LTES initiative as one of the founding campaigns of the Clean Energy Ministerial and set out three strands of current work: whole-of-system planning linked to investment, grids planning with ISGAN and CSIRO that extends to regulators, and people-centred transitions concerned with workforce readiness. The 21st Century Power Partnership has established a common national framework across 12 governments, most recently the Philippines, Indonesia and South Korea, and the ministerial’s regional work has concentrated on ASEAN, with a return to Manila the following week. CEM18 will be co-hosted by Germany in Paris next year.</p>
+
+<p>The opening closed with the speakers called back to the stage for a photograph, before the keynote.</p>
+</article>
+
+<footer>
+<p><span class="label">Organizer:</span> IRENA and GET.transform, with GIZ</p>
+
+<p><span class="label">For more information:</span> <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, IRENA</a></p>
+
+<p class="credit">Reporting note: this account is drawn from the meeting recording and transcript for 1 December 2026. Speaker titles are as introduced on the day. The published programme listed Jean-François Gagné for the Clean Energy Ministerial remarks and Shikha Bhasin spoke in his place. Photographs will be added when the session gallery is released.</p>
+</footer>
+</main>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Event", "name": "Welcome remarks: the week opens on an implementation agenda", "startDate": "2026-12-01T09:00:00+01:00", "endDate": "2026-12-01T09:45:00+01:00", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode", "location": {"@type": "Place", "name": "GIZ Campus Forum", "address": {"@type": "PostalAddress", "addressLocality": "Bonn", "addressCountry": "DE"}}, "organizer": [{"@type": "Organization", "name": "IRENA"}, {"@type": "Organization", "name": "GET.transform"}]}
+</script>
+</body>
+</html>

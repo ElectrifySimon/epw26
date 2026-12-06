@@ -1,0 +1,49 @@
+# Welcome remarks: the week opens on an implementation agenda
+
+1 December 2026 | Bonn, Germany
+
+Energy Planning Week 2026
+
+Energy Planning Week 2026 opened on the morning of 1 December in the GIZ Campus Forum in Bonn, with almost 800 participants registered from 120 countries and a programme built around one question: how long-term energy scenarios become policy, investment and delivery. IRENA convened the week with GET.transform, GIZ hosted it, and the opening ceremony shared the first morning with a keynote and the first session.
+
+[FIGURE: OP1.jpg | A view of the room during the opening ceremony]
+
+Stefanie Bradtner, communications manager at GET.transform, opened with the logistics of four days and a description of who was in the room: delegates from Egypt, Zimbabwe, Indonesia, Malaysia, Ukraine and Lesotho among them, alongside energy planners, policy makers, technical partners, financial institutions and researchers. She called the week the largest gathering of the energy planning community that IRENA had hosted, and pointed to a topic wall where participants could park ideas for the next edition.
+
+The first substantive remarks came from Dr Tania Vorwerk, deputy director for climate, environment and health at the Federal Ministry for Economic Cooperation and Development (BMZ). Germany’s own transition, she said, shows what planning has to carry: renewable energy supplied just over 6 per cent of electricity consumption in 2000 and 55 per cent in 2025, and the target is at least 80 per cent by 2030, which requires coordinated decisions on grids, storage and flexibility as demand grows.
+
+Vorwerk acknowledged that COP31 in Antalya ended without an overarching agreement, and set the 35 by 35 electrification pledge against that result as evidence that momentum exists to build on. The pledge seeks a 35 per cent share for electricity in global final energy consumption by 2035. Solar photovoltaics, batteries and distributed generation have developed faster than most forecasts allowed, she noted, so plans have to stay open to revision as costs and technologies move.
+
+Countries start from very different places, Vorwerk continued. In many, the immediate priority is connecting people and making supply reliable and affordable, and reliable energy is the foundation for industrialisation and jobs. In Germany, universal access to affordable, reliable and sustainable energy remains central, including clean cooking and solutions that low-income households can afford. A power system plan can show where a new connection is needed, she argued, but building it requires knowing who will deliver, who will pay and who carries the risk, which is why the Global Coalition for Energy Planning brings planning and finance ministries to the same table.
+
+BMZ supports the transition in around 50 partner countries, she added, and both examples she gave sit inside GET.pro, the European programme financed by the European Union, Germany, Norway, Sweden, the Netherlands, Denmark and Austria. GET.transform connects planning to investment, and GET.invest prepares projects and connects developers to financiers. She closed with the 2004 renewables conference in Bonn, where representatives of 154 countries agreed a programme of action, and the hope that a review from 2036 would find a comparable legacy: stronger planning institutions, transparent and regularly updated plans, and investments delivered.
+
+[FIGURE: OP2.jpg | A minister or head of delegation at the opening]
+
+Norela Constantinescu, deputy director of the IRENA Innovation and Technology Centre, put numbers to the week: almost 800 registrations from 120 countries, close to the agency’s 172 members. She placed the meeting two weeks after COP31, where consensus had not been reached, and identified the electrification pledge as the outcome that matters for planning: IRENA and the International Energy Agency assessed a 35 per cent share for electricity by 2035 as achievable, and 75 countries and more than 150 businesses have since associated themselves with it.
+
+The planning task has changed shape, Constantinescu argued. Wind and solar photovoltaics accounted for 90 per cent of capacity deployed last year, electrification is the most efficient route for using that output, and variability has consequences for grids, flexibility and the end-use sectors where demand is growing. Planners now have to say where demand appears and when, not only how much, which introduces a dynamic that volumes alone cannot capture. She added artificial intelligence and data centres to the list of new loads, and geopolitical uncertainty to the conditions planners work under, and said the practice of planning itself will change as a result.
+
+Two networks carry the work, she said. The Long-Term Energy Scenarios network began at the Clean Energy Ministerial in 2018, is coordinated by IRENA and co-led by Denmark and Germany, and now brings together 55 member countries and partners. The Global Coalition for Energy Planning was launched in 2025 under Brazil’s leadership, with IRENA hosting its secretariat, and has reached 23 members; its regional work has started in Latin America and the Caribbean and in Africa, with the Inter-American Development Bank and the African Development Bank, to connect planning to investment.
+
+[FIGURE: OP3.jpg | Norela Constantinescu, IRENA]
+
+Stefan Mager, head of infrastructure, energy, water and mobility at GIZ, welcomed participants and described a portfolio of 54 projects in more than 50 countries, worth around EUR 1.5 billion and financed mainly by BMZ. GET.transform, which he described as a flagship, connects planning with regulation, market development and implementation, is financed by the European Union, Germany, Norway, the Netherlands, Sweden and Austria, and mobilises more than 200 energy experts in response to requests from partner countries.
+
+He offered three examples: work with the Southern African Power Pool on regional planning that links national priorities to cooperation, an integrated resource plan developed with the National University of Lesotho, and a project with the Peruvian system operator COES that improved generation forecasts for 16 wind and solar plants and fed updated technical rules. Planning, Mager argued, is not a technical exercise but a political one, at the centre of industrial policy and national security, and its job includes avoiding infrastructure that becomes expensive, underused or vulnerable to a changing climate. That requires national ownership, institutions with strong mandates, skilled people and data, and it explains why he described the 35 by 35 goal as an implementation challenge.
+
+Hanne Jersild, chief advisor at the Danish Ministry of Climate, Energy and Utilities, joined online and traced Denmark’s scenario tradition to the oil crises of the 1970s, when the incentive was security of supply at acceptable cost. Long-term planning now underpins Danish energy and climate policy, she said, and long-term modelling sits at the centre of bilateral energy partnerships with more than 20 countries.
+
+On COP31, Jersild reported that the European Union and other progressive countries, including several of the most climate vulnerable, could not support the presidency’s final draft decision text because it did not reflect the urgency or the science. The 35 by 35 initiative stood out on the positive side of the action agenda, she said, while the transition itself needs sustained political commitment and deliberate planning rather than a single decision.
+
+Vanessa Schmidt, senior policy officer at the Federal Ministry for Economic Affairs and Energy, spoke next and noted that the week also opened the seventh International Forum on Long-Term Energy Scenarios for the Clean Energy Transition. Germany’s answer to silo planning is the System Development Strategy, an integrated cross-sectoral view of electricity, gas and hydrogen infrastructure to 2045, built on national long-term scenarios commissioned by the ministry and developed with scientific institutes.
+
+Those scenarios model pathways to climate neutrality under differing assumptions on electrification, flexibility, technology costs and hydrogen imports, Schmidt explained, and function as a strategic stress test rather than a prediction. They identify infrastructure bottlenecks early and inform the electricity grid development plan and the core hydrogen network, and they are published with their assumptions so that policy makers, regulators, industry and civil society work from a shared evidence base. Good scenarios do not end political debate, she said, they raise its quality.
+
+Shikha Bhasin, partnerships manager at the Clean Energy Ministerial, spoke in place of Jean-François Gagné, who had a prior commitment. She described the LTES initiative as one of the founding campaigns of the Clean Energy Ministerial and set out three strands of current work: whole-of-system planning linked to investment, grids planning with ISGAN and CSIRO that extends to regulators, and people-centred transitions concerned with workforce readiness. The 21st Century Power Partnership has established a common national framework across 12 governments, most recently the Philippines, Indonesia and South Korea, and the ministerial’s regional work has concentrated on ASEAN, with a return to Manila the following week. CEM18 will be co-hosted by Germany in Paris next year.
+
+The opening closed with the speakers called back to the stage for a photograph, before the keynote.
+
+---
+
+Reporting note: this account is drawn from the meeting recording and transcript for 1 December 2026. Speaker titles are as introduced on the day. The published programme listed Jean-François Gagné for the Clean Energy Ministerial remarks and Shikha Bhasin spoke in his place. Photographs will be added when the session gallery is released.

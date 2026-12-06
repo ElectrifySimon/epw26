@@ -57,6 +57,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 h1 { font-size: clamp(1.9rem, 3.4vw, 2.4rem); line-height: 1.14; font-weight: 600;
   letter-spacing: -.02em; color: var(--ink); margin: 0 0 12px; text-wrap: balance; }
 .when { margin: 0 0 4px; font-size: 14px; font-weight: 500; letter-spacing: .02em; color: var(--meta); }
+.kicker { margin: 0 0 10px; font-size: 11.5px; font-weight: 700; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--accent); }
 .intro { margin: 18px 0 4px; font-size: 18.5px; line-height: 1.6; color: #12303d; max-width: 62ch; }
 
 .subnav { position: sticky; top: 0; z-index: 30; display: flex; flex-wrap: nowrap;
@@ -84,12 +86,23 @@ h1 { font-size: clamp(1.9rem, 3.4vw, 2.4rem); line-height: 1.14; font-weight: 60
 
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 24px; }
 
-.card { scroll-margin-top: 84px; display: flex; flex-direction: column; border: 1px solid var(--rule-soft);
+/* the two Day 1 entries that came before the sessions: a lede pair, full width,
+   so the opening reads as one block rather than a grid with a hole in it */
+.grid--lede { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+.grid--lede .card { flex-direction: row; align-items: stretch; }
+.grid--lede .card__img { width: 232px; flex: none; aspect-ratio: 1 / 1; }
+.grid--lede .card__body { padding: 20px 26px 22px; }
+.grid--lede .card__title { font-size: 1.12rem; }
+
+.card { scroll-margin-top: 84px; display: flex; flex-direction: column; border: 1px solid #b9cbdb;
   border-radius: 10px; overflow: hidden; background: var(--surface);
+  box-shadow: 0 1px 2px rgb(10 29 40 / .05);
   transition: box-shadow .18s ease, transform .18s ease; }
-.card:hover { box-shadow: 0 10px 30px -18px rgb(10 29 40 / .45); transform: translateY(-2px); }
-.card__img { display: block; width: 100%; aspect-ratio: 1 / 1; }
-.card__img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card:hover { border-color: var(--accent); box-shadow: 0 10px 30px -18px rgb(10 29 40 / .45);
+  transform: translateY(-2px); }
+.card__img { display: block; width: 100%; aspect-ratio: 1 / 1; background: #f2f7fb; }
+.card__img img { width: 100%; height: 100%; object-fit: cover; display: block;
+  outline: 1px solid rgb(1 42 61 / .12); outline-offset: -1px; }
 .card__body { padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
 .card__meta { font-size: 10.5px; font-weight: 600; letter-spacing: .11em;
   text-transform: uppercase; color: var(--meta); }
@@ -102,9 +115,15 @@ h1 { font-size: clamp(1.9rem, 3.4vw, 2.4rem); line-height: 1.14; font-weight: 60
   align-self: flex-start; }
 
 .closing { margin-top: 40px; padding: 26px 28px; border-radius: 10px;
-  background: linear-gradient(180deg, #f4f9fd, #e8f1f8); border: 1px solid var(--rule-soft); }
+  background: linear-gradient(180deg, #f4f9fd, #e8f1f8); border: 1px solid #b9cbdb;
+  display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 26px; align-items: center; }
+.closing__art { display: block; }
+.closing__art img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 8px;
+  border: 1px solid #b9cbdb; background: #f2f7fb; }
 .closing h2 { margin: 0 0 8px; font-size: 1.2rem; color: var(--ink); font-weight: 600; letter-spacing: -.01em; }
 .closing p { margin: 0 0 12px; font-size: 15px; color: var(--small); max-width: 70ch; }
+@media (max-width: 720px) { .closing { grid-template-columns: minmax(0, 1fr); }
+  .closing__art { width: 148px; } }
 
 footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--rule);
   font-size: 14px; line-height: 1.8; color: var(--body); }
@@ -114,12 +133,15 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
 
 @media (max-width: 1120px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid--lede { grid-template-columns: minmax(0, 1fr); }
   .subnav { flex-wrap: wrap; }
   .pills { flex-wrap: wrap; overflow: visible; }
   .jump { margin-left: 0; width: 100%; }
 }
 @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
 @media (max-width: 720px) {
+  .grid--lede .card { flex-direction: column; }
+  .grid--lede .card__img { width: 100%; }
   body { background: var(--surface); }
   .page { margin: 0; border: 0; border-radius: 0; box-shadow: none; padding: 40px 22px 32px; }
   .brandbar { margin: -40px -22px 32px; padding: 14px 22px; }
@@ -130,12 +152,25 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
   .pills::-webkit-scrollbar { display: none; }
   .jump { margin-left: 0; width: 100%; }
   .jump label { flex: none; }
-  .pill { padding: 7px 11px; font-size: 10.5px; letter-spacing: .06em; }
+  .pill { padding: 6px 8px; font-size: 10px; letter-spacing: .03em; }
+  .pills { gap: 5px; }
   .pill__date { display: none; }
+  .pill__extra { display: none; }
+  .contents__day { display: block; min-width: 0; }
   .subnav { gap: 6px; }
-  .jump select { flex: 1; max-width: none; }
+  .jump select { flex: 1 1 0; min-width: 0; max-width: none; }
   footer .label { display: block; min-width: 0; margin-bottom: 2px; }
 }
+.contents { margin: 30px 0 6px; padding: 20px 22px; border: 1px solid var(--rule-soft);
+  border-left: 3px solid var(--accent); border-radius: 8px; background: #f8fbfe; }
+.contents__head { margin: 0 0 10px; font-size: 11px; font-weight: 700; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--accent-deep); }
+.contents__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.contents__list li { font-size: 14px; line-height: 1.7; color: var(--small); }
+.contents__day { display: inline-block; min-width: 3.6rem; font-weight: 600; color: var(--ink); }
+.about { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--rule); }
+.about h2 { margin: 0 0 8px; font-size: 1rem; font-weight: 600; color: var(--ink); }
+.about p { margin: 0 0 8px; font-size: 14px; line-height: 1.7; color: #40525f; max-width: 72ch; }
 </style>
 </head>
 <body>
@@ -149,34 +184,43 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
   </span>
 </header>
 
+<p class="kicker">IRENA and GET.transform</p>
+<h1>Proceedings of Energy Planning Week 2026</h1>
+<p class="when">1 to 4 December 2026 | Bonn, Germany | 20 reports</p>
+<p class="intro">Twenty reports from the GIZ Campus Forum in Bonn, in the order the programme ran: the opening, the keynote, seventeen sessions and the closing remarks. Each entry records the institutions that convened it, what the discussion established, and what it left open.</p>
 <nav class="subnav" aria-label="Jump to a day or session">
-  <span class="pills"><a class="pill" href="#day-1"><span class="pill__day">Day 1</span><span class="pill__date"> · Tue 1 Dec</span></a>
-  <a class="pill" href="#day-2"><span class="pill__day">Day 2</span><span class="pill__date"> · Wed 2 Dec</span></a>
-  <a class="pill" href="#day-3"><span class="pill__day">Day 3</span><span class="pill__date"> · Thu 3 Dec</span></a>
-  <a class="pill" href="#day-4"><span class="pill__day">Day 4</span><span class="pill__date"> · Fri 4 Dec</span></a></span>
+  <span class="pills"><a class="pill" href="#opening-section"><span class="pill__day">Opening<span class="pill__extra"> &amp; keynote</span></span><span class="pill__date"></span></a>
+  <a class="pill" href="#day-1"><span class="pill__day">Day 1</span><span class="pill__date"> · 1 Dec</span></a>
+  <a class="pill" href="#day-2"><span class="pill__day">Day 2</span><span class="pill__date"> · 2 Dec</span></a>
+  <a class="pill" href="#day-3"><span class="pill__day">Day 3</span><span class="pill__date"> · 3 Dec</span></a>
+  <a class="pill" href="#day-4"><span class="pill__day">Day 4</span><span class="pill__date"> · 4 Dec</span></a></span>
   <span class="jump"><label for="sessionjump">Jump to session</label>
   <select id="sessionjump">
     <option value="">Choose a session</option>
-    <optgroup label="Day 1 · Tue 1 Dec">
+    <optgroup label="Day 1, opening and keynote">
+      <option value="#opening">Welcome remarks and introductory presentations</option>
+      <option value="#keynote">Keynote | The future of energy in a radical age</option>
+    </optgroup>
+    <optgroup label="Day 1 · 1 December">
       <option value="#session1">Session 1 | Electrification and the outcomes of COP31</option>
       <option value="#session2">Session 2 | Building planning ecosystems that survive political cycles</option>
       <option value="#session3">Session 3 | Data governance, sharing and quality assurance</option>
     </optgroup>
-    <optgroup label="Day 2 · Wed 2 Dec">
+    <optgroup label="Day 2 · 2 December">
       <option value="#impact">Impact session | Brazil&#x27;s national energy plan and the LTES Network</option>
       <option value="#session4">Session 4 | Planning under geopolitical uncertainty</option>
       <option value="#lunch">Lunch session | Machine learning and artificial intelligence for planning</option>
       <option value="#session5">Session 5 | Climate risks and adaptation in national energy scenarios</option>
       <option value="#session6">Session 6 | Transformative methods, transformative scenarios</option>
     </optgroup>
-    <optgroup label="Day 3 · Thu 3 Dec">
+    <optgroup label="Day 3 · 3 December">
       <option value="#session7">Session 7 | From energy planning to investment decisions: power utilities</option>
       <option value="#session8">Session 8 | Planning the transition away from fossil fuels</option>
       <option value="#wlunch">Working lunch | Planning for universal access</option>
       <option value="#session9">Session 9 | From plans to delivery: enabling energy markets</option>
       <option value="#session10">Session 10 | Country cases: when planning meets the market</option>
     </optgroup>
-    <optgroup label="Day 4 · Fri 4 Dec">
+    <optgroup label="Day 4 · 4 December">
       <option value="#msp">Coffee session | The sea needs a clearer ask</option>
       <option value="#dd1">Deep Dive 1 | Data centres outrun the planning that must serve them</option>
       <option value="#dd2">Deep Dive 2 | Grid capacity and flexibility must be planned together</option>
@@ -188,17 +232,43 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
   </select></span>
 </nav>
 
-<h1>Energy Planning Week 2026</h1>
-<p class="when">1 to 4 December 2026 | Bonn, Germany</p>
-<p class="intro">Seventeen sessions on how long-term energy scenarios become policy, investment and delivery, reported from the GIZ Campus Forum in Bonn. Each entry carries the session card, the institutions that convened it, and what the discussion concluded.</p>
-<h2 class="dayhead" id="day-1">Day 1 · Tuesday 1 December</h2>
+<nav class="contents" aria-label="Contents">
+  <h2 class="contents__head">Contents</h2>
+  <ol class="contents__list">
+    <li><span class="contents__day">Day 1</span> <a href="#opening">Welcome remarks</a> · <a href="#keynote">Keynote</a> · <a href="#session1">Session 1</a> · <a href="#session2">Session 2</a> · <a href="#session3">Session 3</a></li>
+    <li><span class="contents__day">Day 2</span> <a href="#impact">Impact session</a> · <a href="#session4">Session 4</a> · <a href="#lunch">Lunch session</a> · <a href="#session5">Session 5</a> · <a href="#session6">Session 6</a></li>
+    <li><span class="contents__day">Day 3</span> <a href="#session7">Session 7</a> · <a href="#session8">Session 8</a> · <a href="#wlunch">Working lunch</a> · <a href="#session9">Session 9</a> · <a href="#session10">Session 10</a></li>
+    <li><span class="contents__day">Day 4</span> <a href="#msp">Coffee session</a> · <a href="#dd1">Deep Dive 1</a> · <a href="#dd2">Deep Dive 2</a> · <a href="#dd3">Deep Dive 3</a> · <a href="#closing">Closing remarks</a></li>
+  </ol>
+</nav>
+
+<h2 class="dayhead" id="opening-section">Day 1, opening and keynote · Tuesday 1 December</h2>
+<div class="grid grid--lede"><a class="card" id="opening" href="opening/">
+  <span class="card__img"><img src="assets/cards/opening.jpg" alt="Session card: Welcome remarks and introductory presentations" loading="lazy" width="1200" height="1200"></span>
+  <span class="card__body">
+    <span class="card__meta">Opening · 09:00 to 09:45</span>
+    <span class="card__title">Welcome remarks: the week opens on an implementation agenda</span>
+    <span class="card__host">Convened by IRENA and GET.transform</span>
+    <span class="card__text">The week opened with five speakers setting out the conditions the sessions would test. Germany&#x27;s renewables record, IRENA&#x27;s assessment behind the 35 by 35 pledge, GIZ&#x27;s planning portfolio, Denmark&#x27;s scenario tradition and the Clean Energy Ministerial&#x27;s account of the delivery gap framed four days of work.</span>
+    <span class="card__go">Read the report</span>
+  </span>
+</a><a class="card" id="keynote" href="keynote/">
+  <span class="card__img"><img src="assets/cards/keynote.jpg" alt="Session card: The future of energy in a radical age" loading="lazy" width="1200" height="1200"></span>
+  <span class="card__body">
+    <span class="card__meta">Keynote · 09:45 to 10:25</span>
+    <span class="card__title">The future of energy in a radical age</span>
+    <span class="card__host">Keynote: Prof. Maarten Hajer, Utrecht University</span>
+    <span class="card__text">Prof. Maarten Hajer argued that environmental politics as practised cannot deliver the transition it promises, that negative emissions function as magical thinking, and that modellers who exclude radical futures leave the field to geoengineering. North Sea offshore wind and South African rooftop solar carried his account of where persuasion actually happens.</span>
+    <span class="card__go">Read the report</span>
+  </span>
+</a></div><h2 class="dayhead" id="day-1">Day 1 · Tuesday 1 December</h2>
 <div class="grid"><a class="card" id="session1" href="session1/">
   <span class="card__img"><img src="assets/cards/session1.jpg" alt="Session card: Electrification and the outcomes of COP31" loading="lazy" width="1200" height="1200"></span>
   <span class="card__body">
     <span class="card__meta">Session 1 · 10:25 to 12:00</span>
     <span class="card__title">Electrification and the outcomes of COP31</span>
     <span class="card__host">Co-host: UNFCCC secretariat</span>
-    <span class="card__text">The COP31 outcome fixes electrification as the organising goal, and the session examined what national scenarios must now represent: faster demand growth, grid and flexibility constraints, and the climate record against which those assumptions will be tested.</span>
+    <span class="card__text">The first session examined what the COP31 outcome requires of long-term scenarios. Panellists agreed that inputs and assumptions decide what a model can say, that transport dominated the debate, and that a gap persists between scenario output and the decisions institutions must take, closed only where ministries adopt the work as their own.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a><a class="card" id="session2" href="session2/">
@@ -207,7 +277,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Session 2 · 12:30 to 14:15</span>
     <span class="card__title">Building planning ecosystems that survive political cycles</span>
     <span class="card__host">Co-host: Energy Modelling Hub and Natural Resources Canada</span>
-    <span class="card__text">Continuity in planning rests less on the plan than on the institutions that produce it. Cases from Canada, Germany and Uruguay showed that legal anchors, cross-party support and open data carry analytical capacity through a change of government.</span>
+    <span class="card__text">Cases from Canada, Germany and Uruguay examined how analytical capacity survives a change of government. The session concluded that a technically sound model can be unimplementable and a political solution without analysis fragile, and that the durable arrangement sits between the two, built on legal anchors, open data and broad engagement.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a><a class="card" id="session3" href="session3/">
@@ -216,7 +286,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Session 3 · 15:45 to 17:30</span>
     <span class="card__title">Data governance, sharing and quality assurance</span>
     <span class="card__host">Co-host: European Commission, Directorate-General for Energy</span>
-    <span class="card__text">A scenario is only as credible as the data behind it. The session set out what quality assurance, ownership and sharing rules must look like if models are to survive updating, and announced an IRENA work stream on artificial intelligence and digitalisation.</span>
+    <span class="card__text">The session treated data as the constraint on credible scenarios. Discussion covered ownership, licensing and quality assurance, with disagreement over how far granularity should reach and how investment data can be reconciled with technology detail. IRENA announced a work stream on artificial intelligence and digitalisation in the power sector.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a></div><h2 class="dayhead" id="day-2">Day 2 · Wednesday 2 December</h2>
@@ -226,7 +296,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Impact session · 09:15 to 10:00</span>
     <span class="card__title">Brazil&#x27;s national energy plan and the LTES Network</span>
     <span class="card__host">Convened by IRENA and GET.transform</span>
-    <span class="card__text">Brazil&#x27;s ten-year expansion plan was presented as a working example of a national plan with a modelling network behind it, covering demand, hydro and non-hydro renewables, and the institutional routine that keeps the plan current between editions.</span>
+    <span class="card__text">Brazil&#x27;s ten-year expansion plan and the PNE 2055 were presented as instruments of state. The session traced how a national plan becomes the technical reference for a transition plan, an action plan with responsibilities and timelines, and described the network arrangements that keep the analysis current between editions.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a><a class="card" id="session4" href="session4/">
@@ -235,7 +305,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Session 4 · 10:30 to 12:15</span>
     <span class="card__title">Planning under geopolitical uncertainty</span>
     <span class="card__host">Co-host: World Energy Council</span>
-    <span class="card__text">Shocks now arrive faster than plans are revised. Planners from Kenya, Spain and Panama described how they absorb fuel price movements, supply chain disruption and security priorities, and where the time, security and industrial dimensions of a plan conflict.</span>
+    <span class="card__text">Planners from Kenya, Spain and Panama described absorbing fuel price shocks, supply chain disruption and security priorities inside a planning cycle. The session separated a time dimension from a security and an industrial one, and closed on the argument that a country needs the practice of planning more than a single plan.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a><a class="card" id="lunch" href="lunch/">
@@ -244,7 +314,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Lunch session · 12:15 to 13:30</span>
     <span class="card__title">Machine learning and artificial intelligence for planning</span>
     <span class="card__host">Convened by IRENA and GET.transform</span>
-    <span class="card__text">The lunch session separated what artificial intelligence already does in planning offices from what is claimed for it, with demonstrations of demand forecasting, model translation and data cleaning, and a caution about outputs that read as confident without being verifiable.</span>
+    <span class="card__text">Seven speakers separated what machine learning already performs in planning offices from what is claimed for it. Demonstrations covered demand forecasting, model translation and data cleaning, and the discussion closed on the risk of confident outputs that cannot be verified, and on models trained on a past that no longer describes the climate.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a><a class="card" id="session5" href="session5/">
@@ -253,7 +323,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Session 5 · 13:30 to 15:15</span>
     <span class="card__title">Climate risks and adaptation in national energy scenarios</span>
     <span class="card__host">Convened by IRENA and GET.transform</span>
-    <span class="card__text">Adaptation changes what a plan must supply and what a system can physically deliver. The session paired research on climate projections with country cases, and asked whether standards built on the recent record still describe the climate the assets will face.</span>
+    <span class="card__text">The session paired research on climate projections with country cases, asking how adaptation changes what a system must supply and deliver. A speaker conceded that a standard built on fifteen years of record may not describe the climate assets will face, and institutions were urged to remain receptive to events they cannot yet price.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a><a class="card" id="session6" href="session6/">
@@ -262,7 +332,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Session 6 · 15:45 to 17:30</span>
     <span class="card__title">Transformative methods, transformative scenarios</span>
     <span class="card__host">Convened by IRENA and GET.transform</span>
-    <span class="card__text">Where classical optimisation assumes a stable world, the session tested methods that do not. Four research presentations and a panel took up uncertainty, behaviour and equity, and closed on the distance between a credible scenario and a signed investment decision.</span>
+    <span class="card__text">Four research presentations and a panel tested methods that do not assume a stable world, covering uncertainty, behaviour and equity. The session closed on its own estimate of a 0.7 per cent gain in world product from decarbonisation against current plans, and on the distance between a credible scenario and a signed investment decision.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a></div><h2 class="dayhead" id="day-3">Day 3 · Thursday 3 December</h2>
@@ -272,7 +342,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Session 7 · 09:30 to 11:00</span>
     <span class="card__title">From energy planning to investment decisions: power utilities</span>
     <span class="card__host">Co-host: World Bank</span>
-    <span class="card__text">Utilities sit where a plan becomes a purchase. The session examined the instruments that give a plan legal weight, the institutions that must own it, and how regulation and procurement translate a scenario into an investment decision.</span>
+    <span class="card__text">Utilities sit where a plan becomes a purchase. The session examined the instruments that give a plan legal weight, the institutions that must own it, and the separation of technical analysis from political approval, with cases showing how regulation and procurement carry a scenario into an investment decision.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a><a class="card" id="session8" href="session8/">
@@ -281,7 +351,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Session 8 · 11:30 to 13:00</span>
     <span class="card__title">Planning the transition away from fossil fuels</span>
     <span class="card__host">Co-host: Ministry for the Ecological Transition and the Demographic Challenge, Spain</span>
-    <span class="card__text">Pledges to move away from fossil fuels meet the machinery that would deliver them. Four national starting points showed how different the constraints are, and how much of the task falls to sequencing, compensation and the credibility of the end date.</span>
+    <span class="card__text">Four national starting points framed the distance between a pledge to leave fossil fuels and the machinery that delivers it. The session weighed sequencing, compensation and the credibility of an end date, and closed with an invitation to use the COP30 presidency roadmap as a self-assessment method for reading actors, levers and barriers.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a><a class="card" id="wlunch" href="wlunch/">
@@ -290,7 +360,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Working lunch · 13:00 to 14:30</span>
     <span class="card__title">Planning for universal access</span>
     <span class="card__host">Convened by IRENA and GET.transform</span>
-    <span class="card__text">Access targets stall less on strategy than on the last mile. Cases from Kenya, Bhutan, Lesotho and Eswatini, with VITO, GIZ, VIDA and the European Bank for Reconstruction and Development, pointed to household level data, finance that accepts a social return, and delivery treated as a discipline of its own.</span>
+    <span class="card__text">The working lunch examined why access targets stall at the last mile. Cases from Kenya, Bhutan, Lesotho and Eswatini, with VITO, GIZ, VIDA and the European Bank for Reconstruction and Development, pointed to household level data, finance willing to accept a social return, and delivery treated as a discipline in its own right.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a><a class="card" id="session9" href="session9/">
@@ -299,7 +369,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Session 9 · 14:30 to 15:45</span>
     <span class="card__title">From plans to delivery: enabling energy markets</span>
     <span class="card__host">Convened by IRENA and GET.transform</span>
-    <span class="card__text">Demand forecasts have missed badly, and the session asked what that does to investment. The panel argued that credibility rather than accuracy is what investors price: coherence across documents, honesty about what will not be delivered, and predictable procurement.</span>
+    <span class="card__text">Demand forecasts have missed badly, and the session asked what that means for investment. The panel&#x27;s answer was that investors price credibility rather than accuracy: coherence across documents, honesty about what will not be delivered, and predictable procurement. Closing contributions called for harmonisation and attention to cheap electric technologies the models missed.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a><a class="card" id="session10" href="session10/">
@@ -308,7 +378,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Session 10 · 16:15 to 17:45</span>
     <span class="card__title">Country cases: when planning meets the market</span>
     <span class="card__host">Convened by IRENA and GET.transform</span>
-    <span class="card__text">Five planners described what happens when a plan meets a market that moves first. Clear governance, predictable procurement and adaptable frameworks recurred as the conditions that turn a plan into a bankable project, whether the pressure came from regional integration or from distributed generation.</span>
+    <span class="card__text">Five planners described what happens when a plan meets a market that moves first. Clear governance, predictable procurement and adaptable frameworks recurred as the conditions that turn a plan into a bankable project, whether the pressure came from African regional integration or from distributed generation and peak demand in Pakistan.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a></div><h2 class="dayhead" id="day-4">Day 4 · Friday 4 December</h2>
@@ -318,7 +388,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Coffee session · 08:15 to 09:00</span>
     <span class="card__title">The sea needs a clearer ask</span>
     <span class="card__host">Convened by IRENA and GET.transform</span>
-    <span class="card__text">Marine spatial planning and long-term energy planning answer different questions about the same sea. The session examined how offshore wind targets, fisheries, shipping and nature protection can be sequenced, and what each process needs to know from the other.</span>
+    <span class="card__text">The session asked what marine spatial planning and long-term energy planning need from each other. Speakers traced offshore wind targets against fisheries, shipping and nature protection, with Ireland&#x27;s plan-led approach, European network planning and Chile&#x27;s earlier-stage market showing how the sequence of decisions differs by jurisdiction.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a><a class="card" id="dd1" href="dd1/">
@@ -327,7 +397,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Deep Dive 1 · 09:00 to 10:00</span>
     <span class="card__title">Data centres outrun the planning that must serve them</span>
     <span class="card__host">Convened by IRENA and GET.transform</span>
-    <span class="card__text">Data centres are among the fastest-growing loads on power systems. The session weighed demand projections against connection queues and local grid limits, and concluded that the uncertainty crosses too many thresholds for a single planning assumption to hold.</span>
+    <span class="card__text">Data centres are among the fastest-growing loads on power systems. The session set demand projections against connection queues and local grid limits, and closed without synthesis, on the moderator&#x27;s view that the uncertainty crosses too many thresholds for a single planning assumption to hold and that the discussion had opened rather than settled the question.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a><a class="card" id="dd2" href="dd2/">
@@ -336,7 +406,7 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Deep Dive 2 · 10:00 to 11:00</span>
     <span class="card__title">Grid capacity and flexibility must be planned together</span>
     <span class="card__host">Co-host: Green Grids Initiative</span>
-    <span class="card__text">Grid capacity and flexibility are planned on different clocks. The session examined why the sequence of generation first and networks afterwards no longer holds, and what distribution networks, storage and demand response require from a plan that must now anticipate both.</span>
+    <span class="card__text">The session examined why generation first and networks afterwards no longer holds. Cases from ISGAN, Chile and Bolivia showed flexibility, storage and distribution networks planned against different clocks, and closed on the argument that good plans on paper must give way to implementation and realistic planning of future networks.</span>
     <span class="card__go">Read the report</span>
   </span>
 </a><a class="card" id="dd3" href="dd3/">
@@ -345,13 +415,23 @@ footer .label { display: inline-block; min-width: 10.5rem; font-size: 11px;
     <span class="card__meta">Deep Dive 3 · 11:30 to 13:00</span>
     <span class="card__title">Regional plans find the cheapest power, but nobody can compel the wires</span>
     <span class="card__host">Co-host: African Union Commission</span>
-    <span class="card__text">Regional planning identifies the cheapest generation, while interconnection depends on political consent. Panels from Africa, Asia, Europe and Latin America showed how pooling works where institutions can require it, and stalls where they can only advise.</span>
+    <span class="card__text">Panels from Africa, Asia, Europe and Latin America showed regional planning identifying the cheapest generation while interconnection depends on political consent. A challenge from the floor noted that Asia has no continental grid, only sub regional arrangements, and the chair closed on compromise, mutual understanding and the benefits of integration where institutions can require it.</span>
     <span class="card__go">Read the report</span>
   </span>
-</a></div><div class="closing" id="closing">
-  <h2>Closing remarks: rebuild energy planning, do not abandon it</h2>
-  <p>Ricardo Gorini, head of IRENA&#x27;s Energy and Socioeconomic Outlooks team, closed the week by arguing that the planning practice built over the past decade is finished, and that what replaces it must be rebuilt around governance, consumers, capital and regional cooperation rather than defended.</p>
-  <a class="card__go" href="closing/">Read the closing remarks</a>
+</a></div><div class="about">
+  <h2>About these proceedings</h2>
+  <p>Twenty reports compiled from the session recordings and transcripts of Energy Planning Week 2026, held at the GIZ Campus Forum in Bonn from 1 to 4 December 2026 and convened by IRENA and GET.transform.</p>
+  <p>Quotations are as spoken, lightly edited to remove filler and false starts. Speaker names and titles follow the published programme where the recording differs. Where a session ran short or a speaker did not appear as programmed, the report says so.</p>
+  <p>Cite as: Energy Planning Week 2026, Proceedings, IRENA and GET.transform, Bonn, 1 to 4 December 2026.</p>
+</div>
+
+<div class="closing" id="closing">
+  <a class="closing__art" href="closing/"><img src="assets/cards/closing.jpg" alt="Session card: Closing remarks" width="1200" height="1200" loading="lazy"></a>
+  <div>
+    <h2>Closing remarks: rebuild energy planning, do not abandon it</h2>
+    <p>Ricardo Gorini, head of IRENA&#x27;s Energy and Socioeconomic Outlooks team, closed the week by arguing that the planning practice built over the past decade is finished, and that what replaces it must be rebuilt around governance, consumers, capital and regional cooperation rather than defended.</p>
+    <a class="card__go" href="closing/">Read the closing remarks</a>
+  </div>
 </div>
 
 <footer>
