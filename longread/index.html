@@ -78,18 +78,36 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 .act-num{font-size:44px;font-weight:750;letter-spacing:-.03em;color:#cbd5e1;line-height:1;margin:0 0 8px}
 .act-kicker{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);font-weight:650;margin:0}
 .act-body{min-width:0}
-.topicpills{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 24px}
-.tpill{display:inline-block;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;
-  color:var(--muted);font-size:11px;font-weight:650;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;
-  transition:border-color .15s,color .15s,background .15s,transform .12s}
-.tpill:hover{border-color:var(--blue);color:var(--blue-deep);background:#f2f8fc;text-decoration:none;transform:translateY(-1px)}
+.topicpills{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 26px}
+.tpill{display:inline-flex;align-items:stretch;border:1px solid #dbe5ee;border-radius:9px;overflow:hidden;
+  background:#fff;color:#2f4657;font-size:12.5px;font-weight:550;white-space:nowrap;
+  box-shadow:0 1px 0 rgba(15,23,42,.03);
+  transition:border-color .16s,box-shadow .16s,transform .12s}
+.tpill:hover{text-decoration:none;border-color:#a8cfe4;transform:translateY(-1px);
+  box-shadow:0 10px 22px -18px rgba(9,73,107,.9)}
+.tpill__k{padding:7px 9px 7px 11px;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;
+  font-weight:750;display:flex;align-items:center;border-right:1px solid #e6eef5;background:#f4f9fc;color:#5b7c92}
+.tpill__t{padding:7px 13px 7px 11px;display:flex;align-items:center;color:#2b4557;font-weight:550}
+.tpill--sess .tpill__k{background:#eef7fc;color:#0a6b95}
+.tpill--dd .tpill__k{background:#edf9f9;color:#0b7c7f}
+.tpill--imp .tpill__k{background:#fdf8e7;color:#8a6d10}
+.tpill--cls .tpill__k{background:#f3f5f8;color:#4c5f70}
+.tpill:hover .tpill__t{color:#063f5c}
+.tpill:hover .tpill__k{background:#e6f3fa}
 .act-body h2{font-size:clamp(26px,2.45vw,34px);font-weight:700;line-height:1.15;margin:0 0 14px;max-width:25ch;text-wrap:balance}
 .act-lead{font-size:19.5px;color:var(--ink);line-height:1.55;margin:0 0 22px;max-width:60ch}
 .act-body p{max-width:68ch}
-.act-body table{width:100%;border-collapse:collapse;font-size:14.5px;margin:26px 0 30px;max-width:68ch}
-.act-body th,.act-body td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-.act-body th{font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:650}
-.act-body caption{caption-side:top;text-align:left;font-size:12.5px;color:var(--muted);padding-bottom:8px}
+.act-body table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;margin:28px 0 32px;max-width:70ch;
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  box-shadow:0 1px 2px rgba(15,23,42,.04),0 16px 34px -30px rgba(15,23,42,.5)}
+.act-body thead th{background:#f6fafd;border-bottom:1px solid var(--line);color:#5d7284;
+  font-size:10px;letter-spacing:.11em;text-transform:uppercase;font-weight:700;padding:12px 14px;white-space:nowrap}
+.act-body td{padding:12px 14px;border-bottom:1px solid #eef3f8;color:#31485a;vertical-align:top;line-height:1.45}
+.act-body tbody tr:last-child td{border-bottom:0}
+.act-body tbody tr:hover td{background:#f8fcff}
+.act-body td:first-child{color:var(--ink);font-weight:600}
+.act-body td:not(:first-child){font-variant-numeric:tabular-nums}
+.act-body caption{caption-side:top;text-align:left;font-size:12.5px;color:var(--muted);padding-bottom:9px}
 blockquote{margin:30px 0;padding:2px 0 2px 20px;border-left:3px solid var(--accent);font-size:21px;line-height:1.45;
   color:var(--ink);max-width:56ch}
 
@@ -99,8 +117,10 @@ blockquote{margin:30px 0;padding:2px 0 2px 20px;border-left:3px solid var(--acce
 .fig-title{font-size:16.5px;font-weight:700;color:#000;line-height:1.32;letter-spacing:-.012em;margin:0 0 4px;max-width:66ch}
 .fig-unit{font-size:12.5px;color:#475569;margin:0 0 12px;max-width:80ch}
 .plot{width:100%;height:340px}
-.fig-source{font-size:11px;line-height:1.45;color:var(--muted);margin:10px 0 0;padding-top:9px;
-  border-top:1px solid color-mix(in srgb,var(--line) 65%,transparent);max-width:80ch}
+.fig-source{font-size:11px;line-height:1.5;color:var(--muted);margin:10px 0 0;padding-top:10px;
+  border-top:1px solid color-mix(in srgb,var(--line) 70%,transparent);max-width:80ch}
+.src-tag{display:inline-block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;
+  color:#7a8b99;margin-right:7px;vertical-align:1px}
 
 .closing{background:var(--dark);color:#c7d3e2;margin-top:66px;padding:66px 0 60px;position:relative;overflow:hidden}
 .closing::after{content:"";position:absolute;right:-8%;bottom:-45%;width:760px;height:520px;
@@ -110,8 +130,21 @@ blockquote{margin:30px 0;padding:2px 0 2px 20px;border-left:3px solid var(--acce
 .closing h2{color:#fff;font-size:clamp(28px,3vw,40px);max-width:24ch;margin-bottom:16px}
 .closing p{color:#b9c7d8;max-width:62ch}
 .closing .sig{margin:26px 0 0;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;color:#6f8299}
-footer.site-foot{padding:26px 0 46px;font-size:12.5px;color:var(--muted);background:#eef2f6;border-top:1px solid var(--line)}
-footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer.site-foot{background:#0b1220;color:#9fb3c8;padding:40px 0 44px;position:relative;overflow:hidden}
+footer.site-foot::before{content:"";position:absolute;left:-6%;top:-60%;width:620px;height:420px;
+  background:radial-gradient(closest-side,rgba(0,115,171,.22),transparent 72%);pointer-events:none}
+footer.site-foot .foot-in{position:relative;display:flex;align-items:center;justify-content:space-between;
+  gap:20px;flex-wrap:wrap}
+.foot-brand{display:flex;align-items:center;gap:13px;color:#fff}
+.foot-brand:hover{text-decoration:none}
+.foot-brand__text{display:flex;flex-direction:column;line-height:1.15}
+.foot-brand__text b{font-size:17px;font-weight:700;letter-spacing:-.015em;color:#fff}
+.foot-brand__text span{font-size:12.5px;color:#8ea4ba}
+.foot-cta{display:inline-flex;align-items:center;gap:9px;padding:11px 17px;border-radius:10px;
+  border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:#e7eff7;
+  font-size:13.5px;font-weight:600;transition:background .16s,border-color .16s,transform .12s}
+.foot-cta:hover{background:rgba(0,115,171,.24);border-color:rgba(126,196,231,.5);text-decoration:none;transform:translateY(-1px)}
+.foot-cta svg{width:16px;height:16px}
 
 @media (max-width:980px){
   .hero-grid{grid-template-columns:1fr;gap:32px}
@@ -175,7 +208,7 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
     <div class="act-body">
 <h2>The plan is not the price</h2>
   <p class="act-lead">A ten billion dollar plan becomes sixteen, twenty five or thirty three billion depending on where it is built. The gap is not steel.</p>
-      <div class="topicpills"><a class="tpill" href="../session7/">Session 7 · from plans to investment</a><a class="tpill" href="../session10/">Session 10 · country cases</a><a class="tpill" href="../impact/">Brazil plan and LTES</a></div>
+      <div class="topicpills"><a class="tpill tpill--sess" href="../session7/"><span class="tpill__k">Session 7</span><span class="tpill__t">from plans to investment</span></a><a class="tpill tpill--sess" href="../session10/"><span class="tpill__k">Session 10</span><span class="tpill__t">country cases</span></a><a class="tpill tpill--imp" href="../impact/"><span class="tpill__k">Impact</span><span class="tpill__t">Brazil plan and LTES</span></a></div>
 
   <p class="lede">In Bonn, a speaker put a number on something planners feel and rarely cost. A USD 10 billion plan does not cost USD 10 billion everywhere. In a high income country it costs 16. In a middle income country, 25. In a low income country, 33. Same plan, same projects, three prices.</p>
 
@@ -190,7 +223,7 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
     <p class="fig-title">The same plant costs 54 dollars a megawatt hour at Indian cost of capital and 65 at Brazilian, on identical equipment and the same sun.</p>
     <p class="fig-unit">Levelised cost of electricity (USD per megawatt hour) against weighted average cost of capital (%), 50 to 100 MW solar, 2021 bands.</p>
     <div id="fig1" class="plot"></div>
-    <p class="fig-source">Cost of capital: IEA Cost of Capital Observatory, indicative WACC survey, 2021. Levelised cost: author's model, 800 USD/kW, 22% capacity factor, 20 years, 12 USD/kW-year operating cost.</p>
+    <p class="fig-source"><span class="src-tag">Source</span>Cost of capital: IEA Cost of Capital Observatory, indicative WACC survey, 2021. Levelised cost: author's model, 800 USD/kW, 22% capacity factor, 20 years, 12 USD/kW-year operating cost.</p>
   </figure>
 
   <p>That is the arithmetic inside the multiplier the room threw out. It is also why a plan's cost table is a weaker document than it looks. The table prices projects at a point estimate of capital cost. The number that decides whether the plan is affordable is a range, published by someone else, revised each year, and outside the ministry's control.</p>
@@ -210,7 +243,7 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
     <div class="act-body">
 <h2>The queue is not a pipeline</h2>
   <p class="act-lead">Two thousand gigawatts are waiting to connect somewhere in the world. In the one market that counts what happened, one project in eight got built.</p>
-      <div class="topicpills"><a class="tpill" href="../dd3/">Deep dive 3 · regional plans and wires</a><a class="tpill" href="../dd2/">Deep dive 2 · grid and flexibility</a><a class="tpill" href="../session9/">Session 9 · markets for delivery</a></div>
+      <div class="topicpills"><a class="tpill tpill--dd" href="../dd3/"><span class="tpill__k">Deep dive 3</span><span class="tpill__t">regional plans and wires</span></a><a class="tpill tpill--dd" href="../dd2/"><span class="tpill__k">Deep dive 2</span><span class="tpill__t">grid and flexibility</span></a><a class="tpill tpill--sess" href="../session9/"><span class="tpill__k">Session 9</span><span class="tpill__t">markets for delivery</span></a></div>
 
   <p class="lede">The most useful sentence in the grid sessions was a comparison of two numbers that rarely appear together. Poland's connection queue, somewhere between 150 and 200 gigawatts before a regulation changed, fell to about 10 gigawatts after it. Nothing was built in between. The queue was never a forecast of steel.</p>
 
@@ -225,7 +258,7 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
     <p class="fig-title">One project in eight that asked to connect since 2000 was built, so a queue is a stock of intentions rather than a pipeline.</p>
     <p class="fig-unit">Share of capacity by outcome (%), all interconnection requests 2000 to 2020, United States, as of end 2025.</p>
     <div id="fig2" class="plot"></div>
-    <p class="fig-source">Lawrence Berkeley National Laboratory, Queued Up, 2026 edition, US interconnection data through 2025. Published shares sum to 98 per cent.</p>
+    <p class="fig-source"><span class="src-tag">Source</span>Lawrence Berkeley National Laboratory, Queued Up, 2026 edition, US interconnection data through 2025. Published shares sum to 98 per cent.</p>
   </figure>
 
   <p>Read that as a planning instrument and the consequence is immediate. A queue is a stock of intentions, and the conversion rate is the only number that turns intentions into capacity. Poland's reform is the natural experiment: change the rules and the queue collapses toward the projects that can actually be financed. Chile is the other side of the same coin. It curtailed 6,084 gigawatt hours of wind and solar in 2025, up 7.8 per cent on the year, while batteries doubled to 2,071 megawatts by March 2026. The generation exists. The wires and the storage did not arrive in the same order.</p>
@@ -243,7 +276,7 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
     <div class="act-body">
 <h2>Every forecast is a bet</h2>
   <p class="act-lead">The week said forecasts fail. The record says they are accurate to within a few per cent at one year, and the failures are structural, not statistical.</p>
-      <div class="topicpills"><a class="tpill" href="../session3/">Session 3 · data governance and quality</a><a class="tpill" href="../session4/">Session 4 · geopolitical uncertainty</a><a class="tpill" href="../session6/">Session 6 · methods</a></div>
+      <div class="topicpills"><a class="tpill tpill--sess" href="../session3/"><span class="tpill__k">Session 3</span><span class="tpill__t">data governance and quality</span></a><a class="tpill tpill--sess" href="../session4/"><span class="tpill__k">Session 4</span><span class="tpill__t">geopolitical uncertainty</span></a><a class="tpill tpill--sess" href="../session6/"><span class="tpill__k">Session 6</span><span class="tpill__t">methods</span></a></div>
 
   <p class="lede">Four stories from the demand session made the case that forecasts fail. South Africa forecast 454 terawatt hours for 2026 and now uses 178. Australia's grid demand fell 9 per cent against a plan built on 2.5 per cent growth a year. Nepal forecast 25 per cent of vehicle sales by 2025 and reached 73. China went from 20 to 54. Indonesia moved from under 1 per cent of new vehicle sales to 25 or 30 in two years.</p>
 
@@ -256,7 +289,7 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
     <p class="fig-title">Three quarters of Australia's one-year-ahead regional demand forecasts land within 3 per cent, and the misses cluster in two states.</p>
     <p class="fig-unit">Forecast error (%), one year ahead, by region and by planning edition, 2020 to 2024. Negative values are under-forecasts.</p>
     <div id="fig3" class="plot"></div>
-    <p class="fig-source">AEMO, 2025 Forecast Accuracy Report, Table 8.</p>
+    <p class="fig-source"><span class="src-tag">Source</span>AEMO, 2025 Forecast Accuracy Report, Table 8.</p>
   </figure>
 
   <p>Great Britain publishes something better: every half hour since April 2021, the day ahead forecast against outturn, with the error attached. That is 99,665 half hours. Mean error 2.51 per cent. Median 1.89. The 90th percentile is 5.38 and the 99th is 11.19. Mean bias is plus 0.11 per cent, which is to say unbiased.</p>
@@ -268,7 +301,7 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
     <p class="fig-title">Nine half hours in ten are forecast within 5 per cent, and the evening peak is forecast better than the average afternoon.</p>
     <p class="fig-unit">Share of half hours by absolute error band (%), day-ahead demand forecast, Great Britain, April 2021 to December 2026.</p>
     <div id="fig4" class="plot"></div>
-    <p class="fig-source">NESO Data Portal, Day Ahead Half Hourly Demand Forecast Performance, 99,665 half hours.</p>
+    <p class="fig-source"><span class="src-tag">Source</span>NESO Data Portal, Day Ahead Half Hourly Demand Forecast Performance, 99,665 half hours.</p>
   </figure>
 
   <p>So the folk claim and the measurement disagree, and the disagreement is informative. Short horizon demand forecasting works. What fails is the ten year line, where a plan meets a different economy: South Africa's 454 against 178 is not a modelling error, it is a country whose growth stopped. Australia's 9 per cent decline is not a bad model, it is rooftop solar and a change in industrial load that the plan assigned elsewhere.</p>
@@ -284,7 +317,7 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
     <div class="act-body">
 <h2>The number you plan with</h2>
   <p class="act-lead">Every published projection is a statement about adopted policy, not a forecast. Two countries show what happens when that distinction is taken seriously.</p>
-      <div class="topicpills"><a class="tpill" href="../session3/">Session 3 · data quality</a><a class="tpill" href="../session6/">Session 6 · methods</a><a class="tpill" href="../session5/">Session 5 · climate risk</a></div>
+      <div class="topicpills"><a class="tpill tpill--sess" href="../session3/"><span class="tpill__k">Session 3</span><span class="tpill__t">data quality</span></a><a class="tpill tpill--sess" href="../session6/"><span class="tpill__k">Session 6</span><span class="tpill__t">methods</span></a><a class="tpill tpill--sess" href="../session5/"><span class="tpill__k">Session 5</span><span class="tpill__t">climate risk</span></a></div>
 
   <p class="lede">The data session opened with a distinction that sounds pedantic and is not. What most countries publish as a demand forecast is a projection of current policy, modelled forward. It is not a forecast, and saying so changes what the document can be used for.</p>
 
@@ -292,7 +325,7 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
 
   <p>Algeria shows the opposite pressure. In the project described in the session, every stakeholder wanted one more layer of detail: industry processes, building typology, and more. Detail is not the same as quality, and a model that cannot be maintained is worth less than a coarse one that is.</p>
 
-  <table>
+  <table class="data-table">
     <caption style="caption-side:top;text-align:left;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:#5a6b7b;padding-bottom:8px">Where the number comes from, three cases from the week</caption>
     <thead><tr><th>Case</th><th>What was done</th><th>What it buys</th></tr></thead>
     <tbody>
@@ -319,7 +352,7 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
     <div class="act-body">
 <h2>Nothing compels a neighbour</h2>
   <p class="act-lead">Regional plans are written by consensus and financed by nobody. The week supplied both the arithmetic of the surplus and the reason it stays unused.</p>
-      <div class="topicpills"><a class="tpill" href="../dd3/">Deep dive 3 · regional plans</a><a class="tpill" href="../session8/">Session 8 · leaving fossil fuels</a><a class="tpill" href="../session2/">Session 2 · planning ecosystems</a></div>
+      <div class="topicpills"><a class="tpill tpill--dd" href="../dd3/"><span class="tpill__k">Deep dive 3</span><span class="tpill__t">regional plans</span></a><a class="tpill tpill--sess" href="../session8/"><span class="tpill__k">Session 8</span><span class="tpill__t">leaving fossil fuels</span></a><a class="tpill tpill--sess" href="../session2/"><span class="tpill__k">Session 2</span><span class="tpill__t">planning ecosystems</span></a></div>
 
   <p class="lede">The Southern African Power Pool covers twelve countries, holds 86 gigawatts of capacity against 46 gigawatts of demand, and moves 15 to 20 per cent of its trade through a competitive market. The surplus is real. The trade is small.</p>
 
@@ -328,7 +361,7 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
     <p class="fig-title">Southern Africa holds 86 gigawatts of capacity against 46 gigawatts of peak demand, and trades only a fifth of what the surplus could carry.</p>
     <p class="fig-unit">Installed capacity and peak demand (GW), twelve Southern African Power Pool member systems, 2026.</p>
     <div id="fig5" class="plot"></div>
-    <p class="fig-source">Figures as presented in the regional session, December 2026. Trade share of 15 to 20 per cent as stated in the same session.</p>
+    <p class="fig-source"><span class="src-tag">Source</span>Figures as presented in the regional session, December 2026. Trade share of 15 to 20 per cent as stated in the same session.</p>
   </figure>
 
   <p>The reason was stated plainly by a speaker from the region: without a mandatory decision from a supranational body, a shared goal such as 70 per cent renewables is very difficult to adopt at home. That sentence is the whole governance problem. A pool can agree a target. It cannot compel a member to build the line that makes the target cheaper for everyone.</p>
@@ -352,7 +385,7 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
     <div class="act-body">
 <h2>Institutions outlive the plan</h2>
   <p class="act-lead">Four countries showed the same pattern from different starting points: the unit that survives an election matters more than the document that wins one.</p>
-      <div class="topicpills"><a class="tpill" href="../session2/">Session 2 · ecosystems across political cycles</a><a class="tpill" href="../session9/">Session 9 · plans to delivery</a><a class="tpill" href="../closing/">Closing · rebuild, do not abandon</a></div>
+      <div class="topicpills"><a class="tpill tpill--sess" href="../session2/"><span class="tpill__k">Session 2</span><span class="tpill__t">ecosystems across political cycles</span></a><a class="tpill tpill--sess" href="../session9/"><span class="tpill__k">Session 9</span><span class="tpill__t">plans to delivery</span></a><a class="tpill tpill--cls" href="../closing/"><span class="tpill__k">Closing</span><span class="tpill__t">rebuild, do not abandon</span></a></div>
 
   <p class="lede">Germany went from 6 per cent renewable electricity in 2000 to 55 per cent in 2025, with 80 per cent targeted, across changes of government. That sentence, from the opening session, is not a story about targets. It is a story about an administrative machine that kept working when the politics changed.</p>
 
@@ -360,7 +393,7 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
 
   <p>Goa is the smallest and clearest case. The roadmap involved 18 to 20 government organisations, the same officers who built the plan deliver it, and the framework is extending to 191 panchayats within a year. Indonesia is translating one policy into about 700 implementation activities with coordinators across ministries and the utility.</p>
 
-  <table>
+  <table class="data-table">
     <caption style="caption-side:top;text-align:left;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:#5a6b7b;padding-bottom:8px">What each institution is for, as described in the sessions</caption>
     <thead><tr><th>Institution</th><th>Function</th><th>What it survives</th></tr></thead>
     <tbody>
@@ -386,7 +419,7 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
     <div class="act-body">
 <h2>The last mile is a payment</h2>
   <p class="act-lead">Six hundred million people will still lack electricity in 2030 on current trends. The binding constraint is not plan quality. It is the ability to pay.</p>
-      <div class="topicpills"><a class="tpill" href="../session1/">Session 1 · COP31 and scenarios</a><a class="tpill" href="../impact/">Brazil plan and LTES</a><a class="tpill" href="../session10/">Session 10 · country cases</a></div>
+      <div class="topicpills"><a class="tpill tpill--sess" href="../session1/"><span class="tpill__k">Session 1</span><span class="tpill__t">COP31 and scenarios</span></a><a class="tpill tpill--imp" href="../impact/"><span class="tpill__k">Impact</span><span class="tpill__t">Brazil plan and LTES</span></a><a class="tpill tpill--sess" href="../session10/"><span class="tpill__k">Session 10</span><span class="tpill__t">country cases</span></a></div>
 
   <p class="lede">The access session produced the number that reorganises the problem. In the 22 countries holding 80 per cent of those without electricity, 12 have current plans, and those countries score above 70 on regulatory indicators. Plans are not the gap. Financing is.</p>
 
@@ -397,7 +430,7 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
     <p class="fig-title">Access climbs from 18 to 92 per cent between the poorest economies and those at 3,000 dollars, and the last households are the ones a tariff cannot reach.</p>
     <p class="fig-unit">Access to electricity (%) against GDP per capita (current USD, logarithmic scale), 247 countries, latest common year.</p>
     <div id="fig7" class="plot"></div>
-    <p class="fig-source">World Bank, EG.ELC.ACCS.ZS and NY.GDP.PCAP.CD, latest common reporting year per country, 247 countries.</p>
+    <p class="fig-source"><span class="src-tag">Source</span>World Bank, EG.ELC.ACCS.ZS and NY.GDP.PCAP.CD, latest common reporting year per country, 247 countries.</p>
   </figure>
 
   <p>The scatter explains the shape of the problem, and the banded averages make it exact. Below 500 dollars of GDP per capita the median country connects 18 per cent of its people. Between 500 and 1,000, 36. Between 1,000 and 2,000, 59. Between 2,000 and 3,000, 92. Above 3,000, 99.8. The last households are the expensive ones: remote, dispersed, poor. No utility tariff recovers the cost of connecting them, which is why the instrument has to be a transfer rather than a tariff.</p>
@@ -413,9 +446,14 @@ footer.site-foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-
 
 </main>
 
-<footer class="site-foot"><div class="wrap">
-  <span>After the promise · Energy Planning Week 2026</span>
-  <span>Sources at the foot of every figure</span>
+<footer class="site-foot"><div class="wrap foot-in">
+  <a class="foot-brand" href="#top">
+    <span class="brand__mark" aria-hidden="true"></span>
+    <span class="foot-brand__text"><b>After the promise</b><span>Energy Planning Week 2026</span></span>
+  </a>
+  <a class="foot-cta" href="../">Twenty session reports
+    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg>
+  </a>
 </div></footer>
 
 <script src="assets/contour.js"></script>
