@@ -8,9 +8,9 @@ The fourth morning of Energy Planning Week turned to a question the programme ha
 
 [FIGURE: CSP1.jpg | A view of the room as the session opened]
 
-Ms Schoenlau framed the case from the properties of offshore wind. The technology offers high capacity factors and is scalable, can supply large demand and support industrial development, but it requires heavy upfront investment, which is why permitting and planning bear on lead times and cost. Long-term scenarios say how much electricity a system may need and which infrastructure follows. Marine spatial planning says how the sea is used, by whom, and where, and it carries information on ecosystems, communities, fishing, shipping and military activity.
+Ms Schoenlau framed the case from the properties of offshore wind. The technology offers high capacity factors and is scalable, can supply large demand and support industrial development, but it requires substantial upfront investment, which is why permitting and planning bear on lead times and cost. Long-term scenarios say how much electricity a system may need and which infrastructure follows. Marine spatial planning says how the sea is used, by whom, and where, and it carries information on ecosystems, communities, fishing, shipping and military activity.
 
-Mr O'Leary began with the mismatch that runs through the topic. Energy planning looks at output and marine planning looks at space, and the work is to marry the two. His unit sits in the same department as the energy division, which he treated as an advantage, since alignment across government mattered more than any single instrument, and a silo mentality was the thing to avoid. Marine planning, he said, can pick up the demand once the ask and its timeframe are clear.
+Mr O'Leary explained the relationship between marine spatial planning and energy planning. Energy planning looks at output and marine planning looks at space, and the work is to marry the two. His unit sits in the same department as the energy division, which he treated as an advantage, since alignment across government mattered more than any single instrument, and a silo mentality was the thing to avoid. Marine planning, he said, can pick up the demand once the ask and its timeframe are clear.
 
 The legal basis took four or five years to build. It came from the European Union's maritime spatial planning directive, implemented through a national marine planning framework and a marine planning policy statement, with a footing in the Maritime Area Planning Act and a regulator, the Maritime Area Regulatory Authority, granting early consents, seabed rights and licences. Mr O'Leary said the framework had to serve every marine user while offshore wind took most of the attention, and that the build had been under way since 2020 and 2021.
 
@@ -28,16 +28,13 @@ That agnosticism is not shared across the industry. Mr O'Leary reported no commo
 
 [FIGURE: CSP3.jpg | A view of the room during the discussion]
 
-Distance to port set another constraint. Past 50 nautical miles from an accessible Irish port, towing distances lengthen and deployment becomes harder, so the plan applies a buffer at that line, and not every port is suitable for operations and maintenance. He argued that investment at plan level de-risks delivery, since "a good plan will allow good planning", and that European work on shortening permits concentrates on projects, while a plan can settle some questions in advance.
+According to Mr O'Leary, distance to port was another constraint in their planning. Past 50 nautical miles from an accessible Irish port, towing distances lengthen and deployment becomes harder, so the plan applies a buffer at that line, and not every port is suitable for operations and maintenance. He argued that investment at plan level de-risks delivery, since "a good plan will allow good planning", and that European work on shortening permits concentrates on projects, while a plan can settle some questions in advance.
 
 Rodrigo Barbosa, of NSOE, confined his remarks to the cross-border element of transmission planning. National planning stays with the transmission operators, and the quantity of offshore generation and its broad location are a member state decision, as Ireland's move to a plan-led approach illustrated. His contribution was to show what a transmission planner does with an ambition that it does not set, and with information it has to estimate.
-
-[FIGURE: CSP4.jpg | Rodrigo Barbosa, NSOE]
 
 The ten-year network development plan is the central product, and two of its parts bear on offshore wind: an infrastructure gaps report and an offshore network development plan. Both come from one modelling exercise that asks where additional interconnection would lower the total cost of running the system. The offshore plan carries a second objective, translating member state ambitions into something coherent for transmission, and that second objective is what makes offshore different.
 
 Offshore differs from onshore in what has to be planned as well as in how much. A connection can serve a single plant and a single country, or it can carry an interconnector function between countries, or it can be hybrid, and the choice changes the cost and the corridor. Distance between nodes, and between a node and its landing point, feeds directly into that cost, which is where marine spatial plans become useful.
-
 
 Member states supply a single number, sometimes split by sea basin. Transmission operators must break it into plausible points at sea, working with the marine plan and the relevant ministry. Granularity has a cost: "the more you break it down, the better in terms of granularity", he said, though the model grows more complex, and two large nodes would make the exercise useless. Full precision was never the aim, only corridors that make sense and can be revised.
 
@@ -47,12 +44,11 @@ Laura Gușatu, a post-doctoral researcher in a planning department, began from w
 
 She offered three categories of good practice. The first embeds several perspectives in long-term plans and makes the impacts of energy visible: the Dutch North Sea Agreement brought government and sea users together and produced a transition fund for fisheries, alongside discussion of how space is shared among users. The second is transparent platforms, such as the Greater North Sea Basin Initiative, and project-level consultation, as at a 1.2 gigawatt Polish offshore farm in the Baltic.
 
-
 The third is to make trade-offs visible at more than project scale, with mitigation options accounted for. On timing she put engagement anywhere between data collection and project approval, and cited reports finding a low degree of integration of socioeconomic data in marine plans, caused by missing explicit data and by poor understanding of how onshore and offshore processes intertwine. She also named stakeholder fatigue, since constant engagement can lower interest.
 
 Mr O'Leary recognised the description. Ireland has not yet reached statutory consultation with the general public, but spent the year in intensive engagement with three pillars: the fishing community, the environmental sector, and the offshore and wind industry. An advisory group meets regularly, and a seafood working group, independently chaired but supported by the ministry, has sat for four years to build trust between fishing and offshore wind, which he said remained hard won.
 
-Matías Paredes, speaking from Chile, described a market at an earlier stage, where offshore wind must compete with technologies that are better developed despite good resource along 4,000 kilometres of coast. Chile identified the maritime concessions already granted, removed those areas, and overlapped the remainder with sites of good resource, but the regulation was not built for the task and an environmental baseline is still needed for early projects. "This technology won't be available tomorrow," he said, so trust has to be built today by updating rules.
+Matías Paredes, speaking from Chile, described a market at an earlier stage, where offshore wind must compete with technologies that are better developed despite good resource along 4,000 kilometres of coast. Chile identified already granted maritime concessions and sites of good wind resource, but the regulation, including environmental baselines, is still underway.
 
 [FIGURE: CSP6.jpg | Matías Paredes, Chile]
 
