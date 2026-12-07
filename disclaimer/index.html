@@ -141,9 +141,13 @@ footer ul { list-style: none; margin: 0; padding: 0; display: grid;
   display: grid; place-items: center; }
 .ph span { padding: 0 16px; font-size: var(--t-label); font-weight: 600;
   letter-spacing: .12em; text-transform: uppercase; color: var(--meta); text-align: center; }
-  shape-outside: margin-box; }
+  figure.speaker { float: right; width: 34%; min-width: 190px; margin: 6px 0 18px 28px; }
+figure.speaker img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover;
   border-radius: 8px; border: 1px solid #b9cbdb; display: block; }
-@media (max-width: 640px) { 
+figure.speaker figcaption { margin-top: 8px; font-size: 12px; line-height: 1.45; color: var(--meta); }
+figure.speaker figcaption strong { color: var(--ink); font-weight: 600; }
+@media (max-width: 640px) { figure.speaker { float: none; width: 100%; margin: 18px 0; } }
+
 .pager{width:100%;max-width:100%;border-top:1px solid rgba(0,0,0,.12);margin-top:3.5rem;background:rgba(0,0,0,.02);box-sizing:border-box}
 
 .pager__inner{max-width:none;margin:0;padding:1.5rem 0;display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.25rem;align-items:stretch}
@@ -215,8 +219,9 @@ article > p:first-of-type{font-size:1.12rem;line-height:1.6;color:var(--ink)}
 <p class="meta">Last updated: 7 December 2026</p>
 </article>
 
-<nav class="pager" aria-label="Session navigation"><div class="pager__inner"><span></span><a class="pager__all" href="../"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="14" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>All sessions</a><a class="pager__next" href="../keynote/" rel="next"><span><span class="pager__dir">Next</span><span class="pager__title">Keynote presentation</span></span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></nav>
-<footer><p><span class="label">Organizer:</span> IRENA and GET.transform, with GIZ</p>
+<nav class="pager" aria-label="Session navigation"><div class="pager__inner"><span></span><a class="pager__all" href="../"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="14" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>All sessions</a></div></nav>
+<footer><p><span class="label">Co-hosts:</span> IRENA and GET.transform</p>
+<p><span class="label">Host:</span> GIZ</p>
 <p><span class="label">For more information:</span> <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, IRENA</a></p>
 </footer>
 </main>
