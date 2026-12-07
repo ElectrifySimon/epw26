@@ -10,7 +10,7 @@ Toby Couture, of E3 Analytics, moderated and presented first, framing the sessio
 
 Noting that utilities have forecast demand growth every year for two decades, Couture observed that demand had stayed flat, held down by appliance efficiency and by self-consumption of rooftop solar. Plans projecting two to five percent annual growth leave assets nobody needs, and the overspend has to be recovered from load that never arrived.
 
-Pointing to a net nine percent decline in Australian grid demand against a plan for two and a half percent growth a year, he ran through further national misses. South Africa forecast 454 terawatt hours for 2026 and now uses 178. Vietnam went from almost no solar to more than 20 gigawatts, 16.5 of them in about eighteen months under a feed-in tariff.
+Pointing to a net nine percent decline in Australian grid demand against a plan for two and a half percent growth a year, he ran through further national misses. South Africa forecast 454 terawatt hours for 2026 and now uses 178. Viet Nam went from almost no solar to more than 20 gigawatts, 16.5 of them in about eighteen months under a feed-in tariff.
 
 Couture, adding the transport figures, reported that Indonesia moved from under one percent of new vehicle sales to around 25 to 30 percent in two years, a shift that bears on PLN, its only utility. Nepal forecast 25 percent of sales by 2025 and reached 73 percent, and China went from 20 percent to 54 percent.
 
@@ -18,7 +18,7 @@ Couture, turning to the investment case, argued that credible planning lowers ri
 
 [FIGURE: S9P2.jpg | Toby Couture, E3 Analytics]
 
-Isabel Abreu, of the Lusophone Energy Association, said its members, from Brazil and Portugal to Mozambique, Angola, Cape Verde, Guinea Bissau, Sao Tome and Principe and East Timor, made energy planning the first pillar of a 2030 cooperation roadmap. She set out an energy transition staircase, with data at the bottom, planning and legislation above it, and bankable projects above those.
+Isabel Abreu, of the Lusophone Energy Association, said its members, from Brazil and Portugal to Mozambique, Angola, Cabo Verde, Guinea-Bissau, São Tomé and Príncipe and Timor-Leste, made energy planning the first pillar of a 2030 cooperation roadmap. She set out an energy transition staircase, with data at the bottom, planning and legislation above it, and bankable projects above those.
 
 [FIGURE: S9P3.jpg | Isabel Abreu, ALER]
 
@@ -28,11 +28,11 @@ Noting that location, capacity and technology are not enough without a business 
 
 Offering procurement as the place where the staircase is tested, she said procedures must be clear, standardised and competitive, with investors able to see whether a tender or an auction is coming and on what timeline. Brazil's continuous auctions gave that predictability, while in the countries ALER covers the approach remains case by case, which delays implementation and raises costs.
 
-Sebastian Sterl, of the European Commission's energy directorate, countered that the price spikes after the Russian invasion of Ukraine showed a market working as designed, because high wholesale prices told investors that cheap generation was scarce. Windfall profits were hard to defend emotionally, but the reading he drew from the data was a signal to build, and the argument about marginal cost pricing that followed was a distraction.
+Sebastian Sterl, of the European Commission's energy directorate, countered that the price spikes after the war in Ukraine showed a market working as designed, because high wholesale prices told investors that cheap generation was scarce. Windfall profits were hard to defend emotionally, but the reading he drew from the data was a signal to build, and the argument about marginal cost pricing that followed was a distraction.
 
 [FIGURE: S9P4.jpg | Sebastian Sterl, European Commission DG ENER]
 
-Sterl, looking at the results, pointed out that Spain and Portugal have built solar and wind fast enough to rank among Europe's best protected countries against the second energy crisis that followed this year's war in the Middle East. That success carries a warning, since midday solar cannibalises itself and depresses the prices at which it earns, which is why he named Italy, where gas still sets the price, as the better prospect for new solar investment. In the Iberian case he read a shortage of flexibility, and noted that wholesale markets cannot pay a plant to sit idle for most of the year so that it can carry a windless, sunless week. Capacity mechanisms are appearing in several member states for that reason, and his lesson was to read what the market says.
+Sterl, looking at the results, pointed out that Spain and Portugal have built solar and wind on a scale that limited their exposure to the second energy crisis that followed the 2026 conflict in the Middle East. That success carries a warning, since midday solar cannibalises itself and depresses the prices at which it earns, which is why he named Italy, where gas still sets the price, as the better prospect for new solar investment. In the Iberian case he read a shortage of flexibility, and noted that wholesale markets cannot pay a plant to sit idle for most of the year so that it can carry a windless, sunless week. Capacity mechanisms are appearing in several member states for that reason, and his lesson was to read what the market says.
 
 Sehlule Ndlovu, of SolarPower Europe, emphasized that the distributed energy revolution has changed what industry needs, because generation targets no longer describe a market in which batteries, electric vehicles and rooftop systems set the terms. Solar and flexibility must be planned together, since the question is now how much value can be drawn from the solar already installed.
 

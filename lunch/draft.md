@@ -38,11 +38,11 @@ An embedded MCP server, the protocol that connects language models to software, 
 
 [FIGURE: LS4.jpg | Charlie Heaps, Stockholm Environment Institute]
 
-Mark Howells, director of Climate Compatible Growth, outlined a programme funded mainly by the UK government to 2030 that supports some 20 modelling tools along what he calls the chain from data to deal. He argued that no government he has worked with uses a single tool, which is why the programme is building Mosaic, a set of interchangeable components.
+Mark Howells, director of Climate Compatible Growth, outlined a programme funded mainly by the United Kingdom government to 2030 that supports some 20 modelling tools along what he calls the chain from data to deal. He argued that no government he has worked with uses a single tool, which is why the programme is building Mosaic, a set of interchangeable components.
 
 He explained that at the centre sits an AI layer that writes APIs for whichever tool a workflow needs, so solar data can pass into a generation expansion model, then a dispatch model, then a finance model. He reported that the team had rewritten the GNU MathProg language in Rust, producing an open source alternative to GAMS that runs faster than the commercial solver, linopy and JuMP.
 
-Turkey's COP presidency used a national integrated assessment model from the programme, Clues Plus Plus, to prepare nationally determined contributions more ambitious than earlier ones and to move faster on financing. He urged the community to close a governance gap, since confident projections from general models leave no audit trail for public decisions. He called for shared assurance, so an analyst under pressure can tell where a tool is reliable and where it is not.
+Türkiye's COP presidency used a national integrated assessment model from the programme, Clues Plus Plus, to prepare nationally determined contributions more ambitious than earlier ones and to move faster on financing. He urged the community to close a governance gap, since confident projections from general models leave no audit trail for public decisions. He called for shared assurance, so an analyst under pressure can tell where a tool is reliable and where it is not.
 
 [FIGURE: LS5.jpg | Mark Howells, Climate Compatible Growth, Imperial College London]
 
@@ -54,7 +54,7 @@ The exercise consumed about USD 1,000 of tokens across five weeks of agent runs,
 
 Nabin Raj Gaihre, co-founder and chief revenue officer of VIDA, showed a geospatial platform used by the government of Nigeria inside a World Bank financed electrification programme worth a billion dollars. He pointed out that the system maps 150,000 communities, extracting buildings, power lines, roads, health facilities and night lights, and generates a profile for each one covering building counts, distances to services and solar resource.
 
-Asked about newer applications, he explained a Laos to Cambodia interconnection screening that assembled biodiversity, road, power and climate risk layers in half an hour and returned three routes, one cheap but crossing a sensitive zone and one all but impossible for lack of roads. Work that would have taken months of pre-feasibility study became an afternoon's task.
+Asked about newer applications, he explained a Lao PDR to Cambodia interconnection screening that assembled biodiversity, road, power and climate risk layers in half an hour and returned three routes, one cheap but crossing a sensitive zone and one all but impossible for lack of roads. Work that would have taken months of pre-feasibility study became an afternoon's task.
 
 [FIGURE: LS7.jpg | Nabin Raj Gaihre, VIDA]
 

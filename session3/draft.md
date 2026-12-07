@@ -86,7 +86,7 @@ Communicating those distinctions is part of the job, she argued, since a decisio
 
 Yongoua Nana then put the cost of missing data in numbers. Every model built on local installed solar capacity in Africa has left out roughly a quarter of the real total, he said, and in some small countries about half.
 
-Working with Ember on Chinese panel imports, of which the continent buys more than ninety per cent, his team calibrated a ratio of 73 per cent of imports becoming installed capacity against countries with good records. Re-exports to neighbours and domestic manufacturing were netted out before the figure was applied.
+Working with Ember on panel imports from China, which supply more than ninety per cent of the continent's market, his team calibrated a ratio of 73 per cent of imports becoming installed capacity against countries with good records. Re-exports to neighbours and domestic manufacturing were netted out before the figure was applied.
 
 The result reframes the problem: about three quarters of installed solar in most African countries is rooftop, and apart from South Africa and some fourteen others no country has data on it. Senegal's semi-official database records 100 megawatts of rooftop solar against a calculated one gigawatt, Yongoua Nana said, so a modeller using the official figure omits most of the fleet.
 

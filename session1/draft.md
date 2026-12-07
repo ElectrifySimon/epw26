@@ -14,7 +14,7 @@ Simon Benmarraze, Head of the Strategic Infrastructure Unit at IRENA, put the qu
 
 Those choices are being made while countries prepare their nationally determined contributions, Benmarraze went on, and alongside the tripling of renewable capacity and the doubling of energy efficiency improvement agreed at the first global stocktake. A planned audience poll on whether electrification had accelerated returned no responses, which he attributed to a dispatch problem before carrying the question into the discussion instead of the screen.
 
-Dr. Stelios Pesmajoglou, manager in the mitigation sub-division at the UNFCCC secretariat, contended that COP31 was not a failure in the terms expected of it, while acknowledging that no cover decision was adopted. A cover decision came from the Turkish and Australian presidency as an initiative outside the agenda, he explained, and agreement proved impossible given the difficulty of cutting emissions at global scale.
+Dr. Stelios Pesmajoglou, manager in the mitigation sub-division at the UNFCCC secretariat, contended that COP31 was not a failure in the terms expected of it, while acknowledging that no cover decision was adopted. A cover decision came from the presidency of Türkiye and Australia as an initiative outside the agenda, he explained, and agreement proved impossible given the difficulty of cutting emissions at global scale.
 
 [FIGURE: S1P3.jpg | Dr. Stelios Pesmajoglou, UNFCCC secretariat]
 
@@ -36,7 +36,7 @@ Girvan Pigott, Director of Energy in the Ministry of ICTs, Utilities and Energy 
 
 Pigott singled out electromobility as an area where the utility grid has to absorb new load, alongside grid hardening, if the country is to move towards a more sustainable path. He described the three pressures as connected problems, which is why the response belongs in planning.
 
-Sarah Riesenberg, a policy officer at Germany's Federal Ministry for Economic Affairs and Energy (BMWE), said the 35 by 35 pledge poses a question many signatories recognised from their own experience: whether a country actually wants to electrify, and whether it is prepared to phase out fossil heating and internal combustion engines within the timeframe. Germany signed while lagging, she said, with an electrification rate of 22 per cent against champions such as Norway, Iceland and Sweden.
+Sarah Riesenberg, a policy officer at Germany's Federal Ministry for Economic Affairs and Energy (BMWE), said the 35 by 35 pledge poses a question many signatories recognised from their own experience: whether a country actually wants to electrify, and whether it is prepared to phase out fossil heating and internal combustion engines within the timeframe. Germany signed with an electrification rate of 22 per cent, she said, and rates differ widely across signatories.
 
 [FIGURE: S1P6.jpg | Sarah Riesenberg, Federal Ministry for Economic Affairs and Energy, Germany]
 
@@ -64,7 +64,7 @@ Riesenberg countered that the 35 per cent target is difficult because electrific
 
 Translating the target into transport means dealing with millions of individual users, she continued, and the work now runs from households to haulage companies. Regulation will do more than persuasion, she added, and put a lock-in question to scenario planners: if regulation is not in place by a given date, how long do vehicles and heating systems stay in service, and what delay does that impose on a 2045 target? A combustion car bought today can still be on the road at the target date, she noted.
 
-Teske drew on 31 years of scenario work to describe what the record shows: global photovoltaic capacity has grown from a 60 megawatt market in 1995 to 655 gigawatts last year, with a first decline this year as China fell by 150 gigawatts, and costs have fallen from about USD 20,000 a kilowatt to around 500. Across more than 60 countries modelled by his team, he reported, renewables have consistently grown faster than projected, energy demand has grown faster than efficiency plans assumed, and the technologies counted on to rescue fossil fuel use have not arrived. "The unicorns never come," he remarked.
+Teske drew on 31 years of scenario work to describe what the record shows: global photovoltaic capacity has grown from a 60 megawatt market in 1995 to 655 gigawatts last year, with a first decline this year as installations in China fell by 150 gigawatts, and costs have fallen from about USD 20,000 a kilowatt to around 500. Across more than 60 countries modelled by his team, he reported, renewables have consistently grown faster than projected, energy demand has grown faster than efficiency plans assumed, and the technologies counted on to rescue fossil fuel use have not arrived. "The unicorns never come," he remarked.
 
 Teske urged bold scenarios, noting that 1,000 gigawatts of solar once seemed absurd. "Do not be scared of big numbers," he insisted, and pointed to Germany, where 12,000 communities each adding a few turbines and a solar array would deliver several hundred gigawatts quickly, with acceptance depending on residents sharing the return.
 

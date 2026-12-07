@@ -36,7 +36,7 @@ He then addressed custody, the constraint he considered structural. The pool hol
 
 He closed with packaging and money. A plan that does not reach bankable quality is hard for investors to pick up, and an advisory unit at the pool now works on that gap. Financing remained the largest challenge, and transmission had to be planned alongside generation, since constrained networks were already stranding power while new solar tested the stability of the grid.
 
-Alfonso Blanco, formerly executive director of OLADE, opened the Latin American account by claiming the greenest grid in the world, with 70 percent renewables in the power mix. He traced integration to large binational hydropower, naming Itaipu between Paraguay and Brazil and Salto Grande between Uruguay and Argentina as the origin of the region's interconnections and of the bilateral exchanges that followed them.
+Alfonso Blanco, formerly executive director of OLADE, opened the Latin American account with a power mix of 70 percent renewables, which he described as the greenest in the world. He traced integration to large binational hydropower, naming Itaipu between Paraguay and Brazil and Salto Grande between Uruguay and Argentina as the origin of the region's interconnections and of the bilateral exchanges that followed them.
 
 He described the Central American market as a further achievement, a corridor of countries running a centralised market and central dispatch under the SICA agreement. Guatemala, he said, was trying to leave the arrangement because of internal problems, and the missing link between Panama and South America was under construction through protected jungle, a project long in the pipeline and hard to build.
 

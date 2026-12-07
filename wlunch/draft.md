@@ -16,7 +16,7 @@ In the 22 countries that hold 80 percent of those 600 million, he noted, 12 have
 
 Affordability, he argued, is the tighter constraint, since only 22 percent of those without access can pay for a basic solar home system, the simplest entry point to a basic service level. Add that filter and the 600 million becomes closer to 1 billion people, a definition question he put to the panellists.
 
-Noting that Mission 300 had connected 64 million people through national compacts by November, he stressed that pledges now exceed the 300 million set by the World Bank and the African Development Bank. Pace is the harder problem, since universal access by 2030 needs about 100 million connections a year, a rate only India has managed.
+Noting that Mission 300 had connected 64 million people through national compacts by November, he stressed that pledges now exceed the 300 million set by the World Bank and the African Development Bank. Pace is the harder problem, since universal access by 2030 needs about 100 million connections a year.
 
 On the benefit side he reported that every dollar invested in access by 2030 yields about a 4.6 return, against two at the current pace, a return he traced to schooling, farm productivity and local business. Investment does not follow that case, since less than 1 percent of global investment reaches Sub-Saharan Africa and capital there costs 12 percent against 3.8 percent in Europe.
 
@@ -70,6 +70,6 @@ Nabin, of VIDA, argued that planning is usually done by a ministry for its own u
 
 Pointing to the market he emphasized that publishing the map changes developer behaviour, because firms can read a pipeline and skip costly surveys while governments steer them with differentiated subsidies that pay more for villages nobody would otherwise reach. Private companies are told to "choose a village, build it, get going", and planning then works as a coordinating unit for donors.
 
-Jose, of the European Bank for Reconstruction and Development, reported that the bank has recently expanded into Sub-Saharan Africa, in Nigeria, Kenya, Senegal and Cote d'Ivoire, and that it is still learning a region whose problems differ from Central Asia's Soviet-era assets. Plans are only a part of a bank's story, since the first question is who the counterparty is and whether the balance sheet supports repayment, whether the borrower is the state or a private developer.
+Jose, of the European Bank for Reconstruction and Development, reported that the bank has recently expanded into Sub-Saharan Africa, in Nigeria, Kenya, Senegal and Côte d'Ivoire, and that it is still learning a region whose problems differ from Central Asia's Soviet-era assets. Plans are only a part of a bank's story, since the first question is who the counterparty is and whether the balance sheet supports repayment, whether the borrower is the state or a private developer.
 
 On the evidence of the hour the binding constraint was rarely the plan itself, since 22 countries hold strategies and regulatory scores above 70 and still struggle to reach a financed project. What recurred was data fine enough to find the household, finance willing to accept a social return, and a planning process that treats developers and donors as users.

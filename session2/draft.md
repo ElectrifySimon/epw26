@@ -104,7 +104,7 @@ Paredes framed the choice as operations research. A model answers the question i
 
 Another floor question asked about the hidden cost of open source and the risk of brain drain. Paredes cited the solver as the real cost, met with a perpetual CPLEX licence, and said the answer to turnover is internal clients who depend on the tool, from data centre siting to southern supply shortages, with the environment ministry already using it for NDC scenarios.
 
-De Vita saw the hidden cost as people who can code, and the remedy as universities producing them, since free tools let students learn on the same software ministries use. A comment from the floor added two cautions: support is hard to sustain without revenue, small island states with one or two planners need tools that work out of the box, and a proliferation of AI-built tools risks a cacophony in which nobody understands anyone else's model.
+De Vita saw the hidden cost as people who can code, and the remedy as universities producing them, since free tools let students learn on the same software ministries use. A comment from the floor added two cautions: support is hard to sustain without revenue, small island developing States with one or two planners need tools that work out of the box, and a proliferation of AI-built tools risks a cacophony in which nobody understands anyone else's model.
 
 Asked about generative AI, Paredes said the risk is coding behaviour you do not understand, which a ministry cannot afford, so everything is reviewed and every constraint can be inspected in the code. The opportunity runs the other way: tedious work compresses, and a conversation about mathematical properties solved a grid strength problem that had cost him weeks.
 
