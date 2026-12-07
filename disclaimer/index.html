@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disclaimer and corrections: Energy Planning Week 2026</title>
+<meta name="description" content="How this report was produced, the basis on which it is published, and how to request a correction or removal.">
+<meta property="og:title" content="Disclaimer and corrections: Energy Planning Week 2026">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://electrifysimon.github.io/epw26/assets/cards/opening.jpg">
+<meta name="theme-color" content="#0073ab">
+<link rel="canonical" href="./">
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 400 700;
+  font-display: swap; src: url('../fonts/montserrat-latin.woff2') format('woff2'); }
+
+:root {
+  /* identity, from the participant portal and IRENA Brand Guidelines */
+  --forum: #0073ab; --gcep: #00a3ca; --impl: #f1d64b;
+  --ink: #012a3d; --ink-2: #575757;
+  --body: #16323f; --meta: #4a5a66; --small: #55636d;
+  --rule: #d6e0ea; --rule-soft: #e9f0f8;
+  --paper: #eef3f8; --surface: #ffffff;
+  --accent: #0073ab; --accent-deep: #005f8f;
+  --font: 'Montserrat', 'Segoe UI', system-ui, sans-serif;
+  /* spacing: one 8px scale */
+  --s1: 8px; --s2: 12px; --s3: 16px; --s4: 24px; --s5: 40px; --s6: 64px;
+  /* type: five steps */
+  --t-display: clamp(1.75rem, 3.6vw, 2.35rem);
+  --t-lead: 19.5px; --t-body: 18px; --t-small: 14px; --t-label: 11px;
+  --shadow: 0 1px 2px rgb(10 29 40 / .06), 0 6px 14px -8px rgb(10 29 40 / .10),
+            0 28px 60px -26px rgb(10 29 40 / .38);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--body); font-family: var(--font);
+  font-size: var(--t-body); line-height: 1.72; font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(115% 80% at 50% -18%, #fbfdff 0%, rgba(251,253,255,0) 58%),
+    linear-gradient(180deg, var(--paper) 0%, #e8eff7 100%);
+  background-attachment: fixed; }
+::selection { background: #cfe3f2; color: var(--ink); }
+
+.page { max-width: 50rem; margin: var(--s6) auto; background: var(--surface);
+  border: 1px solid var(--rule-soft); border-radius: 12px;
+  box-shadow: var(--shadow), inset 0 1px 0 #fff;
+  padding: var(--s6) var(--s6) var(--s5); position: relative; overflow: hidden; }
+.tricolour { position: absolute; inset: 0 0 auto 0; height: 4px; display: grid;
+  grid-template-columns: 46fr 20fr 20fr; }
+.tricolour span:nth-child(1) { background: var(--forum); }
+.tricolour span:nth-child(2) { background: var(--gcep); }
+.tricolour span:nth-child(3) { background: var(--impl); }
+
+/* ---------- brand header ---------- */
+.brandbar { display: flex; align-items: center; gap: var(--s2);
+  margin: calc(-1 * var(--s6)) calc(-1 * var(--s6)) var(--s5);
+  padding: var(--s3) var(--s6) var(--s3); border-bottom: 1px solid var(--rule-soft);
+  background: linear-gradient(180deg, #fbfdff, #f6fafd);
+  text-decoration: none; }
+.brand__mark { width: 1.45rem; height: 2rem; flex: none; transform: translateY(1px);
+  background:
+    linear-gradient(var(--forum) 0 0) 0 0      / 100% 46% no-repeat,
+    linear-gradient(var(--gcep) 0 0) 0 54%     / 100% 20% no-repeat,
+    linear-gradient(var(--impl) 0 0) 0 100%    / 100% 20% no-repeat; }
+.brand__text { display: flex; flex-direction: column; line-height: 1.06; }
+.brand__name { color: var(--ink); font-weight: 700; font-size: 1.1875rem;
+  letter-spacing: -.014em; }
+.brand__year { color: var(--ink-2); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .01em; }
+.brand__link { position: absolute; top: var(--s4); right: var(--s4); font-size: 11.5px; font-weight: 600; text-decoration: none;
+  letter-spacing: .1em; text-transform: uppercase; color: #3d4b57;
+  padding-bottom: 3px; border-bottom: 1px solid rgba(0,115,171,.25); }
+.brandbar:hover .brand__link { color: var(--accent); border-bottom-color: var(--accent); }
+
+a { color: var(--accent); text-decoration: none;
+  border-bottom: 1px solid rgba(0,115,171,.32); padding-bottom: .5px;
+  transition: border-color .15s ease, color .15s ease, background-color .15s ease; }
+a:hover { color: var(--accent-deep); border-bottom-color: var(--accent-deep);
+  background: rgba(0,115,171,.05); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+h1 { font-size: var(--t-display); line-height: 1.16; font-weight: 600;
+  letter-spacing: -.019em; color: var(--ink); margin: 0 0 var(--s3); text-wrap: balance; }
+.when { margin: 0 0 var(--s1); font-size: var(--t-small); font-weight: 500;
+  letter-spacing: .02em; color: var(--meta); }
+.during { margin: 0 0 var(--s5); padding-top: var(--s3); font-size: var(--t-small);
+  line-height: 1.6; color: var(--meta); border-top: 1px solid var(--rule); }
+
+article p { margin: 0 0 var(--s4); }
+article > p:first-of-type { font-size: var(--t-lead); line-height: 1.62; color: #12303d; }
+
+figure { margin: var(--s5) 0 var(--s4); }
+figure img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px;
+  box-shadow: 0 1px 1px rgb(10 29 40 / .05), 0 10px 26px -16px rgb(10 29 40 / .38); }
+figcaption { margin-top: var(--s2); font-size: var(--t-small); line-height: 1.5;
+  color: var(--small); text-align: center; }
+figcaption strong, footer ul strong { font-weight: 600; color: var(--ink); }
+
+footer { margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--rule);
+  font-size: var(--t-small); line-height: 1.75; color: var(--body); }
+footer p { margin: 0 0 var(--s1); }
+footer .label { display: inline-block; min-width: 10.5rem; font-size: var(--t-label);
+  letter-spacing: .1em; text-transform: uppercase; color: var(--meta); font-weight: 500; }
+footer .credit { margin-top: var(--s3); padding-top: var(--s3);
+  border-top: 1px solid var(--rule-soft); color: var(--small); }
+footer h2 { font-size: var(--t-label); font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--meta); margin: var(--s4) 0 var(--s2); }
+footer ul { list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: 1fr 1fr; gap: var(--s1) var(--s4); color: var(--small); }
+
+@media (max-width: 720px) {
+  body { background: var(--surface); }
+  .page { margin: 0; border: 0; border-radius: 0; box-shadow: none; max-width: none;
+    padding: var(--s5) var(--s4) var(--s4); }
+  .brandbar { margin: calc(-1 * var(--s5)) calc(-1 * var(--s4)) var(--s5);
+    padding: var(--s3) var(--s4); border-radius: 0; }
+  .brand__link { font-size: 10px; letter-spacing: .06em; }
+  article > p:first-of-type { font-size: var(--t-body); }
+  figure { margin: var(--s4) 0; }
+  footer .label { display: block; min-width: 0; margin-bottom: 2px; }
+  footer p { margin-bottom: var(--s2); }
+  footer ul { grid-template-columns: 1fr; }
+}
+@media print {
+  body { background: #fff; font-size: 10.5pt; }
+  .page { margin: 0; padding: 0; box-shadow: none; border: 0; border-radius: 0; max-width: none; }
+  .brandbar { margin: 0 0 18pt; padding: 0 0 8pt; background: none; border-radius: 0; }
+  figure img { box-shadow: none; }
+  figure { break-inside: avoid; }
+  a { color: inherit; border: 0; }
+}
+@media (max-width: 460px) {
+  .brand__link { position: static; display: block; text-align: right; margin: 6px 0 0; }
+}
+
+/* photograph slots that wait for the gallery */
+.ph { aspect-ratio: 16 / 9; border: 1px dashed #c9d6e3; border-radius: 6px;
+  background: linear-gradient(180deg, #f8fbfe, #edf3f9);
+  display: grid; place-items: center; }
+.ph span { padding: 0 16px; font-size: var(--t-label); font-weight: 600;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--meta); text-align: center; }
+  shape-outside: margin-box; }
+  border-radius: 8px; border: 1px solid #b9cbdb; display: block; }
+@media (max-width: 640px) { 
+.pager{width:100%;max-width:100%;border-top:1px solid rgba(0,0,0,.12);margin-top:3.5rem;background:rgba(0,0,0,.02);box-sizing:border-box}
+
+.pager__inner{max-width:none;margin:0;padding:1.5rem 0;display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.25rem;align-items:stretch}
+.pager a{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:inherit;padding:.9rem 1rem;border:1px solid rgba(0,0,0,.12);background:#fff;min-height:56px}
+.pager a:hover{border-color:rgba(0,0,0,.35)}
+.pager a:focus-visible{outline:3px solid #0b6b3a;outline-offset:2px}
+.pager a>span{min-width:0}
+.pager a svg{flex:0 0 auto;opacity:.9}
+.pager__next{justify-content:flex-end;text-align:right}
+.pager__prev{grid-column:1;grid-row:1}
+.pager__next{grid-column:2;grid-row:1}
+.pager__all{grid-column:1/-1;grid-row:2}
+.pager__dir{display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+.pager__title{display:block;font-size:.95rem;line-height:1.3;overflow-wrap:anywhere}
+.pager__all{justify-self:center;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:inherit;opacity:.7;white-space:nowrap;border:0;padding:.25rem 0;background:none}
+.pager__all:hover{opacity:1}
+@media(max-width:640px){.pager__inner{grid-template-columns:1fr;gap:.6rem;padding:1.25rem 0}.pager__prev,.pager__next{grid-column:1;grid-row:auto;width:100%;padding:.85rem .9rem}.pager__next{justify-content:space-between;text-align:left;flex-direction:row-reverse}.pager__title{font-size:.92rem;line-height:1.35}.pager__dir{font-size:.66rem}.pager__all{grid-column:1;grid-row:auto;order:3;justify-self:stretch;width:100%;text-align:center;padding:.7rem 0 .1rem;border-top:1px solid var(--rule-soft)}}
+
+
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:0}
+.back{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:.5rem .7rem;border:1px solid var(--rule);border-radius:2px;background:var(--surface);color:var(--ink-2);font-size:.76rem;letter-spacing:.09em;text-transform:uppercase;text-decoration:none;font-weight:600}
+.back:hover{border-color:var(--accent);color:var(--accent)}
+.topbar .brandbar{margin:0}
+.brandbar{display:flex;align-items:center;gap:.6rem;background:none;box-shadow:none;padding:0}
+.brand__name{font-size:.82rem}
+.brand__year{font-size:.66rem}
+.kicker{margin:1.8rem 0 0;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+header h1{margin:.85rem 0 0;border-left:0;padding-left:0}
+.cohost{margin:.7rem 0 0;font-size:.82rem;color:var(--meta)}
+article > p:first-of-type{font-size:1.12rem;line-height:1.6;color:var(--ink)}
+
+.pager__all{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;color:var(--ink-2);opacity:.95}
+.pager__dir{opacity:.8}
+</style>
+</head>
+<body>
+<main class="page">
+<div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<header>
+  <div class="topbar">
+    <a class="brandbar" href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">
+    <span class="brand__mark" aria-hidden="true"></span>
+    <span class="brand__text">
+      <span class="brand__name">Energy Planning Week</span>
+      <span class="brand__year">2026 · Bonn</span>
+    </span>
+    <a class="back" href="../"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="14" y="14" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>Contents</a>
+  </div>
+  <p class="kicker">About this report</p>
+<h1>Disclaimer and corrections</h1>
+<p class="cohost">Energy Planning Week 2026</p>
+</header>
+
+<article>
+<p>This is a personal account of Energy Planning Week 2026, written by Simon Benmarraze, who works at the International Renewable Energy Agency (IRENA) in the Strategic Infrastructure unit. It is published in a personal capacity and is not an IRENA publication. It has not been reviewed, approved or adopted by IRENA or by GET.transform, and it does not express the views of either organisation or of their members. Nothing here should be read as a statement of IRENA's position on the energy policy of any country.</p>
+
+<p>Energy Planning Week 2026 was convened by IRENA and GET.transform and hosted by GIZ at the GIZ Campus Forum, Bonn, from 1 to 4 December 2026. The selection, summary and arrangement of what follows are the author's own.</p>
+
+<p>Views expressed are those of the named speakers. Where a person is named, the statement reported is that person's. Statements are paraphrased throughout and the wording may differ from the words spoken. Quotation marks indicate words as spoken.</p>
+
+<p>Figures, projections and country data are reported as they were presented at the event and have not been independently verified. Where a figure is attributed to a speaker, that speaker is the source. Where no source is given, the figure should be treated as unverified.</p>
+
+<p>Companies, products and platforms are named for identification only. No endorsement or recommendation is implied by the author, by IRENA or by GET.transform, and no view is expressed on the quality or suitability of any product described at the event.</p>
+
+<p>Photographs were taken at the event and are reproduced for reporting purposes. Anyone who appears in a photograph and would like it removed may write to the address below. It will be removed without a reason being required.</p>
+
+<p>If you are named in this report and something in it is wrong or unfair, write to <a href="mailto:simon.benmarraze@gmail.com">simon.benmarraze@gmail.com</a>. Corrections and removals are made to the page, and the page is marked with the date of the change. Requests are acknowledged within five working days.</p>
+
+<p class="meta">Last updated: 7 December 2026</p>
+</article>
+
+<nav class="pager" aria-label="Session navigation"><div class="pager__inner"><span></span><a class="pager__all" href="../"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="14" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>All sessions</a><a class="pager__next" href="../keynote/" rel="next"><span><span class="pager__dir">Next</span><span class="pager__title">Keynote presentation</span></span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></nav>
+<footer><p><span class="label">Organizer:</span> IRENA and GET.transform, with GIZ</p>
+<p><span class="label">For more information:</span> <a href="https://www.irena.org/Events/2026/Dec/Energy-Planning-Week-2026">Energy Planning Week 2026, IRENA</a></p>
+</footer>
+</main>
+</body>
+</html>
