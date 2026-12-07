@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Figure 1</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+<style>html,body{margin:0;background:#fff} #c{width:900px;height:540px}</style>
+</head><body>
+<div id="c"></div>
+<script>
+var opt = {
+ "backgroundColor": "#ffffff",
+ "animation": false,
+ "title": {
+  "text": "The price of the money",
+  "subtext": "Levelised cost of one solar plant at different costs of capital. 800 USD/kW, 22% capacity factor, 20 years.",
+  "left": 16,
+  "top": 8,
+  "textStyle": {
+   "fontSize": 19,
+   "fontWeight": 600,
+   "color": "#12263a"
+  },
+  "subtextStyle": {
+   "fontSize": 12.5,
+   "color": "#5a6b7b"
+  }
+ },
+ "grid": {
+  "left": 74,
+  "right": 34,
+  "top": 92,
+  "bottom": 74
+ },
+ "tooltip": {
+  "trigger": "axis",
+  "formatter": "WACC {b}% \u00b7 {c} USD/MWh",
+  "axisPointer": {
+   "type": "line",
+   "lineStyle": {
+    "color": "#c8553d",
+    "type": "dashed"
+   }
+  }
+ },
+ "xAxis": {
+  "type": "value",
+  "min": 4,
+  "max": 16,
+  "interval": 2,
+  "name": "Weighted average cost of capital",
+  "nameLocation": "middle",
+  "nameGap": 34,
+  "nameTextStyle": {
+   "fontSize": 12,
+   "color": "#3d4f60"
+  },
+  "axisLabel": {
+   "formatter": "{value}%",
+   "color": "#7b8a99",
+   "fontSize": 11
+  },
+  "axisLine": {
+   "lineStyle": {
+    "color": "#d7dee6"
+   }
+  },
+  "splitLine": {
+   "show": true,
+   "lineStyle": {
+    "color": "#f0f3f6"
+   }
+  }
+ },
+ "yAxis": {
+  "type": "value",
+  "min": 30,
+  "max": 80,
+  "interval": 10,
+  "name": "USD per megawatt hour",
+  "nameLocation": "middle",
+  "nameGap": 52,
+  "nameTextStyle": {
+   "fontSize": 12,
+   "color": "#3d4f60"
+  },
+  "axisLabel": {
+   "color": "#7b8a99",
+   "fontSize": 11
+  },
+  "axisLine": {
+   "show": false
+  },
+  "splitLine": {
+   "lineStyle": {
+    "color": "#e3e8ee"
+   }
+  }
+ },
+ "series": [
+  {
+   "type": "line",
+   "name": "LCOE",
+   "data": [
+    [
+     4.0,
+     36.8
+    ],
+    [
+     4.25,
+     37.5
+    ],
+    [
+     4.5,
+     38.1
+    ],
+    [
+     4.75,
+     38.8
+    ],
+    [
+     5.0,
+     39.5
+    ],
+    [
+     5.25,
+     40.2
+    ],
+    [
+     5.5,
+     41.0
+    ],
+    [
+     5.75,
+     41.7
+    ],
+    [
+     6.0,
+     42.4
+    ],
+    [
+     6.25,
+     43.2
+    ],
+    [
+     6.5,
+     43.9
+    ],
+    [
+     6.75,
+     44.7
+    ],
+    [
+     7.0,
+     45.4
+    ],
+    [
+     7.25,
+     46.2
+    ],
+    [
+     7.5,
+     46.9
+    ],
+    [
+     7.75,
+     47.7
+    ],
+    [
+     8.0,
+     48.5
+    ],
+    [
+     8.25,
+     49.3
+    ],
+    [
+     8.5,
+     50.1
+    ],
+    [
+     8.75,
+     50.9
+    ],
+    [
+     9.0,
+     51.7
+    ],
+    [
+     9.25,
+     52.5
+    ],
+    [
+     9.5,
+     53.3
+    ],
+    [
+     9.75,
+     54.2
+    ],
+    [
+     10.0,
+     55.0
+    ],
+    [
+     10.25,
+     55.8
+    ],
+    [
+     10.5,
+     56.7
+    ],
+    [
+     10.75,
+     57.5
+    ],
+    [
+     11.0,
+     58.4
+    ],
+    [
+     11.25,
+     59.2
+    ],
+    [
+     11.5,
+     60.1
+    ],
+    [
+     11.75,
+     60.9
+    ],
+    [
+     12.0,
+     61.8
+    ],
+    [
+     12.25,
+     62.7
+    ],
+    [
+     12.5,
+     63.6
+    ],
+    [
+     12.75,
+     64.4
+    ],
+    [
+     13.0,
+     65.3
+    ],
+    [
+     13.25,
+     66.2
+    ],
+    [
+     13.5,
+     67.1
+    ],
+    [
+     13.75,
+     68.0
+    ],
+    [
+     14.0,
+     68.9
+    ],
+    [
+     14.25,
+     69.8
+    ],
+    [
+     14.5,
+     70.7
+    ],
+    [
+     14.75,
+     71.6
+    ],
+    [
+     15.0,
+     72.5
+    ],
+    [
+     15.25,
+     73.5
+    ],
+    [
+     15.5,
+     74.4
+    ],
+    [
+     15.75,
+     75.3
+    ],
+    [
+     16.0,
+     76.2
+    ]
+   ],
+   "showSymbol": false,
+   "smooth": false,
+   "lineStyle": {
+    "width": 2.6,
+    "color": "#12355b"
+   },
+   "itemStyle": {
+    "color": "#12355b"
+   },
+   "markPoint": {
+    "symbol": "circle",
+    "symbolSize": 9,
+    "itemStyle": {
+     "color": "#c8553d",
+     "borderColor": "#ffffff",
+     "borderWidth": 1.6
+    },
+    "label": {
+     "show": true,
+     "position": "top",
+     "distance": 8,
+     "formatter": "{b}",
+     "fontSize": 11.5,
+     "color": "#12263a",
+     "backgroundColor": "rgba(255,255,255,0.85)",
+     "padding": [
+      2,
+      4
+     ]
+    },
+    "data": [
+     {
+      "name": "India and Mexico",
+      "coord": [
+       9.75,
+       54.2
+      ],
+      "value": 54.2,
+      "label": {
+       "position": "left",
+       "offset": [
+        -104,
+        -16
+       ]
+      }
+     },
+     {
+      "name": "Mexico",
+      "coord": [
+       9.75,
+       54.2
+      ],
+      "value": 54.2,
+      "label": {
+       "show": false
+      }
+     },
+     {
+      "name": "Indonesia",
+      "coord": [
+       10.0,
+       55.0
+      ],
+      "value": 55.0,
+      "label": {
+       "position": "top",
+       "offset": [
+        0,
+        -12
+       ]
+      }
+     },
+     {
+      "name": "South Africa",
+      "coord": [
+       10.25,
+       55.8
+      ],
+      "value": 55.8,
+      "label": {
+       "position": "bottom",
+       "offset": [
+        0,
+        18
+       ]
+      }
+     },
+     {
+      "name": "Brazil",
+      "coord": [
+       13.0,
+       65.3
+      ],
+      "value": 65.3,
+      "label": {
+       "position": "right",
+       "offset": [
+        12,
+        0
+       ]
+      }
+     }
+    ]
+   },
+   "markLine": {
+    "silent": true,
+    "symbol": "none",
+    "lineStyle": {
+     "color": "#c8553d",
+     "type": "dashed",
+     "width": 1,
+     "opacity": 0.5
+    },
+    "label": {
+     "show": false
+    },
+    "data": [
+     {
+      "yAxis": 42.4
+     }
+    ]
+   }
+  }
+ ],
+ "graphic": [
+  {
+   "type": "text",
+   "left": 96,
+   "top": 104,
+   "style": {
+    "text": "same plant: 42.4 at 6%, 61.8 at 12%",
+    "fill": "#c8553d",
+    "fontSize": 11.5
+   }
+  }
+ ]
+};
+var ch = echarts.init(document.getElementById('c'), null, {renderer:'svg'});
+ch.setOption(opt);
+window.__ready = true;
+</script>
+</body></html>
