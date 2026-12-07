@@ -45,7 +45,9 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 .brand__text{display:flex;flex-direction:column;line-height:1.06}
 .brand__name{font-weight:700;font-size:15.5px;letter-spacing:-.014em;color:var(--ink)}
 .brand__year{font-size:12.5px;font-weight:500;color:var(--muted)}
-.hd nav{display:flex;align-items:center;gap:22px;font-size:13.5px;font-weight:550}
+.hd nav{display:flex;align-items:center;gap:22px;font-size:13.5px;font-weight:550;
+  opacity:0;pointer-events:none;transition:opacity .22s ease}
+.site-header.is-stuck .hd nav{opacity:1;pointer-events:auto}
 .hd nav a{color:var(--ink-2)}
 .hd nav a:hover{color:var(--blue-deep);text-decoration:none}
 .hd nav .cta{background:#fff;color:#0b1220;padding:9px 15px;border-radius:9px;border:1px solid #fff;
@@ -59,7 +61,8 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 .hero__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
 .hero__scrim{position:absolute;inset:0;background:
   linear-gradient(180deg,rgba(8,19,31,.84) 0%,rgba(8,19,31,.34) 24%,rgba(8,19,31,.56) 58%,rgba(8,19,31,.95) 100%),
-  linear-gradient(90deg,rgba(8,19,31,.88) 0%,rgba(8,19,31,.46) 48%,rgba(8,19,31,.06) 100%)}
+  linear-gradient(90deg,rgba(8,19,31,.88) 0%,rgba(8,19,31,.46) 48%,rgba(8,19,31,.06) 100%),
+  linear-gradient(270deg,rgba(8,19,31,.62) 0%,rgba(8,19,31,.18) 32%,rgba(8,19,31,0) 58%)}
 .hero__inner{position:relative;z-index:2;width:100%;padding-top:140px;padding-bottom:52px}
 .hero h1{color:#fff;font-size:clamp(46px,6.6vw,96px);letter-spacing:-.045em;line-height:.94;margin:0 0 20px;max-width:14ch}
 .hero-sub{color:rgba(255,255,255,.94);font-size:clamp(19px,2.1vw,25px);max-width:34ch;line-height:1.32;margin:0 0 16px;font-weight:500;letter-spacing:-.01em}
@@ -72,8 +75,8 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 .btn svg{width:16px;height:16px;flex:none}
 .btn-primary{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 10px 26px -16px rgba(0,115,171,.9)}
 .btn-primary:hover{background:var(--blue-deep);border-color:var(--blue-deep)}
-.btn-ghost{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.34);color:#fff;backdrop-filter:blur(8px)}
-.btn-ghost:hover{background:rgba(255,255,255,.20);border-color:rgba(255,255,255,.55)}
+.btn-outline{background:transparent;border-color:rgba(255,255,255,.62);color:#fff;box-shadow:none}
+.btn-outline:hover{background:#fff;border-color:#fff;color:#0b1220}
 
 .act{padding:58px 0 10px;scroll-margin-top:78px}
 .act+.act{border-top:1px solid var(--line)}
@@ -180,8 +183,7 @@ footer.site-foot .foot-in{position:relative;display:flex;align-items:center;just
     <span class="brand__text"><span class="brand__name">Energy Planning Week</span><span class="brand__year">2026 · Bonn · long read</span></span>
   </a>
   <nav>
-    <a href="#s1">The seven</a>
-    <a class="cta" href="../">Session records</a>
+    <a class="cta" href="../">Proceedings</a>
   </nav>
 </div></header>
 
@@ -194,8 +196,8 @@ footer.site-foot .foot-in{position:relative;display:flex;align-items:center;just
     <p class="hero-sub">How countries turn energy plans into power.</p>
     <p class="hero-lead">Planning is where national targets meet budgets and grids. When one institution answers for the data, plans survive a change of government. A managed connection queue turns proposals into capacity, and a tariff that covers its cost reaches the last household. Those gains can be measured, and they hold.</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="#s1">Read the seven<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg></a>
-      <a class="btn btn-ghost" href="#s7">Start with the last mile<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 3v11M5.5 9.5 10 14l4.5-4.5"/></svg></a>
+      <a class="btn btn-primary" href="#s1">Read the analysis<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg></a>
+      <a class="btn btn-outline" href="../">View the proceedings<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg></a>
     </div>
   </div>
 </section>
