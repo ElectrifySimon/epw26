@@ -48,11 +48,10 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 .hd nav{display:flex;align-items:center;gap:22px;font-size:13.5px;font-weight:550}
 .hd nav a{color:var(--ink-2)}
 .hd nav a:hover{color:var(--blue-deep);text-decoration:none}
-.hd nav .cta{background:rgba(255,255,255,.14);color:#fff;padding:9px 15px;border-radius:9px;
-  border:1px solid rgba(255,255,255,.42);backdrop-filter:blur(10px) saturate(160%);
-  transition:background .16s,color .16s,border-color .16s}
-.hd nav .cta:hover{background:#fff;color:#0b1220;border-color:#fff}
-.site-header.is-stuck .hd nav .cta{background:var(--blue);border-color:var(--blue);color:#fff;backdrop-filter:none}
+.hd nav .cta{background:#fff;color:#0b1220;padding:9px 15px;border-radius:9px;border:1px solid #fff;
+  box-shadow:0 6px 18px -10px rgba(0,0,0,.55);transition:background .16s,color .16s,border-color .16s}
+.hd nav .cta:hover{background:#eaf3f9;border-color:#eaf3f9}
+.site-header.is-stuck .hd nav .cta{background:var(--blue);border-color:var(--blue);color:#fff}
 .site-header.is-stuck .hd nav .cta:hover{background:var(--blue-deep);border-color:var(--blue-deep);color:#fff}
 
 .hero{position:relative;min-height:min(80vh,740px);display:flex;align-items:flex-end;overflow:hidden;
@@ -63,8 +62,6 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
   linear-gradient(90deg,rgba(8,19,31,.88) 0%,rgba(8,19,31,.46) 48%,rgba(8,19,31,.06) 100%)}
 .hero__inner{position:relative;z-index:2;width:100%;padding-top:140px;padding-bottom:52px}
 .hero h1{color:#fff;font-size:clamp(46px,6.6vw,96px);letter-spacing:-.045em;line-height:.94;margin:0 0 20px;max-width:14ch}
-.eyebrow{color:#ffd889}
-.hero .eyebrow{color:#ffd889}
 .hero-sub{color:rgba(255,255,255,.94);font-size:clamp(19px,2.1vw,25px);max-width:34ch;line-height:1.32;margin:0 0 16px;font-weight:500;letter-spacing:-.01em}
 .hero-lead{color:rgba(255,255,255,.76);max-width:44ch;font-size:17px;margin:0}
 .hero-actions{display:flex;gap:11px;flex-wrap:wrap;margin:26px 0 0}
@@ -135,7 +132,6 @@ blockquote{margin:30px 0;padding:2px 0 2px 20px;border-left:3px solid var(--acce
 .closing::after{content:"";position:absolute;right:-8%;bottom:-45%;width:760px;height:520px;
   background:radial-gradient(closest-side,rgba(0,115,171,.30),transparent 72%);pointer-events:none}
 .closing .wrap{position:relative;z-index:1;max-width:860px}
-.closing .eyebrow{color:#7fb2cd}
 .closing h2{color:#fff;font-size:clamp(28px,3vw,40px);max-width:24ch;margin-bottom:16px}
 .closing p{color:#b9c7d8;max-width:62ch}
 .closing .sig{margin:26px 0 0;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;color:#6f8299}
@@ -194,10 +190,9 @@ footer.site-foot .foot-in{position:relative;display:flex;align-items:center;just
   <img class="hero__img" src="assets/hero.jpg" alt="Audience at Energy Planning Week 2026, Bonn" width="2000" height="1324" fetchpriority="high">
   <div class="hero__scrim" aria-hidden="true"></div>
   <div class="wrap hero__inner">
-    <p class="eyebrow">2,060 gigawatts queued · one in eight built</p>
     <h1>After the<br>promise</h1>
-    <p class="hero-sub">Countries do not fail on ambition. They fail on the price of money, the length of the queue and the error in the forecast.</p>
-    <p class="hero-lead">The same solar plant costs 54 dollars a megawatt hour at India's cost of capital and 65 at Brazil's. Nothing on the site changes. The gap is money, and it can be counted before a single panel is ordered.</p>
+    <p class="hero-sub">How countries turn energy plans into power.</p>
+    <p class="hero-lead">Planning is where national targets meet budgets and grids. When one institution answers for the data, plans survive a change of government. A managed connection queue turns proposals into capacity, and a tariff that covers its cost reaches the last household. Those gains can be measured, and they hold.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#s1">Read the seven<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg></a>
       <a class="btn btn-ghost" href="#s7">Start with the last mile<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 3v11M5.5 9.5 10 14l4.5-4.5"/></svg></a>
