@@ -44,7 +44,7 @@ In South America he identified two sub-regional systems with different logics. T
 
 [FIGURE: D3P5.jpg | Alfonso Blanco, Fundación Ivy]
 
-He then named the barrier to aligning regional targets with national plans. Oil producing countries subsidise electricity and fossil fuels, and incumbent generators exert strong pressure once a regional recommendation reaches national implementation. Without a mandatory decision from a supranational body, he argued, a shared goal such as 70 percent renewables is very difficult to adopt at home, however readily ministers accept it in council.
+He then named the barrier to aligning regional targets with national plans. In Blanco's account, oil producing countries subsidise electricity and fossil fuels, and incumbent generators exert strong pressure once a regional recommendation reaches national implementation. Without a mandatory decision from a supranational body, he argued, a shared goal such as 70 percent renewables is very difficult to adopt at home, however readily ministers accept it in council.
 
 Yudiandra Yuwono of the ASEAN Centre for Energy described a similar architecture of aspiration. Planning starts from common goals of prosperity, translated into the ASEAN Economic Community Vision to 2050 and then into the bloc's plan of action on energy cooperation, with the centre's role resting on knowledge of synergies between member states. The plan of action, he conceded, is not legally binding, and "everyone wants to keep their sovereignty in this," he said, which left the centre offering a vision while respecting each member's direction.
 

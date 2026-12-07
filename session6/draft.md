@@ -50,7 +50,7 @@ Pointing to research on entrenched disputes, one contributor argued that the que
 
 Gusheva argued, turning the question around, that the community hides too often behind its tools and that attention should move to the people who build them and set the assumptions inside them. In her ideal, a recommendation carries the name of the analyst who made it, not the name of a model that means nothing to the reader.
 
-Offering two cases from the German experience, Bard pointed out that advice on feed-in tariffs is taken up every two years, while advice to subsidise electric cars was ignored by the ministry that commissioned it. Foster read that as selective listening, where a technical solution is adopted when it happens to align with political expediency.
+Offering two cases from the German experience, Bard said that advice on feed-in tariffs is taken up every two years, while the advice to subsidise electric cars had not been acted on by the ministry that commissioned it. Foster read that as selective listening, where a technical solution is adopted when it happens to align with political expediency.
 
 [FIGURE: S6P6.jpg | Jochen Bard, Fraunhofer CINES]
 

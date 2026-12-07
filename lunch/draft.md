@@ -52,7 +52,7 @@ The exercise consumed about USD 1,000 of tokens across five weeks of agent runs,
 
 [FIGURE: LS6.jpg | Matt Gray, TransitionZero]
 
-Nabin Raj Gaihre, co-founder and chief revenue officer of VIDA, showed a geospatial platform used by the government of Nigeria inside a World Bank financed electrification programme worth a billion dollars. He pointed out that the system maps 150,000 communities, extracting buildings, power lines, roads, health facilities and night lights, and generates a profile for each one covering building counts, distances to services and solar resource.
+Nabin Raj Gaihre, co-founder and chief revenue officer of VIDA, said the platform is used by the government of Nigeria inside DARES, a World Bank financed electrification programme with USD 750 million of World Bank financing. He pointed out that the system maps 150,000 communities, extracting buildings, power lines, roads, health facilities and night lights, and generates a profile for each one covering building counts, distances to services and solar resource.
 
 Asked about newer applications, he explained a Lao PDR to Cambodia interconnection screening that assembled biodiversity, road, power and climate risk layers in half an hour and returned three routes, one cheap but crossing a sensitive zone and one all but impossible for lack of roads. Work that would have taken months of pre-feasibility study became an afternoon's task.
 
