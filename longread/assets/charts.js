@@ -12,7 +12,7 @@
       formatter: "{b}<br/>{a}: {c} GWh" },
     xAxis: { type: "category", boundaryGap: false, data: ['2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025'],
       axisLabel: { color: "#5a6b7b", fontSize: 11 } },
-    yAxis: { type: "value", min: 0, max: 30000, interval: 5000, name: "GWh", nameTextStyle: { color: "#5a6b7b", fontSize: 11, padding: [0, 0, 0, 6] },
+    yAxis: { type: "value", min: 0, max: 30000, interval: 5000,
       axisLabel: { color: "#5a6b7b", fontSize: 11, formatter: "v => v.toLocaleString()" },
       splitLine: { show: true, lineStyle: { color: "#e2e8f0" } } },
     series: [
