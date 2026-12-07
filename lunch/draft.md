@@ -8,19 +8,19 @@ Nadeem Goussous opened the lunch session by asking the room to look past the exc
 
 [FIGURE: LS1.jpg | A view of the session as it opened]
 
-Offering context, he noted that the agency's long-term energy scenarios network had tackled governance a year earlier, when practical use cases in scenario work were still thin and the debate concerned rules rather than tools. He identified one analyst who built a graphical interface for the PyPSA modelling framework while working with a single AI assistant, and said most of what the panel would show had appeared in the past year.
+Offering context, he noted that the agency's long-term energy scenarios network had tackled governance a year earlier, when practical use cases in scenario work were still thin and the debate concerned rules. He identified one analyst who built a graphical interface for the PyPSA modelling framework while working with a single AI assistant, and said most of what the panel would show had appeared in the past year.
 
 Yunshu Li, an energy system analyst in the Planning and Economic Studies Section of the International Atomic Energy Agency, highlighted three uses of AI across the modelling chain, from data collection to the analysis and communication of results. Her agency joined the network this year and has supported member states on planning strategy, on training in its tools and on building national capacity for decades.
 
 Turning to the first example, she reported a nuclear construction cost database built in the past two months, holding 1,360 cost figures for 500 reactors and tracing each figure to one of 137 public sources. AI extracted tables from PDFs and scanned reports, located usable sources for manual checking, and wrote the code for the database, its import routines and the viewer.
 
-She stressed that the database has two limits: cost data for some regions is simply not published, and currency conversion was left to the user rather than fixed by the tool. A second example automated a China model covering 31 provinces and cities, replacing an Excel workflow that demanded copy-pasting and manual charts with an interface that builds, solves and processes the model.
+She stressed that the database has two limits: cost data for some regions is simply not published, and currency conversion was left to the user. A second example automated a China model covering 31 provinces and cities, replacing an Excel workflow that demanded copy-pasting and manual charts with an interface that builds, solves and processes the model.
 
 A dashboard built alongside it shows energy mix, dispatch and emissions into the future, and the workbench let colleagues in China run 40 sensitivities in two days. She added that a simple dispatch model of the Spanish electricity market, uncalibrated and unfit for policy, was useful for probing time resolution, nuclear operating constraints, ramp rates and whether batteries were included.
 
 A question from James of Esim in Ireland asked whether the interface had accelerated collaboration across continents. Li explained that removing manual steps had made users more independent, and that training time on the older MESSAGE interface had largely fallen away. She admitted the previous version was old school, with training spent on which buttons to click and which files to open.
 
-Alessandro Chiodi, operations manager and co-founder of E4SMA, used his slot to trace 50 years of the TIMES modelling community rather than to demonstrate a product. He outlined a community of 23 contracting parties and around 200 working groups, formed after the oil shock of the 1970s and facing what he called a comparable moment now.
+Alessandro Chiodi, operations manager and co-founder of E4SMA, used his slot to trace 50 years of the TIMES modelling community. He outlined a community of 23 contracting parties and around 200 working groups, formed after the oil shock of the 1970s and facing what he called a comparable moment now.
 
 The equations, he explained, had been open since the early 2020s, though running them still required proprietary GAMS software, often with a separate interface, and the community had spent years discussing a more open route. AI had translated the full set of TIMES equations into open source languages within months, a task the community had costed at about a year and a half of work.
 
@@ -38,7 +38,7 @@ An embedded MCP server, the protocol that connects language models to software, 
 
 [FIGURE: LS4.jpg | Charlie Heaps, Stockholm Environment Institute]
 
-Mark Howells, director of Climate Compatible Growth, outlined a programme funded mainly by the UK government to 2030 that supports some 20 modelling tools along what he calls the chain from data to deal. He argued that no government he has worked with uses a single tool, which is why the programme is building Mosaic, a set of interchangeable components rather than one ecosystem.
+Mark Howells, director of Climate Compatible Growth, outlined a programme funded mainly by the UK government to 2030 that supports some 20 modelling tools along what he calls the chain from data to deal. He argued that no government he has worked with uses a single tool, which is why the programme is building Mosaic, a set of interchangeable components.
 
 He explained that at the centre sits an AI layer that writes APIs for whichever tool a workflow needs, so solar data can pass into a generation expansion model, then a dispatch model, then a finance model. He reported that the team had rewritten the GNU MathProg language in Rust, producing an open source alternative to GAMS that runs faster than the commercial solver, linopy and JuMP.
 
@@ -58,9 +58,9 @@ Asked about newer applications, he explained a Laos to Cambodia interconnection 
 
 [FIGURE: LS7.jpg | Nabin Raj Gaihre, VIDA]
 
-Dietram Oppelt, a member of the Technology Executive Committee of the UNFCCC Technology Mechanism, set out three elements of responsible use: closing the data gap through open source tools, government ownership of models, and limits on the energy and water footprint of data centres. He reported that the committee's next work plan centres on implementation rather than dashboards, and that it will work with finance organisations to move projects to the ground.
+Dietram Oppelt, a member of the Technology Executive Committee of the UNFCCC Technology Mechanism, set out three elements of responsible use: closing the data gap through open source tools, government ownership of models, and limits on the energy and water footprint of data centres. He reported that the committee's next work plan centres on implementation, and that it will work with finance organisations to move projects to the ground.
 
-He observed that global temperatures had exceeded 2.2 degrees above pre-industrial levels in the previous ten days, and said that “the future is yesterday”, since models trained only on the past would miss the shift. He invited the room to join the committee's next programme of work.
+He observed that global temperatures had exceeded 2.2 degrees above pre-industrial levels in the previous ten days, and said that "the future is yesterday", since models trained only on the past would miss the shift. He invited the room to join the committee's next programme of work.
 
 [FIGURE: LS8.jpg | Dietram Oppelt, Technology Executive Committee, UNFCCC]
 

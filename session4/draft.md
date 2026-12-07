@@ -26,11 +26,11 @@ She pointed out that the competitiveness trade-off has no clean yes or no answer
 
 Francy, returning to the trade-offs, identified the consumer as the one voice absent from the table when geopolitical risk is modelled, though consumers bear the cost first and have no seat. Interconnection divides practitioners the same way, with one half reading it as security and the other as competitive cross-border dependence between states.
 
-Five issues she emphasized as candidates for the next round of uncertainty were water and energy, cybersecurity, critical minerals, workforce capability and demand-side transformation. Her closing argument was that the framework should surface trade-offs, work the interfaces between energy and the rest of the economy, and build legitimacy inside planning rather than after the models are finished.
+Five issues she emphasized as candidates for the next round of uncertainty were water and energy, cybersecurity, critical minerals, workforce capability and demand-side transformation. Her closing argument was that the framework should surface trade-offs, work the interfaces between energy and the rest of the economy, and build legitimacy inside planning, while the models are being built.
 
-Constantinescu, turning to the Strait of Hormuz crisis of this year, said the measures IRENA proposed in May were meant to serve the transition, not only to dampen prices. Distributed renewables, efficiency and battery-enabled flexibility covered the first six months, and project acceleration, investment links and grid bottlenecks took the horizon to a year, with electrification, stable frameworks and supply chains beyond it.
+Constantinescu, turning to the Strait of Hormuz crisis of this year, said the measures IRENA proposed in May were meant to serve the transition as well as to dampen prices. Distributed renewables, efficiency and battery-enabled flexibility covered the first six months, and project acceleration, investment links and grid bottlenecks took the horizon to a year, with electrification, stable frameworks and supply chains beyond it.
 
-Fossil fuel dependence bites at once because the fuel is consumed, while technology and critical material dependence grows with electrification and competes with defence and data centres for the same supply. Sensitivity analysis on fuel prices and disruption duration, stress testing of system adequacy and alternative long-term pathways were the tools she underscored as standard practice.
+Fossil fuel dependence bites at once because the fuel is consumed, while technology and critical material dependence grows with electrification and competes with defence and data centres for the same supply. Sensitivity analysis on fuel prices and disruption duration, stress testing of system adequacy and alternative long-term pathways were the tools she described as standard practice.
 
 Mungai Kihara, deputy director for renewable energy at Kenya's Energy and Petroleum Regulatory Authority, noted that his country holds very little fossil fuel of its own, so transport and thermal plants both run on imports. Heavy fuel oil sets the cost of that generation, and the cost is a pass-through to the tariff, so a supply shock reaches household bills directly.
 
@@ -40,7 +40,7 @@ In Kenya, geothermal comes from the Rift Valley, and the state carries the explo
 
 Daniel Pérez Nombela, technical adviser at Spain's ministry for ecological transition, reported energy dependence of 69 percent in 2025 against a peak of 80 percent in 2007, with a target of 50 percent by 2050. Diversification of sources and suppliers, stronger infrastructure and domestic renewables were his three priorities. No crude supplier holds more than 15 percent of imports, and gas arrived from 16 countries last year.
 
-He said the security layer rests on seven liquefied natural gas plants, underground storage, interconnection and demand flexibility, while renewables reached 56 percent of electricity last year. Spain plans on a TIMES model that takes sectoral demand as an input and returns a least-cost technology combination, and gas-fired plants now set the marginal price in about 15 percent of hours rather than 75 percent.
+He said the security layer depends on seven liquefied natural gas plants, underground storage, interconnection and demand flexibility, while renewables reached 56 percent of electricity last year. Spain plans on a TIMES model that takes sectoral demand as an input and returns a least-cost technology combination, and gas-fired plants now set the marginal price in about 15 percent of hours, down from 75 percent.
 
 The method rested on sensitivity runs built on the European Commission's central fuel price case, he explained, and tested at 25 percent above and below that central case in both directions. His plan also carries a baseline and a target scenario, separated by about USD 263 billion of additional investment and a growth gain of roughly 3 percent over the baseline.
 
@@ -58,7 +58,7 @@ Mark Howells of Climate Compatible Growth at Imperial College, taking the floor,
 
 [FIGURE: S4P7.jpg | A view of the room during questions from the floor]
 
-Kihara, responding to Howells, explained that Kenyan law now requires the integrated national energy plan to incorporate county energy plans, with each county setting out its own needs before they fold into national investment decisions. The county work had been developed with Howells and his team, and it turned the plan into an assembly of local documents rather than a single national one.
+Kihara, responding to Howells, explained that Kenyan law now requires the integrated national energy plan to incorporate county energy plans, with each county setting out its own needs before they fold into national investment decisions. The county work had been developed with Howells and his team, and it turned the plan into an assembly of local documents.
 
 Kihara, on industrial value, added that geothermal construction had built engineering capacity in Kenya that now earns KenGen consultancy work in Ethiopia, Eswatini and beyond. Electric two- and three-wheelers and buses qualify for subsidy only when assembled in the country from knocked-down kits, which creates maintenance skills as well as assembly jobs.
 
@@ -68,13 +68,13 @@ Francy, answering Heaps, argued that no perfect method exists because the answer
 
 Speaking from the floor as a Mexican based in Mexico, Luis of the International Institute for Sustainable Development said energy security had long rested on a continental understanding with the United States and Canada, which had held for two decades. Mexico now imports 74 percent of its natural gas and 59 percent of its refined fuels from one neighbour, and he wanted the panel's advice on a dependence of that concentration.
 
-Pérez Nombela answered from the Spanish case where almost all fossil fuel is imported, and identified diversification of supplier countries and energy sources as the route that reduces the political risk carried by that import bill. A mix built on domestic resources turns that diversification into energy independence rather than simply spreading the same exposure across a longer list of suppliers.
+Pérez Nombela answered from the Spanish case where almost all fossil fuel is imported, and identified diversification of supplier countries and energy sources as the route that reduces the political risk carried by that import bill. A mix built on domestic resources turns that diversification into energy independence, and does more than spread the same exposure across a longer list of suppliers.
 
 Francy, distinguishing foresight from scenarios, argued that normative outlooks describe preferred futures while foresight is where black swan events force assumptions to be challenged. The council drew on that practice in 2019 when it published a deliberately disruptive scenario, and corporate strategy development uses the same approach for the same reason, which is that assumptions must break before they can be rebuilt.
 
-Asked whether a plan that is constantly revised serves better than one large announcement, Jose Campos of the European Bank for Reconstruction and Development reported an assignment begun with a ministry in 2022 that is still cycling through assumption reviews. He put two questions, whether a continuously updated plan beats one big one, and whether grid assessment belongs inside the plan rather than after it.
+Asked whether a plan that is constantly revised serves better than one large announcement, Jose Campos of the European Bank for Reconstruction and Development reported an assignment begun with a ministry in 2022 that is still cycling through assumption reviews. He put two questions, whether a continuously updated plan beats one big one, and whether grid assessment belongs inside the plan.
 
-Lucero, on the last question, argued for one long-term plan that sets the big picture and shorter plans beneath it, built through consultation with the private sector and the population so the result outlives its administration. What a country needs is “the planning more than the plan”, and grids need their own granular instruments because a long-term plan cannot hold that detail.
+Lucero, on the last question, argued for one long-term plan that sets the big picture and shorter plans beneath it, built through consultation with the private sector and the population so the result outlives its administration. What a country needs is "the planning more than the plan", and grids need their own granular instruments because a long-term plan cannot hold that detail.
 
 [FIGURE: S4P8.jpg | A view of the closing segment]
 

@@ -4,7 +4,7 @@
 
 Energy Planning Week 2026, Session 2
 
-Durable scenario work depends on institutions rather than on one-off studies. In the second session of Energy Planning Week 2026, convened by the International Renewable Energy Agency (IRENA) and GET.transform with the Energy Modelling Hub (EMH) and Natural Resources Canada, government planners and modellers examined how countries build planning ecosystems across ministries, universities and research bodies that hold their capacity through changes of government, and how they move from external support to self-sustaining national planning.
+Durable scenario work depends on institutions that outlive a single study. In the second session of Energy Planning Week 2026, convened by the International Renewable Energy Agency (IRENA) and GET.transform with the Energy Modelling Hub (EMH) and Natural Resources Canada, government planners and modellers examined how countries build planning ecosystems across ministries, universities and research bodies that hold their capacity through changes of government, and how they move from external support to self-sustaining national planning.
 
 The session was organised around four themes: institutional mandates and ownership, skills and staff retention, institutionalising modelling tools, and aligning planning with policy and budget cycles. Brad Little, Deputy Director, Natural Resources Canada, moderated.
 
@@ -18,7 +18,7 @@ Knobloch set out an output built for durability: a cross-sector guiding vision o
 
 Knobloch observed that today's scenarios are strongly constrained by past policy decisions and diverge widely with the next decision, which places a premium on planners being clear about where each path leads. Parliament votes on the federal law needed to build infrastructure projects, and that law rests on the scenarios, he said.
 
-A second theme was honesty about assumptions. Germany has committed to climate neutrality and the open question is how, and the test put to the scenarios was blunt: “Do our scenarios rely on unicorns?”
+A second theme was honesty about assumptions. Germany has committed to climate neutrality and the open question is how, and the test put to the scenarios was blunt: "Do our scenarios rely on unicorns?"
 
 [FIGURE: session-0188.jpg | Participants during the session]
 
@@ -30,15 +30,15 @@ Governance runs from the Council of Common Interests, which brings in provincial
 
 The plan and the PAK-IEM 2.1 model, which is TIMES-based, are being built side by side, with plan architecture and model calibration under way at the time of the session. Both feed Draft IEP 1.0, which then goes to the Steering Committee, the CCoE and the Council of Common Interests for provincial buy-in.
 
-Maqsood stressed that the model cannot capture everything and that “the wisdom is coming from consultation”, with stakeholders supplying inputs the model misses. Integrated planning was the missing piece, he added, since ministries such as water do their own planning, so the first step is to bring ministries and their data together.
+Maqsood stressed that the model cannot capture everything and that "the wisdom is coming from consultation", with stakeholders supplying inputs the model misses. Integrated planning was the missing piece, he added, since ministries such as water do their own planning, so the first step is to bring ministries and their data together.
 
-Industry is consulted during planning rather than after, and partners named included the Asian Development Bank (ADB), the Danish Energy Agency and GIZ. TIMES was chosen through a national workshop, with capacity building completed before the sectoral models.
+Industry is consulted during planning, and partners named included the Asian Development Bank (ADB), the Danish Energy Agency and GIZ. TIMES was chosen through a national workshop, with capacity building completed before the sectoral models.
 
 [FIGURE: session-9522.jpg | A view of the session]
 
 Paredes outlined a participatory process in Chile that is required by law and that brings non-experts in deliberately, because they help turn plans into real action. More than 20 units inside the ministry contribute through separate conversations with each, and the next challenge is the move from scenarios to implementation, with capacity expansion brought inside the scenarios and work continuing on the policy levers available to each plan.
 
-De Vita framed modelling as a process to improve over time rather than a one-off answer, and said that is why countries need standing planning institutions. Data sharing has been the long-standing constraint, she noted, while artificial intelligence (AI) agents and digitalisation now open the door for people beyond the modelling team to take part.
+De Vita framed modelling as a process to improve over time, and said that is why countries need standing planning institutions. Data sharing has been the long-standing constraint, she noted, while artificial intelligence (AI) agents and digitalisation now open the door for people beyond the modelling team to take part.
 
 Understanding of modelling needs to improve, De Vita added: a model is not simply right or wrong.
 
@@ -48,13 +48,13 @@ In closing remarks, Thamae argued that ideally everyone should have an energy pl
 
 [FIGURE: session-9719.jpg | A view of the session]
 
-A question-and-answer session addressed simpler versus more complex models; the cost of open tools and the departure of skilled staff; the risk of countries talking to machines rather than to each other; responsible use of AI; and data quality.
+A question-and-answer session addressed simpler versus more complex models; the cost of open tools and the departure of skilled staff; the risk of countries talking to machines instead of each other; responsible use of AI; and data quality.
 
 Knobloch admitted he would like simpler models but that simplifying can miss important things, citing buildings and the demand they place on the transmission system, and conceded that he has not found the right balance. Paredes argued that power systems are complicated by nature and a model only answers the question put to it, so the first task is to understand the chain of questions and the institutions involved.
 
 On open tools, Paredes argued that cost can be solved because solvers are paid for once, and that his team now serves internal clients across the ministry, for example on where to site data centres in Chile, which keeps the know-how in-house. De Vita countered that the hidden cost is people, since using the tools takes staff who can work with them, while the upside is that universities can work on the tools and bring students in.
 
-A comment from the floor noted that countries differ and what works in one may not work in another, and warned that the tools can now be built very quickly but that there is a risk of analysts talking to machines rather than to each other. The ask was more transparency between countries.
+A comment from the floor noted that countries differ and what works in one may not work in another, and warned that the tools can now be built very quickly but that there is a risk of analysts talking to machines instead of each other. The ask was more transparency between countries.
 
 Paredes identified irresponsible use as the main AI risk, saying he cannot take AI output without reviewing all of it, so rules for responsible use come first; after that he saw opportunities, including using AI to work through difficult topics and reach new ideas. Thamae reported that data availability remains a real problem and that cleaning and verifying data from identified stakeholders takes a lot of work, while Maqsood explained Pakistan's aim of a single source of truth so that everyone works from the same data.
 

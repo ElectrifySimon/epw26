@@ -8,9 +8,9 @@ The fifth session of Energy Planning Week 2026 took up the risk side of planning
 
 [FIGURE: S5P1.jpg | A view of the session as it opened]
 
-Alessia De Vita, the moderator, opened with the temperature record, noting that Copernicus data from the European Space Agency had put the world at 2 degrees Celsius rather than 1.5 over ten recent days. Nuclear plants in Europe had stopped running for drought and heat during the summer, she added, and hydropower plants in Central America were short of water.
+Alessia De Vita, the moderator, opened with the temperature record, noting that Copernicus data from the European Space Agency had put the world at 2 degrees Celsius above pre-industrial levels over ten recent days, past the 1.5 degree limit. Nuclear plants in Europe had stopped running for drought and heat during the summer, she added, and hydropower plants in Central America were short of water.
 
-Charlie Heaps, senior scientist and LEAP developer at the Stockholm Environment Institute, stressed that long term energy scenarios have generally treated weather systems and hydrology as static when both are changing quickly. The demand side, where most climate impacts land on people rather than on grids, is in his view the weakest part of the modelling. Noting that adaptation work has concentrated almost entirely on the supply side, he pointed out that hydropower might in future serve peak load rather than base load as hydrology shifts, and that artificial intelligence could widen who takes part in the modelling rather than supply the answers.
+Charlie Heaps, senior scientist and LEAP developer at the Stockholm Environment Institute, stressed that long term energy scenarios have generally treated weather systems and hydrology as static when both are changing quickly. The demand side, where most climate impacts land on people, is in his view the weakest part of the modelling. Noting that adaptation work has concentrated almost entirely on the supply side, he pointed out that hydropower might in future serve peak load as hydrology shifts, and that artificial intelligence could widen who takes part in the modelling without supplying the answers.
 
 [FIGURE: S5P2.jpg | Charlie Heaps, Stockholm Environment Institute]
 
@@ -32,7 +32,7 @@ Noting that energy and water models can already be joined, Heaps countered that 
 
 Noting that Morocco uses LEAP for demand projection, for supply and demand balancing and for its reference and mitigation scenarios, a participant from the floor asked about other uses of the same platform. Could the tool, the participant wanted to know, also extend to energy, water and food nexus analysis and to the calculation of external costs?
 
-Pointing to the criticism that modellers count only what they can measure, Heaps admitted the community had been guilty of “confusing what you can count with what counts”, so that issues which resist modelling drop out of policy advice. The institute has done substantial work joining energy with water and with air pollution, he noted, and he urged the community to keep building those links.
+Pointing to the criticism that modellers count only what they can measure, Heaps admitted the community had been guilty of "confusing what you can count with what counts", so that issues which resist modelling drop out of policy advice. The institute has done substantial work joining energy with water and with air pollution, he noted, and he urged the community to keep building those links.
 
 Offering the insurance industry as a comparison for adaptation spending, Georges Papai of Elia Grid International observed that clients ask more readily about the cost of resilience than about the probability of a hazard. He suggested reversing the question, starting from how much extra cost a system can absorb and what protection that money buys.
 
@@ -52,7 +52,7 @@ Jacob, on the policy step, emphasized that El Salvador used some of the recommen
 
 Pointing to a system of about 22,000 megawatts that runs roughly 60 percent on hydro, Laura Cristina Marín Ortiz of UPME described a fleet with 30 percent thermal capacity on gas, coal and liquids, with solar making up the rest and no wind in service. Seasonal storage normally carries the system across the dry months, she said, but this year the rains failed early, leaving hydro inflows 47 percent below normal.
 
-Marín Ortiz, on demand, reported growth of 6 percent against a usual 2 or 3 percent, with the Caribbean zone up more than 30 percent on air conditioning, because national projections use an average temperature rather than the temperature of each zone. The institute puts a 75 percent probability on the strongest El Niño in 80 years, she noted, which leaves high temperatures, high demand and low inflows at once.
+Marín Ortiz, on demand, reported growth of 6 percent against a usual 2 or 3 percent, with the Caribbean zone up more than 30 percent on air conditioning, because national projections use an average temperature across zones. The institute puts a 75 percent probability on the strongest El Niño in 80 years, she noted, which leaves high temperatures, high demand and low inflows at once.
 
 [FIGURE: S5P6.jpg | Laura Cristina Marín Ortiz, UPME, Colombia]
 
@@ -86,7 +86,7 @@ Noting that hydrology models are large, detailed and hard to aggregate, De Vita 
 
 [FIGURE: S5P9.jpg | A view of the room during the closing discussion]
 
-Asked whether the planning process itself creates the blind spots, Reshma Francy of the World Energy Council put the question to the panel. Little, in reply, countered that the barrier is human rather than structural, since planning cycles do not routinely make space for events nobody expects.
+Asked whether the planning process itself creates the blind spots, Reshma Francy of the World Energy Council put the question to the panel. Little, in reply, countered that the barrier is human, since planning cycles do not routinely make space for events nobody expects.
 
 Little, conceding the point, admitted that a standard built on the past 15 years of data begs the question of whether the future climate will resemble that record. He pointed to a policy horizons group in the Canadian federal government, and argued that institutions need to be more receptive to events they cannot yet price.
 

@@ -42,7 +42,7 @@ Modesto, on the screening, said the hundred had been cut to twenty large uncerta
 
 Pointing to the differences between the three she placed net zero first, with the energy sector reaching the target by 2050 under international cooperation, a transformed economy, stronger industrial growth, sound governance, effective regulation and diversified financing. The ongoing transition keeps the cooperative setting but changes the growth path and the financing and misses the target, while the middle scenario places a fragmented world against modest governance gains and unstable finance.
 
-Filipe de Pádua, returning with the seven challenges that EPE had identified across the ten-year plan and PNE 2055, put the growth of demand first. Total energy demand rises by 20 percent between 2026 and 2036 and electricity demand by 39 percent, while the long term scenarios put electricity demand in 2055 at between 2.6 and 4.2 times its 2025 level. The conclusion he drew was blunt: “We need to prepare for a larger economy that will use much more electricity.”
+Filipe de Pádua, returning with the seven challenges that EPE had identified across the ten-year plan and PNE 2055, put the growth of demand first. Total energy demand rises by 20 percent between 2026 and 2036 and electricity demand by 39 percent, while the long term scenarios put electricity demand in 2055 at between 2.6 and 4.2 times its 2025 level. The conclusion he drew was blunt: "We need to prepare for a larger economy that will use much more electricity."
 
 Pádua, on the second challenge, stressed that supply has to expand while the renewable position holds, with total supply up 24 percent to 2036 and the renewable share edging from 50.2 to 51.2 percent. PNE 2055 lifts that share to between 61 and 81 percent of total supply depending on the scenario, an advantage that still demands planning for security of supply.
 
@@ -54,7 +54,7 @@ Offering a list of new loads he put data centres first, alongside electric vehic
 
 Pointing to the mineral intensity of the transition he put the increase at 53 percent for generation and almost five times for electric vehicle batteries, with further multiples over thirty years in the long term scenarios. Concentration of global supply creates risk, he observed, while Brazil's geological diversity offers a route into mineral processing and into the global value chains of the transition.
 
-Pointing to the investment figures he put the need at around USD 600 billion for 2027 to 2036 across oil and gas, power generation, transmission, biofuels and distributed energy resources. Those figures are estimates rather than contracted projects, and planning that is clear about them reduces uncertainty and improves predictability for public and private investors alike.
+Pointing to the investment figures he put the need at around USD 600 billion for 2027 to 2036 across oil and gas, power generation, transmission, biofuels and distributed energy resources. Those figures are estimates, and none of the projects is yet contracted, and planning that is clear about them reduces uncertainty and improves predictability for public and private investors alike.
 
 Noting that planning itself has to change he called for more scenarios, more sensitivity analysis, better data, more frequent monitoring and closer coordination between the different areas of the energy sector as the system grows more variable. Planning is not a fixed process and has to evolve with the system it describes.
 

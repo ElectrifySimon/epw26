@@ -34,7 +34,7 @@ Yudiandra Yuwono, lead modeller at the ASEAN Centre for Energy, said collection 
 
 The people being asked for data are the same ones who must later act on the results, Yuwono noted, which shapes how a regional centre has to operate. It collects data from all eleven ASEAN member states under its mandate, couples it with public and procured sources, and takes assumptions and quantified policies back to governments for validation and endorsement.
 
-Outputs are insights per member state, public documents and the ASEAN Energy Database System, a platform close to government endorsement. The lesson, Yuwono said, is to treat data and knowledge as commons and to share responsibility for their use, rather than treating the database as the property of its compiler.
+Outputs are insights per member state, public documents and the ASEAN Energy Database System, a platform close to government endorsement. The lesson, Yuwono said, is to treat data and knowledge as commons and to share responsibility for their use, with the database belonging to everyone who fills it.
 
 Marie Rousselot, head of market intelligence at Enerdata, described two sides of her firm's work that rarely appear in the same sentence. Getting data means collecting, assessing quality and treating it, while trusting data means challenging it and then questioning the confidence in the results, and the two are linked daily.
 
@@ -44,7 +44,7 @@ The quality and granularity of the input sets the confidence that can be placed 
 
 In an Algerian project that modelled decarbonisation pathways to 2050, every stakeholder wanted one more layer, for industry processes, building typologies or transport technologies. Each layer costs estimates, proxies and time, Rousselot said, with the bill landing on the ministry and agencies that must review ever more detailed assumptions.
 
-Her recommendation was to match model ambition to data reality, beginning with the policy question and the decision it must support. The model detail, the data required and the confidence in both follow from that, she argued, rather than the other way round.
+Her recommendation was to match model ambition to data reality, beginning with the policy question and the decision it must support. The model detail, the data required and the confidence in both follow from that, she argued.
 
 Hanaa Chabini, head of the observation and forecasting department at Morocco's Ministry of Energy Transition and Sustainable Development, set out why the sector is hard to survey. Energy is transversal, with many providers and sources feeding one information system, and each has its own reporting rhythm.
 
@@ -58,7 +58,7 @@ Quality assurance runs through ratio checks, efficiency indicators and compariso
 
 A second transparency report is due in December 2026, and a statistics law under preparation would make data sharing regular. Exchange protocols and automated collection are being negotiated with providers, she added, which matters more than any single study.
 
-Dr. Joel Yongoua Nana, senior manager at Sustainable Energy Africa, described a regional problem rather than a national one. Four years ago most large modelling studies for the continent were produced by consultants from Europe or the United States, and a widely cited net zero pathway for Nigeria was admired for its graphs and understood by almost nobody.
+Dr. Joel Yongoua Nana, senior manager at Sustainable Energy Africa, described a regional problem. Four years ago most large modelling studies for the continent were produced by consultants from Europe or the United States, and a widely cited net zero pathway for Nigeria was admired for its graphs and understood by almost nobody.
 
 [FIGURE: S3P7.jpg | Dr. Joel Yongoua Nana, senior manager, Sustainable Energy Africa]
 
@@ -68,7 +68,7 @@ Capacity can shift quickly, he argued, since South Africa once held perhaps half
 
 Three-year funding for modelling hubs was announced at the same time, and the wider ambition is a career competitive enough to keep world-class talent. Waiting for open datasets has cost the field decades already, he added, so the community is building its own.
 
-Asked how conflicting national figures are resolved, Chabini said quality rests on technical coordination and on institutional responsibility. Data is prioritised by purpose, coverage and provenance, with metadata recording source, method and permitted use, which is what makes a choice defensible later.
+Asked how conflicting national figures are resolved, Chabini said quality depends on technical coordination and on institutional responsibility. Data is prioritised by purpose, coverage and provenance, with metadata recording source, method and permitted use, which is what makes a choice defensible later.
 
 On natural gas, volumes come from the hydrocarbons office as the primary source, she explained, while monetary values for the import bill come from the exchanges office as a secondary source. Long consistent series matter more than a single year of collection, because planning cannot rest on one exercise.
 
@@ -90,13 +90,13 @@ Working with Ember on Chinese panel imports, of which the continent buys more th
 
 The result reframes the problem: about three quarters of installed solar in most African countries is rooftop, and apart from South Africa and some fourteen others no country has data on it. Senegal's semi-official database records 100 megawatts of rooftop solar against a calculated one gigawatt, Yongoua Nana said, so a modeller using the official figure omits most of the fleet.
 
-The IEA's Renewables 2026 revision has since moved its historical estimates close to the team's numbers, which he took as confirmation of the method rather than of the database. South Africa remains the only country he has seen that accounts for behind-the-meter solar in its integrated resource plan.
+The IEA's Renewables 2026 revision has since moved its historical estimates close to the team's numbers, which he took as confirmation of the method. South Africa remains the only country he has seen that accounts for behind-the-meter solar in its integrated resource plan.
 
 Chabini answered the question of durability with documentation. A high quality national energy balance aligned to international standards is the foundation, shared with universities, sectoral bodies and international organisations.
 
 Metadata, a glossary of efficiency indicators, manuals for producing the balance and written quality assurance procedures carry the system across staff changes, Chabini argued. Documents of that kind outlive the people who wrote them, she said, and give the work traceability from one planning cycle to the next.
 
-Rousselot pointed to the ODYSSEE project as the model for continuity, started in 1994 and renewed every three years. It holds more than 3,000 series updated annually across the 27 member states, but its value lies in the network of national teams and the common definitions it built rather than in the database alone.
+Rousselot pointed to the ODYSSEE project as the model for continuity, started in 1994 and renewed every three years. It holds more than 3,000 series updated annually across the 27 member states, but its value lies in the network of national teams and the common definitions it built.
 
 The project began as a diagnostic of what existed, added partners and capacity building, then automated quality checks, she explained. The same sequence can be reproduced faster elsewhere, as is being done in Latin America, India and the Mediterranean.
 
@@ -114,9 +114,9 @@ In the discussion, Nikoloski of North Macedonia's Ministry of Energy asked wheth
 
 Yuwono answered that a ministry is rarely the right holder for every variable, since transport data sits elsewhere. Requests succeed when the data has a function for the institution providing it, he said, because the rationale has to be theirs and not the modeller's.
 
-A question from the floor asked how planning can absorb financing data, given that plans increasingly aim at private investment rather than public budgets, and recalled rural electrification programmes that stalled when follow-up was not maintained.
+A question from the floor asked how planning can absorb financing data, given that plans increasingly aim at private investment, and recalled rural electrification programmes that stalled when follow-up was not maintained.
 
-Rousselot said Enerdata collects energy and climate data rather than financing data, and works with partners such as I4C, where investment data for large infrastructure exists but technology-level detail remains preliminary. Yuwono added that granularity only helps if it reaches community level, which is blocked while data is treated as an asset rather than a commons.
+Rousselot said Enerdata collects energy and climate data, and works with partners such as I4C, where investment data for large infrastructure exists but technology-level detail remains preliminary. Yuwono added that granularity only helps if it reaches community level, which is blocked while data is treated as an asset.
 
 García Méndez closed by noting that the audience polling tool worked this time, and that the responses echoed the discussion: availability, the link to policy, credibility and quality. He announced a new IRENA work stream on artificial intelligence and digitalisation, centred on the power sector, with a survey to follow.
 

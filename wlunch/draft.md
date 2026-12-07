@@ -50,11 +50,11 @@ David Kibe Kariuki, a deputy director at Kenya's Energy and Petroleum Regulatory
 
 [FIGURE: WL7.jpg | David Kibe Kariuki, Energy and Petroleum Regulatory Authority, Kenya]
 
-Turning to the strategy his authority launched in February 2025, he outlined a plan for the harder cases, including migratory communities in the dispersed north, where a fixed connection would be abandoned in the dry season, and underserved settlements where residents cannot pay or do not know how to connect. High-cost areas call for mini-grids and stand-alone systems rather than poles and wire. Mini-grid investors avoid the poorest areas, so public money and development partners have to backstop them as social programmes.
+Turning to the strategy his authority launched in February 2025, he outlined a plan for the harder cases, including migratory communities in the dispersed north, where a fixed connection would be abandoned in the dry season, and underserved settlements where residents cannot pay or do not know how to connect. High-cost areas call for mini-grids and stand-alone systems. Mini-grid investors avoid the poorest areas, so public money and development partners have to backstop them as social programmes.
 
 The numbers, as he identified them, come to 4 million connections from intensifying existing infrastructure, slightly over half a million from densification, 320,000 from grid extension, 200,000 from mini-grids and 10,000 from stand-alone solar. That totals 5.1 million new connections by 2030 and takes Kenya to 15 million, which the authority treats as universal access.
 
-Carlos Guerrero Lucendo, a researcher at VITO, observed that demand evolves once electrification begins, and that research has not settled how far and how fast a community's consumption climbs over five or twenty years. Planners therefore have to anticipate and adapt, which is why he welcomed linking plans to monitoring rather than fixing a number once.
+Carlos Guerrero Lucendo, a researcher at VITO, observed that demand evolves once electrification begins, and that research has not settled how far and how fast a community's consumption climbs over five or twenty years. Planners therefore have to anticipate and adapt, which is why he welcomed linking plans to monitoring, with the number revised as demand moves.
 
 On the finance link he called for national climate modelling for Nationally Determined Contributions and long-term low emission development strategies to be joined to geospatial electrification plans. The reason is financial, since those instruments exist partly to attract private climate finance, and a financier reads an electrification plan that speaks to them more readily than one that does not.
 
@@ -68,8 +68,8 @@ Nabin, of VIDA, argued that planning is usually done by a ministry for its own u
 
 [FIGURE: WL9.jpg | Jose, European Bank for Reconstruction and Development (EBRD)]
 
-Pointing to the market he emphasized that publishing the map changes developer behaviour, because firms can read a pipeline and skip costly surveys while governments steer them with differentiated subsidies that pay more for villages nobody would otherwise reach. Private companies are told to “choose a village, build it, get going”, and planning then works as a coordinating unit for donors rather than a list of priorities held by one ministry.
+Pointing to the market he emphasized that publishing the map changes developer behaviour, because firms can read a pipeline and skip costly surveys while governments steer them with differentiated subsidies that pay more for villages nobody would otherwise reach. Private companies are told to "choose a village, build it, get going", and planning then works as a coordinating unit for donors.
 
 Jose, of the European Bank for Reconstruction and Development, reported that the bank has recently expanded into Sub-Saharan Africa, in Nigeria, Kenya, Senegal and Cote d'Ivoire, and that it is still learning a region whose problems differ from Central Asia's Soviet-era assets. Plans are only a part of a bank's story, since the first question is who the counterparty is and whether the balance sheet supports repayment, whether the borrower is the state or a private developer.
 
-On the evidence of the hour the binding constraint was rarely the plan itself, since 22 countries hold strategies and regulatory scores above 70 and still struggle to reach a financed project. What recurred was data fine enough to find the household, finance willing to accept a social return, and a planning process that treats developers and donors as users rather than spectators.
+On the evidence of the hour the binding constraint was rarely the plan itself, since 22 countries hold strategies and regulatory scores above 70 and still struggle to reach a financed project. What recurred was data fine enough to find the household, finance willing to accept a social return, and a planning process that treats developers and donors as users.

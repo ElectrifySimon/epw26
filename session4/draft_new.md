@@ -20,7 +20,7 @@ She pointed out that the competitiveness trade-off has no clean yes or no answer
 
 Francy, returning to the trade-offs, identified the consumer as the one voice absent from the table when geopolitical risk is modelled, though consumers bear the cost first. Interconnection divides practitioners the same way, with one half reading it as security and the other as competitive cross-border dependence.
 
-Five issues she emphasized as candidates for the next round of uncertainty were water and energy, cybersecurity, critical minerals, workforce capability and demand-side transformation. Her closing argument was that the framework should surface trade-offs, work the interfaces between energy and the rest of the economy, and build legitimacy inside planning rather than after it.
+Five issues she emphasized as candidates for the next round of uncertainty were water and energy, cybersecurity, critical minerals, workforce capability and demand-side transformation. Her closing argument was that the framework should surface trade-offs, work the interfaces between energy and the rest of the economy, and build legitimacy inside planning, while the models are being built.
 
 [FIGURE: ph1.png | A view of the session]
 
@@ -34,7 +34,7 @@ In Kenya, geothermal comes from the Rift Valley, and the state carries the explo
 
 Daniel Pérez Nombela, technical adviser at Spain's ministry for ecological transition, reported energy dependence of 69 percent in 2025 against a peak of 80 percent in 2007, with a target of 50 percent by 2050. Diversification of sources and suppliers, stronger infrastructure and domestic renewables were his three priorities, and gas now arrives from 16 countries with no crude supplier above 15 percent of imports.
 
-He said the security layer rests on seven liquefied natural gas plants, underground storage, interconnection and demand flexibility, while renewables reached 56 percent of electricity last year. Spain plans on a TIMES model that takes sectoral demand as an input and returns a least-cost technology combination, and gas-fired plants now set the marginal price in about 15 percent of hours rather than 75 percent.
+He said the security layer depends on seven liquefied natural gas plants, underground storage, interconnection and demand flexibility, while renewables reached 56 percent of electricity last year. Spain plans on a TIMES model that takes sectoral demand as an input and returns a least-cost technology combination, and gas-fired plants now set the marginal price in about 15 percent of hours, down from 75 percent.
 
 The method rested on sensitivity runs built on the European Commission's central fuel price case and tested at 25 percent above and below. His plan also carries a baseline and a target scenario, separated by about USD 263 billion of investment and a growth gain of roughly 3 percent.
 

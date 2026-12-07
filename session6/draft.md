@@ -18,19 +18,19 @@ Household income, Parajuli added, falls until 2035 before recovering, a profile 
 
 Mohammad Amin Tahavori, a researcher at VITO, argued that a single model cannot see the uncertainties that decide an outcome, and that joining models carries its own diminishing return. A Horizon project at his institute links ten model types, from global trade down to industrial clusters, yet he compared more complexity to income and happiness, which stop rising together eventually.
 
-Modelling to generate alternatives, he explained, accepts a cost penalty of one to three percent in exchange for a cloud of near-optimal solutions around the least-cost answer. Where residents object to onshore wind, the model can be steered towards a costlier mix of electric vehicles and hydrogen rather than a least-cost plan that puts turbines where the model likes.
+Modelling to generate alternatives, he explained, accepts a cost penalty of one to three percent in exchange for a cloud of near-optimal solutions around the least-cost answer. Where residents object to onshore wind, the model can be steered towards a costlier mix of electric vehicles and hydrogen, away from a least-cost plan that puts turbines where the model likes.
 
 [FIGURE: S6P3.jpg | Mohammad Amin Tahavori, VITO]
 
 Matías Paredes, of Chile's Ministry of Energy, noted that national rules allow at most five scenarios, against the thousand he ran during his doctorate. His answer splits three exploratory cases, one of them business as usual, from two normative cases that raise policy levers on the worst performers, and then compares each pair directly under the same uncertainty.
 
-Noting that a single least-cost path hides most of what matters, Paredes outlined two-stage stochastic programming, which treats operational uncertainty as a risk to the investment itself rather than to its dispatch. He also set out scenario discovery, which searches hundreds of thousands of runs for the parameter ranges that produce failure or opportunity, and which now runs in the planning tool his ministry uses.
+Noting that a single least-cost path hides most of what matters, Paredes outlined two-stage stochastic programming, which treats operational uncertainty as a risk to the investment itself. He also set out scenario discovery, which searches hundreds of thousands of runs for the parameter ranges that produce failure or opportunity, and which now runs in the planning tool his ministry uses.
 
 [FIGURE: S6P4.jpg | Matías Paredes, Ministry of Energy, Chile]
 
 Noting that the cluster gathers four institutes and between fifty and one hundred modellers, Jochen Bard explained that Fraunhofer CINES was assembled around the system integration of variable renewables. Its open grid tools have travelled further than its reports, with the Panda suite past 500,000 downloads and a sector-coupled model for South Africa in use across utilities and ministries.
 
-Offering a rule of thumb from the German experience, Bard observed that “methods travel, assumptions do not”, before listing data availability, resource potential, institutional capacity, demand growth, financing conditions and political priorities as the elements that must be rebuilt in each country. His South African study for GIZ included an export option for green hydrogen, ammonia and methanol that competes for the best sites with domestic supply.
+Offering a rule of thumb from the German experience, Bard observed that "methods travel, assumptions do not", before listing data availability, resource potential, institutional capacity, demand growth, financing conditions and political priorities as the elements that must be rebuilt in each country. His South African study for GIZ included an export option for green hydrogen, ammonia and methanol that competes for the best sites with domestic supply.
 
 Noting that only 12 percent of the frameworks used in published research on a country are taken up by its government, Ema Gusheva of Utrecht University reported that up to 81 percent of the frameworks governments use have no scientific paper behind them. Her reading is of two parallel tracks, with ministries relying on consultants and in-house tools that never reach the literature at all.
 
@@ -40,17 +40,17 @@ Asked to judge whether the approaches were usable in a real policy environment, 
 
 Bard countered, recalling work commissioned before the war in Ukraine, that policy makers already understand the options and the risks. The binding constraint, in his view, comes after knowledge, in reaching a societal compromise on what to do, what the priorities are and what has to give way, and that is where the delay sits.
 
-Gusheva, agreeing, identified a tension that academic modellers rarely name out loud: how much influence a model should have over a final decision, and where responsibility should sit when that decision rests on modelled evidence. A model may point one way, and the decision may go another for political reasons that have nothing to do with the analysis at all.
+Gusheva, agreeing, identified a tension that academic modellers rarely name out loud: how much influence a model should have over a final decision, and where responsibility should sit when that decision depends on modelled evidence. A model may point one way, and the decision may go another for political reasons that have nothing to do with the analysis at all.
 
 [FIGURE: S6P5.jpg | Ema Gusheva, Utrecht University]
 
-Pointing to the gap between an analysis and a decision, Paredes countered that decision makers shy away from uncertainty analysis because it may tell them their policy will fail. His remedy is iteration: use the uncertainty space to choose policy levers, then publish the chosen path rather than thousands of futures that no ministry can defend in public.
+Pointing to the gap between an analysis and a decision, Paredes countered that decision makers shy away from uncertainty analysis because it may tell them their policy will fail. His remedy is iteration: use the uncertainty space to choose policy levers, then publish the chosen path, leaving thousands of futures unpublished.
 
-Pointing to research on entrenched disputes, one contributor argued that the question was whether the two tracks had simply not met, or whether evidence hardens a dispute by leaving its opponents no room to hold a different view. A second, from an Indian think tank, reported modelling that runs alongside government and converges with it at the points where a decision is actually taken rather than sitting on a separate track.
+Pointing to research on entrenched disputes, one contributor argued that the question was whether the two tracks had simply not met, or whether evidence hardens a dispute by leaving its opponents no room to hold a different view. A second, from an Indian think tank, reported modelling that runs alongside government and converges with it at the points where a decision is actually taken.
 
 Gusheva argued, turning the question around, that the community hides too often behind its tools and that attention should move to the people who build them and set the assumptions inside them. In her ideal, a recommendation carries the name of the analyst who made it, not the name of a model that means nothing to the reader.
 
-Offering two cases from the German experience, Bard pointed out that advice on feed-in tariffs is taken up every two years, while advice to subsidise electric cars rather than cap fuel prices was ignored by the ministry that commissioned it. Foster read that as selective listening, where a technical solution is adopted when it happens to align with political expediency.
+Offering two cases from the German experience, Bard pointed out that advice on feed-in tariffs is taken up every two years, while advice to subsidise electric cars was ignored by the ministry that commissioned it. Foster read that as selective listening, where a technical solution is adopted when it happens to align with political expediency.
 
 [FIGURE: S6P6.jpg | Jochen Bard, Fraunhofer CINES]
 
@@ -64,21 +64,21 @@ Paredes said, of his own country, that Chile behaves like four countries in one,
 
 Noting that a market which does not match the transmission grid sends the wrong signal, a German contributor warned that uniform national pricing hides a cross-subsidy from north to south and distorts where storage, flexibility and load are built. Another contributor added a federal-state study in which survey measures of trust in technologies changed the optimised technology mix.
 
-Bard argued that locational pricing would send the right signal to industry, but saw no political momentum for more than one bidding zone in Germany after years of discussion. He judged the obstacle political rather than analytical, whatever the modelling shows about the cost of ignoring geography inside a border and whatever the gain from prices that match the network.
+Bard argued that locational pricing would send the right signal to industry, but saw no political momentum for more than one bidding zone in Germany after years of discussion. He judged the obstacle political, whatever the modelling shows about the cost of ignoring geography inside a border and whatever the gain from prices that match the network.
 
 [FIGURE: S6P7.jpg | A view of the room during the exchange on locational pricing]
 
-Asked to leave the room with a single message, Bard urged those present to keep every option on the table rather than the single best performing one. German buyers had already moved faster than any model assumed, with one car in three now electric and heat pumps dominant in new installations, because households are hedging against future fossil fuel prices.
+Asked to leave the room with a single message, Bard urged those present to keep every option on the table. German buyers had already moved faster than any model assumed, with one car in three now electric and heat pumps dominant in new installations, because households are hedging against future fossil fuel prices.
 
 Gusheva stressed, in a final reflection, that models will keep improving with artificial intelligence and a wider diversity of methods, and rejected the premise that a perfect predictive tool is the goal. Her closing point was that modellers are people too, so the profession and its judgements deserve as much scrutiny as the tools it builds and the papers it publishes.
 
-Tahavori urged, in his closing message, that the room embrace complexity, model the extreme futures that keep arriving, and stop treating poor data as an excuse for poor assumptions. His charge to modellers was to make models useful rather than fancier, and to spend less time on how they look in a presentation and more on what they answer.
+Tahavori urged, in his closing message, that the room embrace complexity, model the extreme futures that keep arriving, and stop treating poor data as an excuse for poor assumptions. His charge to modellers was to make models useful, and to spend less time on how they look in a presentation and more on what they answer.
 
-Paredes, in closing, called for an open mind to sit alongside the open source tools and open data that the week had promoted for two days. His test for a strategy was whether it can size the opportunities inside uncertainty rather than only insure against the risks, and his refrain for the room was “open source, open data, open mind”.
+Paredes, in closing, called for an open mind to sit alongside the open source tools and open data that the week had promoted for two days. His test for a strategy was whether it can size the opportunities inside uncertainty as well as insure against the risks, and his refrain for the room was "open source, open data, open mind".
 
 Foster observed that the field has done much on uncertainty and little on distribution, which she judged both the political crux and, in some ways, the easier of the two problems to solve. She thanked the room for staying to the end of a long day and handed over to the master of ceremonies for the closing reflections.
 
-Simon Benmarraze, in closing remarks, returned to the question he had posed the previous day about who owns a plan, who maintains it and who answers for it. National ownership, he noted, rests on mandated institutions, the people behind the models and the data they run on, rather than on the model or the donor that supplied it.
+Simon Benmarraze, in closing remarks, returned to the question he had posed the previous day about who owns a plan, who maintains it and who answers for it. National ownership, he noted, depends on mandated institutions, the people behind the models and the data they run on, with the model and the donor outside that list.
 
 [FIGURE: S6P8.jpg | Simon Benmarraze, IRENA]
 

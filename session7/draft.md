@@ -12,7 +12,7 @@ Asked what stood between a plan and a project, respondents to a survey of 32 pla
 
 The practices that had helped came in a clear order across the responses, with inclusive planning first and finance ministries and regulators engaged early. The presenter identified clear links from plan to financing, an integrated long-term plan, stable policies, review cycles, scenario analysis and open tools as the rest of the list.
 
-Asami Miketa, framing the question, outlined a chain running from long-term energy scenarios, which explore uncertainty, through investable plans and on to a decision. She entered one boundary condition, that planning cannot change the macroeconomic fundamentals around the power sector, so the question became what a plan can do inside that constraint rather than how it might repair the economy.
+Asami Miketa, framing the question, outlined a chain running from long-term energy scenarios, which explore uncertainty, through investable plans and on to a decision. She entered one boundary condition, that planning cannot change the macroeconomic fundamentals around the power sector, so the question became what a plan can do inside that constraint.
 
 [FIGURE: S7P2.jpg | Asami Miketa, World Bank, moderating]
 
@@ -32,7 +32,7 @@ Foster, on the supporting tools, explained that one dashboard maps the climate f
 
 José Campos, of the European Bank for Reconstruction and Development, noted that the bank works with two hats, as an investment house and as a policy partner. The bank deployed almost USD 17 billion last year, including about USD 2.5 billion for energy across 41 projects with a private share of 55 percent, and renewables dominate its energy book at 9.6 gigawatts.
 
-Campos, outlining the first instrument, highlighted energy country platforms, a mechanism that aligns developers, financiers, governments and donors behind one transition programme. Government leadership anchors national ownership, with partner support, strategic coordination of pipeline and policy reform and a delivery timetable completing the preconditions, and ownership sits with the country rather than the bank.
+Campos, outlining the first instrument, highlighted energy country platforms, a mechanism that aligns developers, financiers, governments and donors behind one transition programme. Government leadership anchors national ownership, with partner support, strategic coordination of pipeline and policy reform and a delivery timetable completing the preconditions, and ownership sits with the country.
 
 [FIGURE: S7P4.jpg | José Campos, European Bank for Reconstruction and Development]
 
@@ -64,7 +64,7 @@ Zimbabwe's Ministry of Energy and Power Development made the case that having a 
 
 Guinea-Bissau adopted a first national energy policy in June 2026 with World Bank support, its director general of energy said, and it is updating its electricity master plan. Regional integration, data and statistics, and a compact under Mission 300 frame that work, and a 40 megawatt solar project is being structured to attract private capital.
 
-Bhutan's target of 25,000 megawatts by 2040 is a national commitment in the energy policy and five-year plans rather than a binding instrument, its delegate said. Meeting it needs about USD 26 billion, less than half has been raised, and the sector was opened to private developers in mid-2025 with permits, land leasing, tax exemptions and bankable agreements as state support.
+Bhutan's target of 25,000 megawatts by 2040 is a national commitment in the energy policy and five-year plans, with no binding instrument behind it, its delegate said. Meeting it needs about USD 26 billion, less than half has been raised, and the sector was opened to private developers in mid-2025 with permits, land leasing, tax exemptions and bankable agreements as state support.
 
 Goa sent the World Bank a multi-sectoral roadmap to decarbonise the state by 2050, and came back with a blended facility of 1,650 crore rupees over seven years. It splits between 495 crore from government and 1,150 crore from public, private and philanthropic sources, with a special purpose vehicle being set up to speed decisions across departments, its delegate stressed.
 
@@ -76,6 +76,6 @@ Peru's delegate identified system output of 53.7 terawatt hours in the first ten
 
 Peru's grid study works from demand growth of three and four percent, and 33 concessions would add 4.3 gigawatts between 2026 and 2036. The binding transmission plan for 2027 to 2036 carries 16 projects and separates technical analysis from political approval, which the delegate argued gives it credibility, though 29 gigawatts of private generation projects have been submitted and many are delayed.
 
-In closing remarks, Miketa argued that the cases had shown planning used to enable markets rather than to replace them, and that she is gathering comparable evidence in a research project at the World Bank. Peru's delegate had put the same test more concretely, as instruments with legal weight, institutions with clear roles and data reliable enough to trust.
+In closing remarks, Miketa argued that the cases had shown planning used to enable markets, and that she is gathering comparable evidence in a research project at the World Bank. Peru's delegate had put the same test more concretely, as instruments with legal weight, institutions with clear roles and data reliable enough to trust.
 
 [FIGURE: S7P7.jpg | A view of the closing segment]

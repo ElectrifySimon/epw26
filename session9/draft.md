@@ -32,7 +32,7 @@ Sebastian Sterl, of the European Commission's energy directorate, countered that
 
 [FIGURE: S9P4.jpg | Sebastian Sterl, European Commission DG ENER]
 
-Sterl, looking at the results, pointed out that Spain and Portugal have built solar and wind fast enough to rank among Europe's best protected countries against the second energy crisis that followed this year's war in the Middle East. That success carries a warning, since midday solar cannibalises itself and depresses the prices at which it earns, which is why he named Italy, where gas still sets the price, as the better prospect for new solar investment. In the Iberian case he read a shortage of flexibility rather than a surplus of solar, and noted that wholesale markets cannot pay a plant to sit idle for most of the year so that it can carry a windless, sunless week. Capacity mechanisms are appearing in several member states for that reason, and his lesson was to read what the market says rather than conclude the market is inadequate.
+Sterl, looking at the results, pointed out that Spain and Portugal have built solar and wind fast enough to rank among Europe's best protected countries against the second energy crisis that followed this year's war in the Middle East. That success carries a warning, since midday solar cannibalises itself and depresses the prices at which it earns, which is why he named Italy, where gas still sets the price, as the better prospect for new solar investment. In the Iberian case he read a shortage of flexibility, and noted that wholesale markets cannot pay a plant to sit idle for most of the year so that it can carry a windless, sunless week. Capacity mechanisms are appearing in several member states for that reason, and his lesson was to read what the market says.
 
 Sehlule Ndlovu, of SolarPower Europe, emphasized that the distributed energy revolution has changed what industry needs, because generation targets no longer describe a market in which batteries, electric vehicles and rooftop systems set the terms. Solar and flexibility must be planned together, since the question is now how much value can be drawn from the solar already installed.
 
@@ -52,7 +52,7 @@ Noting that the 10 gigawatt electrolyser target for 2030 will probably be missed
 
 Offering the principle that risk should sit with whoever can carry it best, he argued that technical risks belong with investors who can price them, while risks no single investor can influence belong with public bodies. An investor in a hydrogen cavern has no say over whether the hydrogen ramp-up happens, so loading that volume risk onto that investor manufactures risk instead of reducing it.
 
-Asked what separates planning that stays on paper from planning that leads to investment, Ndlovu said that “a plan stays on paper when it connects nothing to delivery”. It becomes investable when it removes enough uncertainty for industry to commit capital along a clear implementation pathway.
+Asked what separates planning that stays on paper from planning that leads to investment, Ndlovu said that "a plan stays on paper when it connects nothing to delivery". It becomes investable when it removes enough uncertainty for industry to commit capital along a clear implementation pathway.
 
 Sterl, answering the same question, called for institutional and cross-sectoral coherence, warning that separate plans for solar, wind, batteries, hydrogen and flexibility yield incompatible numbers where one pathway is needed. He also distinguished proposals that address a root cause from those that treat a symptom, offering contracts for difference as the second kind, which stabilise revenue without making batteries appear.
 
@@ -68,7 +68,7 @@ Pointing to the demand side as the weak spot, a participant who described himsel
 
 Sterl, closing his contribution, observed that all models are wrong and demand modelling especially so, and that the realistic response is to plan for uncertainty by testing how the system would look under different demand levels. He listed electrification, digitalisation and data centres as forces that make prediction harder, and admitted that the record on forecasting solar deployment does not inspire confidence.
 
-In closing remarks, a speaker the recording does not identify asked for flexibility, storage and distributed resources to be treated as core planning variables rather than assumptions. Abreu urged the room to plan the processes and skip no step of the staircase, working on governance, procurement rules and business models, since those are what turn a plan into deals.
+In closing remarks, a speaker the recording does not identify asked for flexibility, storage and distributed resources to be treated as core planning variables. Abreu urged the room to plan the processes and skip no step of the staircase, working on governance, procurement rules and business models, since those are what turn a plan into deals.
 
 In the closing round, two further unidentified speakers called for harmonisation where it can be had. They also called for attention to the technologies the models missed, which are electric, high tech and cheap.
 
