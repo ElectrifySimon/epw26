@@ -80,6 +80,13 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 .btn-ghost:hover{background:rgba(255,255,255,.20);border-color:rgba(255,255,255,.55)}
 
 .act{padding:58px 0 10px;scroll-margin-top:78px}
+.about{padding:54px 0 40px;border-bottom:1px solid var(--line)}
+.about .act-body p{max-width:66ch}
+.about-kicker{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);
+  font-weight:650;margin:0 0 14px}
+.about .act-body .about-lead{font-size:clamp(22px,2.2vw,28px);line-height:1.32;color:var(--ink);font-weight:600;
+  letter-spacing:-.016em;margin:0 0 20px;max-width:24ch;text-wrap:balance}
+.about .act-body .about-note{font-size:15px;line-height:1.6;color:var(--muted);margin:26px 0 0;max-width:58ch}
 .act+.act{border-top:1px solid var(--line)}
 .act-grid{display:grid;grid-template-columns:132px minmax(0,72ch);gap:54px;justify-content:start}
 .act-rail{position:sticky;top:88px;align-self:start}
@@ -205,6 +212,18 @@ footer.site-foot .foot-in{position:relative;display:flex;align-items:center;just
     <div class="hero-actions">
       <a class="btn btn-primary" href="#s1">Read the analysis<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg></a>
       <a class="btn btn-outline" href="../">View the proceedings<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap act-grid">
+    <aside class="act-rail" aria-hidden="true"></aside>
+    <div class="act-body">
+      <p class="about-kicker">About this long read</p>
+      <p class="about-lead">This is not a conference summary. It is what the conference argued, taken out of the room and tested.</p>
+      <p>Energy Planning Week 2026 held twenty sessions in Bonn, with the people who write national plans in the same rooms as the people who finance them. Eight arguments came out of that exchange, each one checked against published statistics, official forecasts and our own modelling. Where the evidence ran thin, the text says so.</p>
+      <p class="about-note">Every section opens with links to the sessions, deep dives and reports where its argument was made, so you can go back to the room and judge the source.</p>
     </div>
   </div>
 </section>
