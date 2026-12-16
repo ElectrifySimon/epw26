@@ -170,25 +170,68 @@ article > p:first-of-type{font-size:1.12rem;line-height:1.6;color:var(--ink)}
 .pager__dir{opacity:.8}
 
 /* ---------- session TL;DR card ---------- */
-.tldr { margin: var(--s5) 0 0; padding: var(--s3) var(--s4); display: grid;
-  grid-template-columns: auto 1fr; gap: var(--s2) var(--s4); align-items: start;
-  background: linear-gradient(180deg, #fbfdff, #f4f9fd);
-  border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 8px; }
-.tldr__label { margin: 0; font-size: var(--t-label); font-weight: 700; letter-spacing: .12em;
-  text-transform: uppercase; color: var(--accent); padding-top: 5px; white-space: nowrap; }
-.tldr__body { margin: 0; }
-.tldr__text { margin: 0; font-size: var(--t-lead); line-height: 1.5; color: var(--ink); }
-.tldr__links { margin: var(--s2) 0 0; display: flex; flex-wrap: wrap; gap: var(--s1) var(--s4); }
-.tldr__link { display: inline-flex; align-items: center; gap: 7px; font-size: var(--t-small);
-  font-weight: 600; letter-spacing: .01em; color: var(--accent); text-decoration: none; border: 0; }
-.tldr__link:hover { color: var(--accent-deep); background: none; }
-.tldr__link svg { flex: none; display: block; }
+.tldr { position: relative; margin: var(--s5) 0 var(--s5); padding: var(--s4) var(--s4) var(--s3);
+  background: linear-gradient(135deg, #f9fcff 0%, #eef6fd 100%);
+  border: 1px solid #c9e0f0; border-radius: 14px;
+  box-shadow: 0 1px 2px rgb(10 29 40 / .04), 0 16px 34px -24px rgb(10 29 40 / .38); }
+.tldr__bar { position: absolute; inset: 0 0 auto 0; height: 4px; display: grid;
+  grid-template-columns: 46fr 20fr 20fr; border-radius: 14px 14px 0 0; overflow: hidden; }
+.tldr__bar i:nth-child(1) { background: var(--forum); }
+.tldr__bar i:nth-child(2) { background: var(--gcep); }
+.tldr__bar i:nth-child(3) { background: var(--impl); }
+.tldr__label { margin: var(--s1) 0 var(--s2); font-size: var(--t-label); font-weight: 700;
+  letter-spacing: .16em; text-transform: uppercase; color: var(--accent-deep);
+  display: flex; align-items: center; gap: var(--s2); }
+.tldr__label::after { content: ""; height: 1px; flex: 1 1 auto; background: rgba(0,115,171,.18); }
+.tldr__text { margin: 0; font-size: var(--t-lead); line-height: 1.5; color: var(--ink);
+  letter-spacing: -.005em; text-wrap: pretty; }
+.tldr__foot { margin: var(--s3) 0 0; padding-top: var(--s2); border-top: 1px solid rgba(0,115,171,.16);
+  display: grid; grid-template-columns: 1fr auto; align-items: start; gap: var(--s1) var(--s2); }
+.tldr__chips { grid-column: 1; grid-row: 1; display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.tldr__chip { display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 38px; padding: 0 15px; font-size: 14px; font-weight: 600; line-height: 1;
+  color: var(--accent-deep); background: var(--surface); border: 1px solid #a9cee6;
+  border-radius: 999px; text-decoration: none; transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
+.tldr__chip:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+.tldr__chip svg { flex: none; display: block; }
+.tldr__decks { grid-column: 1 / -1; grid-row: 1; }
+.tldr__decks > summary { list-style: none; cursor: pointer; justify-self: start; }
+.tldr__decks > summary::-webkit-details-marker { display: none; }
+.tldr__count { display: inline-flex; align-items: center; justify-content: center; min-width: 20px;
+  height: 20px; padding: 0 6px; border-radius: 999px; background: #dcebf7;
+  color: var(--accent-deep); font-size: 12px; font-weight: 700; line-height: 1; }
+.tldr__chev { transition: transform .15s ease; opacity: .85; }
+.tldr__decks[open] > summary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.tldr__decks[open] > summary .tldr__count { background: rgba(255,255,255,.24); color: #fff; }
+.tldr__decks[open] .tldr__chev { transform: rotate(180deg); }
+.tldr__menu { margin-top: var(--s2); display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 2px; padding: 6px; background: var(--surface); border: 1px solid #c9e0f0; border-radius: 12px; }
+.tldr__item { display: flex; align-items: center; gap: 9px; padding: 9px 10px; border: 0;
+  border-radius: 8px; font-size: 14px; font-weight: 600; color: var(--ink); text-decoration: none; }
+.tldr__item:hover { background: #eef6fd; color: var(--accent-deep); }
+.tldr__item svg { flex: none; display: block; color: var(--accent); }
+.tldr__watch { grid-column: 2; grid-row: 1; justify-self: end; display: inline-flex; align-items: center;
+  gap: 8px; min-height: 38px; padding: 0 18px; font-size: 14px; font-weight: 600; line-height: 1;
+  letter-spacing: .01em; color: #fff !important; background: var(--accent); border: 1px solid var(--accent);
+  border-radius: 999px; text-decoration: none; box-shadow: 0 1px 2px rgb(10 29 40 / .12);
+  transition: background-color .15s ease, border-color .15s ease; }
+.tldr__watch:hover { background: var(--accent-deep); border-color: var(--accent-deep); color: #fff; }
+.tldr__watch svg { flex: none; display: block; }
+.tldr__chip:focus-visible, .tldr__watch:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+#recording { scroll-margin-top: var(--s4); }
 @media (max-width: 720px) {
-  .tldr { grid-template-columns: 1fr; gap: var(--s1); padding: var(--s3); }
-  .tldr__label { padding-top: 0; }
+  .tldr { padding: var(--s3) var(--s3) var(--s3); border-radius: 12px; }
+  .tldr__text { font-size: 18px; }
+  .tldr__foot { grid-template-columns: 1fr; }
+  .tldr__watch { grid-column: 1; grid-row: 2; justify-self: start; }
+  .tldr__decks { grid-row: 1; }
 }
 
 /* ---------- session recording ---------- */
+
+
+
+
 .recording { margin: var(--s6) 0 0; padding-top: var(--s4); border-top: 1px solid var(--rule); }
 .recording h2 { font-size: var(--t-label); font-weight: 700; letter-spacing: .1em;
   text-transform: uppercase; color: var(--meta); margin: 0 0 var(--s2); }
@@ -213,14 +256,24 @@ article > p:first-of-type{font-size:1.12rem;line-height:1.6;color:var(--ink)}
   <p class="kicker">Day 4 · Deep Dive 1</p>
   <h1>Greening data centres: principles for sound energy planning under uncertainty</h1>
   <p class="cohost">Convened by IRENA and GET.transform</p>
-<!-- TL;DR card. Presentation link is a placeholder until the slide decks are uploaded. -->
-<div class="tldr">
+<!-- TL;DR card. Presentation links are placeholders until the slide decks are uploaded. -->
+<aside class="tldr" aria-label="TL;DR">
+  <div class="tldr__bar" aria-hidden="true"><i></i><i></i><i></i></div>
   <p class="tldr__label">TL;DR</p>
-  <div class="tldr__body">
-    <p class="tldr__text">A data centre load is flat, contracted years ahead and often decided abroad. The deep dive weighed multi-scenario grid planning for a sector where one baseline will not hold, and connection requests as the earliest signal a planner gets.</p>
-    <p class="tldr__links"><a class="tldr__link" href="../files/EPW26_dd1_slides.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span>Presentation</span></a><a class="tldr__link" href="#recording"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M10 9.3l5 2.7-5 2.7z" fill="currentColor" stroke="none"/></svg><span>Recording</span></a></p>
+  <p class="tldr__text">A data centre load is flat, contracted years ahead and often decided abroad. The deep dive weighed multi-scenario grid planning for a sector where one baseline will not hold, and connection requests as the earliest signal a planner gets.</p>
+    <div class="tldr__foot">
+    <details class="tldr__decks">
+      <summary class="tldr__chip"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span>Slides</span><span class="tldr__count">4</span><svg class="tldr__chev" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="tldr__menu">
+      <a class="tldr__item" href="../files/EPW26_dd1_slides_1.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span>Presentation 1</span></a>
+      <a class="tldr__item" href="../files/EPW26_dd1_slides_2.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span>Presentation 2</span></a>
+      <a class="tldr__item" href="../files/EPW26_dd1_slides_3.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span>Presentation 3</span></a>
+      <a class="tldr__item" href="../files/EPW26_dd1_slides_4.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span>Presentation 4</span></a>
+      </div>
+    </details>
+    <a class="tldr__watch" href="#recording"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M10 9.3l5 2.7-5 2.7z" fill="currentColor" stroke="none"/></svg><span>Watch recording</span></a>
   </div>
-</div>
+</aside>
 </header>
 
 <article>
