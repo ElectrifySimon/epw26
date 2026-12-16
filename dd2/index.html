@@ -168,6 +168,33 @@ article > p:first-of-type{font-size:1.12rem;line-height:1.6;color:var(--ink)}
 
 .pager__all{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;color:var(--ink-2);opacity:.95}
 .pager__dir{opacity:.8}
+
+/* ---------- session TL;DR card ---------- */
+.tldr { margin: var(--s5) 0 0; padding: var(--s3) var(--s4); display: grid;
+  grid-template-columns: auto 1fr; gap: var(--s2) var(--s4); align-items: start;
+  background: linear-gradient(180deg, #fbfdff, #f4f9fd);
+  border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 8px; }
+.tldr__label { margin: 0; font-size: var(--t-label); font-weight: 700; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--accent); padding-top: 5px; white-space: nowrap; }
+.tldr__body { margin: 0; }
+.tldr__text { margin: 0; font-size: var(--t-lead); line-height: 1.5; color: var(--ink); }
+.tldr__links { margin: var(--s2) 0 0; display: flex; flex-wrap: wrap; gap: var(--s1) var(--s4); }
+.tldr__link { display: inline-flex; align-items: center; gap: 7px; font-size: var(--t-small);
+  font-weight: 600; letter-spacing: .01em; color: var(--accent); text-decoration: none; border: 0; }
+.tldr__link:hover { color: var(--accent-deep); background: none; }
+.tldr__link svg { flex: none; display: block; }
+@media (max-width: 720px) {
+  .tldr { grid-template-columns: 1fr; gap: var(--s1); padding: var(--s3); }
+  .tldr__label { padding-top: 0; }
+}
+
+/* ---------- session recording ---------- */
+.recording { margin: var(--s6) 0 0; padding-top: var(--s4); border-top: 1px solid var(--rule); }
+.recording h2 { font-size: var(--t-label); font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--meta); margin: 0 0 var(--s2); }
+.recording__frame { position: relative; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden;
+  background: #0b1220; box-shadow: 0 1px 1px rgb(10 29 40 / .05), 0 16px 34px -20px rgb(10 29 40 / .55); }
+.recording__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 </style>
 </head>
 <body>
@@ -186,6 +213,14 @@ article > p:first-of-type{font-size:1.12rem;line-height:1.6;color:var(--ink)}
   <p class="kicker">Day 4 · Deep Dive 2</p>
   <h1>Robust power system planning: linking grid infrastructure and flexibility</h1>
   <p class="cohost">Co-hosted with the Green Grids Initiative</p>
+<!-- TL;DR card. Presentation link is a placeholder until the slide decks are uploaded. -->
+<div class="tldr">
+  <p class="tldr__label">TL;DR</p>
+  <div class="tldr__body">
+    <p class="tldr__text">Every power system needs flexibility to balance, grid capacity to connect and the control to keep it stable. The session worked through what happens when the three arrive in a different order, with cases from ISGAN, Bolivia and Chile.</p>
+    <p class="tldr__links"><a class="tldr__link" href="../files/EPW26_dd2_slides.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span>Presentation</span></a><a class="tldr__link" href="#recording"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M10 9.3l5 2.7-5 2.7z" fill="currentColor" stroke="none"/></svg><span>Recording</span></a></p>
+  </div>
+</div>
 </header>
 
 <article>
@@ -267,6 +302,13 @@ article > p:first-of-type{font-size:1.12rem;line-height:1.6;color:var(--ink)}
 <p>Data had to be exchanged in a granularity and quality the recipient could use, she said, since a municipality could not absorb a mass of numbers from a distribution operator, and roles were shifting as new actors arrived, leaving a confusion that regulators and policymakers should resolve. Her example came from Sweden, where a region under strong growth found its grid constraining development until businesses could not operate, and built across 21 municipalities a collaboration platform with a shared roadmap and a joint portal for connection applications.</p>
 
 <p>Dr Quirós-Tortós closed by saying that good plans on paper now had to give way to implementation and to realistic planning of future networks, in distribution as well as transmission. He returned to why the old sequence had broken. Thermal and hydro plants once took eight to twelve years, so planning generation first made sense; wind and solar took two to five. "<em>Transmission cannot anymore follow the generation,</em>" Dr Quirós-Tortós said, and should sometimes go ahead of it, signalling to investors where the sun and wind were strongest.</p>
+
+<section class="recording" id="recording">
+  <h2>Recording</h2>
+  <div class="recording__frame">
+    <iframe src="https://www.youtube.com/embed/yV3smVP7QL0" title="Robust power system planning: linking grid infrastructure and flexibility (recording)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+</section>
 </article>
 
 <nav class="pager" aria-label="Session navigation"><div class="pager__inner"><a class="pager__prev" href="../dd1/" rel="prev"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="pager__dir">Previous</span><span class="pager__title">Greening data centres - principles for sound energy planning under uncertainty</span></span></a><a class="pager__all" href="../#dd2"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="14" width="6.5" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>All sessions</a><a class="pager__next" href="../dd3/" rel="next"><span><span class="pager__dir">Next</span><span class="pager__title">Regional energy planning - aligning national priorities and regional interconnection</span></span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></nav>
